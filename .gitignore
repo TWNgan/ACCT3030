@@ -1,0 +1,12 @@
+# Course materials downloaded from Canvas: not redistributable (the course asks students not to post slides publicly)
+materials/
+
+# Converted copies of the slides, browser profile, render previews
+work/
+
+# Local tool settings
+.claude/
+
+# Python
+__pycache__/
+*.pyc

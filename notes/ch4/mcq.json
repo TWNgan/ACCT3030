@@ -1,0 +1,722 @@
+[
+ {
+  "id": "ch4-q001",
+  "stem": "The statement of financial position is useful for analyzing all of the following EXCEPT:",
+  "options": [
+   "liquidity.",
+   "solvency.",
+   "profitability.",
+   "financial flexibility."
+  ],
+  "answer": 2,
+  "explanation": "SFP 係某一日期嘅財務狀況，用嚟評估 liquidity、solvency 同 financial flexibility (W3-4 S4)。Profitability 係一段期間嘅經營成果，主要靠 income statement 評估，所以係例外。其餘三項都係 S4 明確列出嘅用途。",
+  "difficulty": 1,
+  "source": "W3-4 S3–S4",
+  "tags": [
+   "concept",
+   "sfp-usefulness"
+  ]
+ },
+ {
+  "id": "ch4-q002",
+  "stem": "Which of the following is NOT a limitation of the statement of financial position?",
+  "options": [
+   "Most assets and liabilities are reported at historical cost.",
+   "It reports assets, liabilities and equity at a specific date, consistent with A = L + SE.",
+   "Many amounts depend on judgments and estimates, such as uncollectible receivables.",
+   "Items of financial value, such as internally generated goodwill, are not recorded."
+  ],
+  "answer": 1,
+  "explanation": "S5 列出三個 limitations：historical cost、judgments & estimates、financial value left unrecorded（例如 internally generated goodwill）。\"Reports assets, liabilities and equity at a specific date\" 係 S3 嘅 usefulness，唔係 limitation，所以係答案。",
+  "difficulty": 2,
+  "source": "W3-4 S3, S5",
+  "tags": [
+   "concept",
+   "sfp-limitations"
+  ]
+ },
+ {
+  "id": "ch4-q003",
+  "stem": "The ability of a company to take effective actions to alter the amounts and timing of its cash flows so that it can respond to unexpected needs and opportunities is called:",
+  "options": [
+   "liquidity.",
+   "solvency.",
+   "working capital.",
+   "financial flexibility."
+  ],
+  "answer": 3,
+  "explanation": "Kieso 定義：financial flexibility 係企業採取有效行動、改變現金流金額同時間，去應付突發需要同機會嘅能力 (W3-4 S4)。Liquidity 講資產變現／負債到期所需時間；solvency 講到期償債能力；working capital 係 CA − CL 嘅金額。",
+  "difficulty": 1,
+  "source": "W3-4 S4 (Kieso definition)",
+  "tags": [
+   "concept",
+   "sfp-usefulness"
+  ]
+ },
+ {
+  "id": "ch4-q004",
+  "stem": "According to the IFRS definition used in the slides, equity is:",
+  "options": [
+   "the residual interest in the assets of the entity after deducting all its liabilities.",
+   "the total amount of cash contributed by shareholders.",
+   "the market value of the entity's ordinary shares.",
+   "a resource controlled by the entity as a result of past events."
+  ],
+  "answer": 0,
+  "explanation": "S8：equity 係 \"residual interest in the assets of the entity after deducting all its liabilities\"，即 A − L = SE。Equity 唔止股東注資（仲有 retained earnings、reserves），亦唔係股價市值；最後一個選項係 asset 嘅特徵。",
+  "difficulty": 1,
+  "source": "W3-4 S8",
+  "tags": [
+   "concept",
+   "definitions"
+  ]
+ },
+ {
+  "id": "ch4-q005",
+  "stem": "Based on the characteristics of assets listed in the slides, which of the following is NOT required for an item to be reported as an asset?",
+  "options": [
+   "It is a resource controlled by the entity.",
+   "It results from past events.",
+   "Future economic benefits are expected to flow to the entity.",
+   "The entity holds legal title to the item."
+  ],
+  "answer": 3,
+  "explanation": "S6：asset 係 entity control 嘅 resource（ownership right 或 contractual rights like ROU）、源自 past events、預期帶來 future economic benefits。Legal title 唔係必要條件 —— 例如 lessee 嘅 right-of-use asset 冇法律擁有權都係 asset。",
+  "difficulty": 2,
+  "source": "W3-4 S6",
+  "tags": [
+   "concept",
+   "definitions"
+  ]
+ },
+ {
+  "id": "ch4-q006",
+  "stem": "A whisky producer ages its whisky for three years before sale, and its normal operating cycle is three years. At year-end, how should the whisky inventory be classified?",
+  "options": [
+   "As a non-current asset, because it will not be sold within one year.",
+   "As a current asset, because current assets are expected to be sold or consumed within one year or the operating cycle, whichever is longer.",
+   "As a long-term investment, because it is held for more than one year.",
+   "As property, plant and equipment, because it is used in operations."
+  ],
+  "answer": 1,
+  "explanation": "S12：current assets 係預期喺 one year 或 normal operating cycle（以較長者為準）內變現、出售或消耗。酒廠 operating cycle 係 3 年，所以陳釀中嘅存貨仍屬 current asset。只睇一年而列 non-current 係錯；存貨亦唔係 investment 或 PPE。",
+  "difficulty": 3,
+  "source": "W3-4 S12",
+  "tags": [
+   "concept",
+   "current-assets"
+  ]
+ },
+ {
+  "id": "ch4-q007",
+  "stem": "Under IFRS, an intangible asset with an indefinite useful life (e.g., a trademark that can be renewed indefinitely) is:",
+  "options": [
+   "amortized over 40 years.",
+   "amortized over its legal life.",
+   "expensed immediately when acquired.",
+   "not amortized, but assessed periodically (at least annually) for impairment."
+  ],
+  "answer": 3,
+  "explanation": "S10：limited-life intangibles 要 amortize；IFRS 要求 indefinite-life intangibles 定期做 impairment assessment，唔攤銷（課本：至少每年測試）。40 年攤銷係舊美國做法；按 legal life 攤銷只適用於 limited-life；購入時即時 expense 亦錯。",
+  "difficulty": 2,
+  "source": "W3-4 S10",
+  "tags": [
+   "concept",
+   "intangibles"
+  ]
+ },
+ {
+  "id": "ch4-q008",
+  "stem": "The primary purpose of the statement of cash flows is to:",
+  "options": [
+   "provide relevant information about the cash receipts and cash payments of an entity during a period.",
+   "report the entity's financial position at a specific date.",
+   "measure the profitability of the entity using accrual accounting.",
+   "show the changes in each component of equity during the period."
+  ],
+  "answer": 0,
+  "explanation": "S22：primary purpose 係提供 decision relevant information about cash receipts and cash payments of an entity in a period。報告某日財務狀況係 SFP；accrual 盈利係 income statement；權益變動係 statement of changes in equity。",
+  "difficulty": 1,
+  "source": "W3-4 S22",
+  "tags": [
+   "concept",
+   "scf-purpose"
+  ]
+ },
+ {
+  "id": "ch4-q009",
+  "stem": "Which statement about the direct and indirect methods of reporting operating cash flows is correct?",
+  "options": [
+   "The indirect method reports the major classes of gross cash receipts and cash payments.",
+   "The two methods produce different totals for net cash provided by operating activities.",
+   "The direct method starts with net income and adjusts it for non-cash items.",
+   "The methods differ only in the operating activities section; the investing and financing sections are identical."
+  ],
+  "answer": 3,
+  "explanation": "Direct 同 indirect 只影響 operating section 嘅表達方式，CFO 金額相同（Telemarketing 兩個方法都係 10,000，S27–S29），investing 同 financing 部分一樣。列出 gross receipts and payments 嘅係 direct method；由 net income 開始調整嘅係 indirect method。",
+  "difficulty": 2,
+  "source": "W3-4 S27–S29",
+  "tags": [
+   "concept",
+   "scf-methods"
+  ]
+ },
+ {
+  "id": "ch4-q010",
+  "stem": "Creditors view a high amount of net cash provided by operating activities favorably mainly because it indicates that the company:",
+  "options": [
+   "has a high profit margin on sales.",
+   "can generate sufficient cash to pay its bills without further borrowing.",
+   "has recently issued new shares.",
+   "has a low current ratio."
+  ],
+  "answer": 1,
+  "explanation": "S31：如果主要現金來源係 operating activities 而且強勁，代表公司有足夠現金支付賬單而唔使借錢（sufficient cash to pay its bills without borrowing）。Profit margin 係 accrual 指標；發新股屬 financing；current ratio 低反而係負面訊號。",
+  "difficulty": 1,
+  "source": "W3-4 S31",
+  "tags": [
+   "concept",
+   "scf-analysis"
+  ]
+ },
+ {
+  "id": "ch4-q011",
+  "stem": "Under IAS 7 before the IFRS 18 amendments, interest PAID by a manufacturing company may be classified as:",
+  "options": [
+   "operating or financing activities.",
+   "operating or investing activities.",
+   "investing or financing activities.",
+   "financing activities only."
+  ],
+  "answer": 0,
+  "explanation": "現行 IAS 7（IFRS 18 之前）係 accounting policy choice：interest paid 可列 operating 或 financing；interest received 同 dividends received 可列 operating 或 investing；dividends paid 可列 operating 或 financing (S24 註；KPMG 5.1)。\"Financing only\" 係 IFRS 18 修訂後嘅規定。",
+  "difficulty": 2,
+  "source": "W3-4 S24; KPMG 5.1",
+  "tags": [
+   "concept",
+   "ias7-ifrs18"
+  ]
+ },
+ {
+  "id": "ch4-q012",
+  "stem": "Under IAS 7 as amended by IFRS 18 (effective 1 January 2027), a toy retailer whose main business activities do not include providing financing to customers or investing in assets classifies interest received and dividends received as:",
+  "options": [
+   "operating activities.",
+   "financing activities.",
+   "investing activities.",
+   "either operating or investing activities, as an accounting policy choice."
+  ],
+  "answer": 2,
+  "explanation": "IFRS 18 對 IAS 7 嘅 consequential amendments (KPMG 5.1)：冇 specified main business activities 嘅一般企業，interest received 同 dividends received 一律列 investing activities；interest paid 同 dividends paid 一律 financing；舊有 accounting policy choice（最後一個選項）被取消。",
+  "difficulty": 3,
+  "source": "KPMG 5.1",
+  "tags": [
+   "concept",
+   "ias7-ifrs18"
+  ]
+ },
+ {
+  "id": "ch4-q013",
+  "stem": "Company B incurred a tax loss of $100,000 in 2022 that can be carried forward to reduce taxable income in future years. The tax rate is 30%, and future taxable profits are probable. At the end of 2022, Company B should:",
+  "options": [
+   "recognize a deferred tax liability of $30,000.",
+   "disclose the tax loss in the notes only; no asset is recognized.",
+   "recognize a current tax receivable of $100,000.",
+   "recognize a deferred tax asset of $30,000 with a credit to income tax expense."
+  ],
+  "answer": 3,
+  "explanation": "DTA doc：tax loss 100,000 × 30% = 30,000 會減少將來要交嘅稅 → 2022 年 Dr Deferred tax asset 30,000 / Cr Income tax expense 30,000（前提係 future taxable profit probable）。唔係 DTL；future profit probable 就唔係只披露；tax receivable 100,000 混淆咗虧損金額同稅款。",
+  "difficulty": 2,
+  "source": "DTA doc",
+  "tags": [
+   "concept",
+   "deferred-tax"
+  ]
+ },
+ {
+  "id": "ch4-q014",
+  "stem": "On 1 January 2025 a company lends $100,000 at 3% per annum. Principal and interest are received on 1 January 2026, when the interest becomes taxable. The tax rate is 20%. At 31 December 2025 the company should report:",
+  "options": [
+   "a deferred tax liability of $600.",
+   "a deferred tax asset of $600.",
+   "a current tax liability of $600 payable immediately.",
+   "no tax effect until the interest is received."
+  ],
+  "answer": 0,
+  "explanation": "同 DTA doc 嘅 DTL 例子一樣：interest revenue 3,000（100,000 × 3%）喺 2025 按 accrual 確認，但 2026 收錢先課稅 → taxable temporary difference → DTL = 3,000 × 20% = 600（Dr Deferred tax expense 600 / Cr DTL 600）。唔係 DTA；current tax 要到 2026 先產生；\"no tax effect\" 違反 IAS 12 嘅 matching。",
+  "difficulty": 3,
+  "source": "DTA doc",
+  "tags": [
+   "concept",
+   "deferred-tax"
+  ]
+ },
+ {
+  "id": "ch4-q015",
+  "stem": "Reporting \"Accounts receivable $165,824; Less: Allowance for doubtful accounts $1,850\" on the face of the statement of financial position is an example of which technique of disclosure?",
+  "options": [
+   "Parenthetical explanation.",
+   "Notes to the financial statements.",
+   "Cross-reference and contra items.",
+   "Supplementary schedule of non-cash activities."
+  ],
+  "answer": 2,
+  "explanation": "Kieso 披露技巧（課本補充）：parenthetical explanations、notes、cross-reference and contra items。Allowance for doubtful accounts 直接喺 SFP 由 receivables 扣減，係 contra item（S21 Scientific Products 就係咁列）。唔係括號說明，亦唔係附註；non-cash schedule 屬 SCF。",
+  "difficulty": 2,
+  "source": "W3-4 S21; Kieso Ch 4 (課本補充)",
+  "tags": [
+   "concept",
+   "disclosure"
+  ]
+ },
+ {
+  "id": "ch4-q016",
+  "stem": "At year-end a company is defending a lawsuit. Its lawyers believe a loss is possible but not probable; the amount can be estimated at $50,000. The company should:",
+  "options": [
+   "recognize a provision (liability) of $50,000.",
+   "make no disclosure because the outcome is uncertain.",
+   "recognize a liability and a contra-equity account of $50,000.",
+   "disclose the contingent liability in the notes; no liability is recognized."
+  ],
+  "answer": 3,
+  "explanation": "IAS 37（課本補充）：outflow probable 而且可以可靠估計 → 確認 provision；只係 possible（not probable）→ 唔確認，只喺 notes 披露 contingent liability；remote 先唔使披露。所以答案係 disclose in notes；確認負債或者完全唔披露都錯。",
+  "difficulty": 3,
+  "source": "Kieso Ch 4; IAS 37 (課本補充)",
+  "tags": [
+   "concept",
+   "contingencies"
+  ]
+ },
+ {
+  "id": "ch4-q017",
+  "stem": "Ratios that measure the degree of protection for long-term creditors and investors are called:",
+  "options": [
+   "liquidity ratios.",
+   "activity ratios.",
+   "profitability ratios.",
+   "coverage ratios."
+  ],
+  "answer": 3,
+  "explanation": "S33：coverage ratios \"measures the degree of protection for long-term creditors and investors\"（例如 debt to assets、times interest earned、cash debt coverage）。Liquidity 係短期償債能力；activity 係資產使用效率；profitability 係期間經營成敗。",
+  "difficulty": 1,
+  "source": "W3-4 S33",
+  "tags": [
+   "concept",
+   "ratios"
+  ]
+ },
+ {
+  "id": "ch4-q018",
+  "stem": "POP MART reports its artist IPs (e.g., THE MONSTERS, MOLLY, CRYBABY) and licensed IPs in its statement of financial position as:",
+  "options": [
+   "inventories.",
+   "property, plant and equipment.",
+   "intangible assets.",
+   "long-term investments."
+  ],
+  "answer": 2,
+  "explanation": "S10：intangible assets 包括 artist IPs（THE MONSTERS, MOLLY, CRYBABY）同 licensed IPs —— 冇實體、亦唔係 financial instruments。Pop Mart 年報 Note 15 將 IP rights 同 Licensed IPs 列入 intangible assets (PM AR2024 p267)。公仔產品先係 inventories；IP 唔係 PPE 或 investments。",
+  "difficulty": 1,
+  "source": "W3-4 S10; PM AR2024 p267",
+  "tags": [
+   "classification",
+   "intangibles"
+  ]
+ },
+ {
+  "id": "ch4-q019",
+  "stem": "Land held for future development (not currently used in operations) should be classified as:",
+  "options": [
+   "long-term investments.",
+   "property, plant and equipment.",
+   "inventories.",
+   "intangible assets."
+  ],
+  "answer": 0,
+  "explanation": "Land held for future development 冇用喺日常營運 → 屬 long-term investments（S10 \"tangible assets\"；S21 Scientific Products 就將佢列喺 long-term investments）。用嚟營運嘅 land 先係 PPE；inventory 係待售貨品；land 唔係 intangible。",
+  "difficulty": 2,
+  "source": "W3-4 S10, S21",
+  "tags": [
+   "classification",
+   "non-current-assets"
+  ]
+ },
+ {
+  "id": "ch4-q020",
+  "stem": "Which of the following is NOT a current liability?",
+  "options": [
+   "Collections received in advance for goods to be delivered next month.",
+   "Salaries and wages payable.",
+   "Bond liabilities due January 31, 2034.",
+   "Trade payables from the purchase of goods."
+  ],
+  "answer": 2,
+  "explanation": "Current liabilities 係預期喺 one year 或 operating cycle 內清償 (S20)。Bond liabilities due 2034 屬 non-current（S21 Scientific Products 列 non-current liabilities）。Collections received in advance、salaries payable、trade payables 都係 current。",
+  "difficulty": 1,
+  "source": "W3-4 S19–S21",
+  "tags": [
+   "classification",
+   "liabilities"
+  ]
+ },
+ {
+  "id": "ch4-q021",
+  "stem": "Which of the following is a cash flow from investing activities?",
+  "options": [
+   "Cash received from customers.",
+   "Cash received from issuing ordinary shares.",
+   "Cash paid for dividends.",
+   "Cash collected on a loan made to another entity."
+  ],
+  "answer": 3,
+  "explanation": "S23–S24：investing activities 包括 making and collecting loans，收回借畀其他公司嘅貸款 = investing inflow。收客戶錢係 operating；發股收錢係 financing；派息係 financing（homework 慣例）。",
+  "difficulty": 1,
+  "source": "W3-4 S23–S24",
+  "tags": [
+   "classification",
+   "scf-classification"
+  ]
+ },
+ {
+  "id": "ch4-q022",
+  "stem": "Which of the following is a cash OUTFLOW from financing activities?",
+  "options": [
+   "Purchase of debt securities of another entity.",
+   "Payment of salaries to employees.",
+   "Loan made to a supplier.",
+   "Reacquisition of the company's own ordinary shares."
+  ],
+  "answer": 3,
+  "explanation": "S24 financing outflows：payment of dividends、redemption of debt、reacquisition of ordinary shares（回購自己股份 = treasury shares）。買其他公司債券同借錢畀供應商係 investing outflows；付人工係 operating。",
+  "difficulty": 2,
+  "source": "W3-4 S24",
+  "tags": [
+   "classification",
+   "scf-classification"
+  ]
+ },
+ {
+  "id": "ch4-q023",
+  "stem": "Which of the following transactions is disclosed as a significant non-cash investing and financing activity rather than reported in the body of the statement of cash flows?",
+  "options": [
+   "Conversion of bonds into ordinary shares.",
+   "Issuance of ordinary shares for cash.",
+   "Purchase of land for cash.",
+   "Payment of cash dividends."
+  ],
+  "answer": 0,
+  "explanation": "S30：conversion of bonds into ordinary shares 冇現金流，屬 significant non-cash activity，要另外披露。發股收現金係 financing inflow；現金買地係 investing outflow；現金派息係 financing outflow —— 全部都入 SCF 主體。",
+  "difficulty": 2,
+  "source": "W3-4 S30",
+  "tags": [
+   "classification",
+   "non-cash"
+  ]
+ },
+ {
+  "id": "ch4-q024",
+  "stem": "Treasury shares are reported in the statement of financial position as:",
+  "options": [
+   "a current asset.",
+   "a non-current investment.",
+   "a deduction from equity.",
+   "a non-current liability."
+  ],
+  "answer": 2,
+  "explanation": "S18：treasury shares = amount of ordinary shares repurchased，以 contra-equity 形式由 equity 扣除（S21：\"Less: Treasury shares 12,750\"）。唔可以當 asset 或 investment，亦唔係 liability。",
+  "difficulty": 2,
+  "source": "W3-4 S18, S21",
+  "tags": [
+   "classification",
+   "equity"
+  ]
+ },
+ {
+  "id": "ch4-q025",
+  "stem": "A company has $30,000 deposited with a bank as security for a guarantee; the cash cannot be withdrawn for three years. The $30,000 should be reported as:",
+  "options": [
+   "cash and cash equivalents within current assets.",
+   "a short-term investment within current assets.",
+   "a non-current asset (other assets – restricted cash).",
+   "a deduction from current liabilities."
+  ],
+  "answer": 2,
+  "explanation": "S11：restricted cash or securities \"which are not readily accessible\" 屬 non-current other assets。三年內唔可以提取，唔符合 cash and cash equivalents（可隨時動用）嘅定義，亦超過一年所以唔係 current；更唔可以直接抵銷負債。",
+  "difficulty": 3,
+  "source": "W3-4 S11, S17",
+  "tags": [
+   "classification",
+   "current-assets"
+  ]
+ },
+ {
+  "id": "ch4-q026",
+  "stem": "Equipment with a carrying amount of $10,000 is sold for $16,000 cash. Under the indirect method, how is this transaction reported in the statement of cash flows?",
+  "options": [
+   "Add the $6,000 gain to net income in operating activities; report a $16,000 inflow in investing activities.",
+   "Deduct the $6,000 gain from net income in operating activities; report a $16,000 inflow in investing activities.",
+   "Deduct the $6,000 gain in operating activities; report a $10,000 inflow in investing activities.",
+   "Report a $16,000 inflow in operating activities only."
+  ],
+  "answer": 1,
+  "explanation": "Indirect method：gain 6,000（16,000 − 10,000）已包括喺 net income，但相關現金屬 investing，所以 operating section 要減 6,000；investing section 列全數 proceeds 16,000（課本補充；S24 sale of PPE = investing inflow）。加 gain 係方向錯；用 carrying amount 10,000 會漏咗部分現金；全數放 operating 係分類錯。",
+  "difficulty": 3,
+  "source": "W3-4 S24; 課本補充",
+  "tags": [
+   "classification",
+   "scf-indirect"
+  ]
+ },
+ {
+  "id": "ch4-q027",
+  "stem": "Which presentation is used in the slides' report-form statement of financial position of Scientific Products, Inc.?",
+  "options": [
+   "Non-current assets before current assets; then equity, non-current liabilities and current liabilities, listed vertically.",
+   "Current assets before non-current assets; liabilities before equity.",
+   "Assets on the left side and equity and liabilities on the right side of the page.",
+   "Assets and liabilities listed in order of liquidity, with equity omitted."
+  ],
+  "answer": 0,
+  "explanation": "S21 Scientific Products 係 report form：由上而下先列 non-current assets、current assets，再列 equity、non-current liabilities、current liabilities（典型 IFRS 次序，同 S9 一致）。左右兩邊排列係 account form；current 先、liabilities 先係 US GAAP 慣例。",
+  "difficulty": 2,
+  "source": "W3-4 S9, S21",
+  "tags": [
+   "classification",
+   "sfp-format"
+  ]
+ },
+ {
+  "id": "ch4-q028",
+  "stem": "A company holds trading securities (FVTPL) that cost $10,000. At year-end their fair value is $10,800. The year-end adjusting entry is:",
+  "options": [
+   "Dr Investment (FVTPL) 800; Cr Gain on financial assets at fair value (profit or loss) 800.",
+   "Dr Investment (FVTPL) 800; Cr Accumulated other comprehensive income 800.",
+   "No entry, because trading securities are carried at cost.",
+   "Dr Cash 800; Cr Investment revenue 800."
+  ],
+  "answer": 0,
+  "explanation": "S16：trading securities 係 held for trading → FVTPL，年底要做 fair value adjustment：Dr Investment 800 / Cr Gain on assets at fair value（入 profit or loss）。入 OCI 係 FVOCI 嘅處理；按 cost 唔調整係錯；冇收到現金唔可以 Dr Cash。",
+  "difficulty": 2,
+  "source": "W3-4 S16",
+  "tags": [
+   "classification",
+   "fvtpl"
+  ]
+ },
+ {
+  "id": "ch4-q029",
+  "stem": "Lantau Ltd. reports the following at 31 December 2025:\nCash $20,000\nAccounts receivable (net) $35,000\nInventory $45,000\nPrepaid expenses $5,000\nEquipment (net) $90,000\nAccounts payable $40,000\nSalaries and wages payable $10,000\nNotes payable due in 2029 $60,000\nWhat are the current ratio and working capital?",
+  "options": [
+   "2.10 and $55,000",
+   "2.00 and $50,000",
+   "3.90 and $145,000",
+   "0.95 and $(5,000)"
+  ],
+  "answer": 0,
+  "explanation": "Current assets = 20,000 + 35,000 + 45,000 + 5,000 = 105,000；current liabilities = 40,000 + 10,000 = 50,000（2029 到期 notes payable 屬 non-current）。Current ratio = 105,000 ÷ 50,000 = 2.10；working capital = 105,000 − 50,000 = 55,000。漏 prepaid → 2.00；加 equipment → 3.90；將 notes payable 當 current → 0.95。",
+  "difficulty": 1,
+  "source": "W3-4 S12, S20, S34",
+  "tags": [
+   "calculation",
+   "ratios"
+  ]
+ },
+ {
+  "id": "ch4-q030",
+  "stem": "Data for Tai Po Ltd.:\nCash $15,000\nShort-term investments (FVTPL) $10,000\nAccounts receivable (net) $25,000\nInventory $40,000\nPrepaid expenses $6,000\nCurrent liabilities $40,000\nThe acid-test (quick) ratio is:",
+  "options": [
+   "1.00",
+   "1.25",
+   "2.25",
+   "2.40"
+  ],
+  "answer": 1,
+  "explanation": "Acid-test ratio = (cash 15,000 + short-term investments 10,000 + A/R 25,000) ÷ 40,000 = 50,000 ÷ 40,000 = 1.25 (S34)。唔包 inventory 同 prepaid：包 inventory → 2.25；再包 prepaid → 2.40；漏咗 short-term investments → 1.00。",
+  "difficulty": 2,
+  "source": "W3-4 S34",
+  "tags": [
+   "calculation",
+   "ratios"
+  ]
+ },
+ {
+  "id": "ch4-q031",
+  "stem": "A company has total assets of $500,000, current liabilities of $80,000 and non-current liabilities of $120,000. What are its debt-to-equity ratio and debt to assets ratio?",
+  "options": [
+   "0.40 and 67%",
+   "0.67 and 40%",
+   "0.27 and 16%",
+   "0.40 and 24%"
+  ],
+  "answer": 1,
+  "explanation": "Total liabilities = 80,000 + 120,000 = 200,000；equity = 500,000 − 200,000 = 300,000。Debt-to-equity = 200,000 ÷ 300,000 = 0.67；debt to assets = 200,000 ÷ 500,000 = 40% (S4, S36)。\"0.40 and 67%\" 調轉咗；只用 current（0.27、16%）或 non-current liabilities（0.40、24%）係漏數。",
+  "difficulty": 2,
+  "source": "W3-4 S4, S36",
+  "tags": [
+   "calculation",
+   "ratios"
+  ]
+ },
+ {
+  "id": "ch4-q032",
+  "stem": "Shatin Ltd. reports net income of $85,000 for 2025. Other data:\nDepreciation expense $25,000\nLoss on sale of equipment $4,000\nIncrease in accounts receivable $12,000\nIncrease in inventory $9,000\nDecrease in prepaid expenses $2,000\nDecrease in accounts payable $7,000\nIncrease in income tax payable $3,000\nNet cash provided by operating activities (indirect method) is:",
+  "options": [
+   "$66,000",
+   "$83,000",
+   "$91,000",
+   "$137,000"
+  ],
+  "answer": 2,
+  "explanation": "Indirect：85,000 + depreciation 25,000 + loss 4,000 − ↑A/R 12,000 − ↑inventory 9,000 + ↓prepaid 2,000 − ↓A/P 7,000 + ↑income tax payable 3,000 = 91,000。將 loss 減咗 → 83,000；working capital 方向調轉 → 137,000；漏 depreciation → 66,000。",
+  "difficulty": 3,
+  "source": "W3-4 S27; SCF xlsx; 課本補充",
+  "tags": [
+   "calculation",
+   "scf-indirect"
+  ]
+ },
+ {
+  "id": "ch4-q033",
+  "stem": "Net income for 2025 was $50,000, which included depreciation expense of $12,000 and a gain on sale of land of $5,000. Accounts receivable decreased by $6,000, inventory increased by $9,000, accounts payable increased by $4,000 and unearned revenue decreased by $2,000. Cash dividends of $10,000 were paid. Net cash provided by operating activities is:",
+  "options": [
+   "$46,000",
+   "$56,000",
+   "$58,000",
+   "$66,000"
+  ],
+  "answer": 1,
+  "explanation": "CFO = 50,000 + 12,000 − 5,000 + 6,000（A/R 減少）− 9,000（inventory 增加）+ 4,000（A/P 增加）− 2,000（unearned revenue 減少）= 56,000。Dividends paid 屬 financing (S24)，唔影響 CFO：扣埋 dividends → 46,000；working capital 方向調轉 → 58,000；gain 加返 → 66,000。",
+  "difficulty": 3,
+  "source": "W3-4 S24, S27",
+  "tags": [
+   "calculation",
+   "scf-indirect"
+  ]
+ },
+ {
+  "id": "ch4-q034",
+  "stem": "Sales revenue for 2025 was $500,000. Accounts receivable were $60,000 at the beginning of the year and $45,000 at the end. Under the direct method, cash received from customers is:",
+  "options": [
+   "$455,000",
+   "$485,000",
+   "$500,000",
+   "$515,000"
+  ],
+  "answer": 3,
+  "explanation": "Cash received from customers = revenue + decrease in A/R = 500,000 + (60,000 − 45,000) = 515,000（SCF xlsx：\"Revenue + A/R = cash receipt\" when A/R decreased）。方向錯 → 485,000；唔調整 → 500,000；直接減期末 A/R → 455,000。",
+  "difficulty": 2,
+  "source": "SCF xlsx; W3-4 S28",
+  "tags": [
+   "calculation",
+   "scf-direct"
+  ]
+ },
+ {
+  "id": "ch4-q035",
+  "stem": "Cost of goods sold for 2025 was $600,000. During the year inventory decreased by $20,000 and accounts payable (all for merchandise) decreased by $30,000. Cash paid to suppliers is:",
+  "options": [
+   "$550,000",
+   "$590,000",
+   "$610,000",
+   "$650,000"
+  ],
+  "answer": 2,
+  "explanation": "SCF xlsx：purchases = COGS − decrease in inventory = 600,000 − 20,000 = 580,000；cash paid = purchases + decrease in A/P = 580,000 + 30,000 = 610,000。兩個方向都錯 → 590,000；兩樣都減 → 550,000；兩樣都加 → 650,000。",
+  "difficulty": 3,
+  "source": "SCF xlsx",
+  "tags": [
+   "calculation",
+   "scf-direct"
+  ]
+ },
+ {
+  "id": "ch4-q036",
+  "stem": "Operating expenses for 2025 were $135,000, including depreciation expense of $15,000. During the year prepaid expenses increased by $5,000 and accrued liabilities increased by $4,000. Cash paid for operating expenses is:",
+  "options": [
+   "$119,000",
+   "$121,000",
+   "$129,000",
+   "$136,000"
+  ],
+  "answer": 1,
+  "explanation": "先剔走 depreciation：135,000 − 15,000 = 120,000。Cash paid = 120,000 + increase in prepaid 5,000 − increase in accrued liabilities 4,000 = 121,000（SCF xlsx 邏輯）。方向調轉 → 119,000；accrued 都加 → 129,000；冇剔 depreciation → 136,000。",
+  "difficulty": 3,
+  "source": "SCF xlsx",
+  "tags": [
+   "calculation",
+   "scf-direct"
+  ]
+ },
+ {
+  "id": "ch4-q037",
+  "stem": "Data for 2025:\nNet cash provided by operating activities $136,000\nPurchase of equipment for cash $80,000\nProceeds from sale of equipment $16,000\nLand acquired by issuing ordinary shares $50,000\nCash dividends paid $45,000\nFree cash flow, as defined in the slides, is:",
+  "options": [
+   "$(39,000)",
+   "$11,000",
+   "$27,000",
+   "$56,000"
+  ],
+  "answer": 1,
+  "explanation": "Free cash flow = CFO − capital expenditures − cash dividends = 136,000 − 80,000 − 45,000 = 11,000 (S36)。用股份換土地係 non-cash，唔扣（扣咗 → (39,000)）；公式唔加 disposal proceeds（加咗 → 27,000）；唔扣 dividends → 56,000。",
+  "difficulty": 2,
+  "source": "W3-4 S36",
+  "tags": [
+   "calculation",
+   "fcf"
+  ]
+ },
+ {
+  "id": "ch4-q038",
+  "stem": "Kwun Tong Ltd. reports:\nShare capital—ordinary $300,000\nShare premium—ordinary $90,000\nRetained earnings $210,000\nAccumulated other comprehensive loss $12,000\nTreasury shares $25,000\nNon-controlling interest $40,000\nTotal equity is:",
+  "options": [
+   "$563,000",
+   "$603,000",
+   "$627,000",
+   "$653,000"
+  ],
+  "answer": 1,
+  "explanation": "Total equity = 300,000 + 90,000 + 210,000 − 12,000（AOCI loss）− 25,000（treasury shares）+ 40,000（NCI）= 603,000 (S18, S21)。Treasury shares 加咗 → 653,000；漏 NCI → 563,000；AOCI loss 當正數 → 627,000。",
+  "difficulty": 3,
+  "source": "W3-4 S18, S21",
+  "tags": [
+   "calculation",
+   "equity"
+  ]
+ },
+ {
+  "id": "ch4-q039",
+  "stem": "During 2025 a company: purchased equipment for $80,000 cash; sold equipment with a carrying amount of $10,000 for $16,000 cash; acquired land by issuing ordinary shares worth $50,000; collected a $20,000 loan it had made to a supplier; and paid cash dividends of $45,000. Net cash used by investing activities is:",
+  "options": [
+   "$(44,000)",
+   "$(50,000)",
+   "$(89,000)",
+   "$(94,000)"
+  ],
+  "answer": 0,
+  "explanation": "Investing：purchase of equipment (80,000) + sale proceeds 16,000 + collection of loan 20,000 = (44,000) (S23–S24)。Land acquired by shares 係 non-cash (S30)，加埋 → (94,000)；sale 要用 proceeds 唔係 carrying amount → (50,000)；dividends 屬 financing → (89,000)。",
+  "difficulty": 3,
+  "source": "W3-4 S23–S24, S30",
+  "tags": [
+   "calculation",
+   "scf-classification"
+  ]
+ },
+ {
+  "id": "ch4-q040",
+  "stem": "Company B had a tax loss of $100,000 in 2022 and recognized a deferred tax asset. In 2023 it earned taxable profit of $150,000 before using the loss; the tax rate is 30%. For 2023, total income tax expense and current tax payable are:",
+  "options": [
+   "$15,000 expense; $15,000 payable.",
+   "$30,000 expense; $15,000 payable.",
+   "$45,000 expense; $15,000 payable.",
+   "$45,000 expense; $45,000 payable."
+  ],
+  "answer": 2,
+  "explanation": "DTA doc：2023 current tax = (150,000 − 100,000) × 30% = 15,000（payable）；另外要 reverse DTA 30,000 → total income tax expense = 30,000 + 15,000 = 45,000（= 150,000 × 30%）。15,000 expense 漏咗 DTA reversal；30,000 expense 漏咗 current tax；45,000 payable 忽略咗 tax loss 抵扣。",
+  "difficulty": 3,
+  "source": "DTA doc",
+  "tags": [
+   "calculation",
+   "deferred-tax"
+  ]
+ }
+]

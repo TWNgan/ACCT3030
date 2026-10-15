@@ -1,0 +1,302 @@
+[
+  {
+    "id": "pm-q001",
+    "stem": "POP MART's 2025 consolidated statement of profit or loss reports cost of sales, distribution and selling expenses, and general and administrative expenses as separate line items. This presentation is an example of:",
+    "options": ["The nature-of-expense approach", "The two-statement approach to comprehensive income", "The function-of-expense approach", "The direct method of reporting expenses"],
+    "answer": 2,
+    "explanation": "Pop Mart 按 function（功能）分類費用：cost of sales、selling (distribution)、administrative，因此可以列出 gross profit → function-of-expense approach（cost of sales method）。Nature-of-expense approach 會按性質列示（depreciation、employee benefits、cost of inventories 等），Pop Mart 只在附註 'Expenses by nature' 披露。Two-statement approach 是指 P&L 與 OCI 分開兩份報表（Pop Mart 其實用 one-statement approach）；direct method 是 cash flow statement 的概念。",
+    "difficulty": 1,
+    "source": "W2-3 S19–21; PM AR2025 p218",
+    "tags": ["popmart-pl", "expense-classification"]
+  },
+  {
+    "id": "pm-q002",
+    "stem": "Because POP MART classifies its expenses by function, IFRS requires it to disclose additional information in the notes. Which disclosure does this requirement refer to?",
+    "options": ["The nature of expenses, including depreciation, amortisation and employee benefits expense", "The fair value of its artist IPs such as THE MONSTERS", "Cash paid to suppliers and employees under the direct method", "A reconciliation of profit for the year to non-IFRS adjusted net profit"],
+    "answer": 0,
+    "explanation": "用 function 法的企業須在附註額外披露費用的 nature，至少包括 depreciation、amortisation 及 employee benefits expense（IAS 1）。Pop Mart 的附註 'Expenses by nature'（總額 20,207,683 = cost of sales + distribution and selling + G&A）正是這項披露。IFRS 不要求披露自行培育 IP 的 fair value；direct method 的現金資料不是必要披露（Pop Mart 用 indirect method）；non-IFRS 對賬是 MD&A 的自願資料（IFRS 18 下才成為 MPM 附註）。",
+    "difficulty": 2,
+    "source": "W2-3 S20–21; PM Ann2025 p11",
+    "tags": ["popmart-pl", "expense-classification"]
+  },
+  {
+    "id": "pm-q003",
+    "stem": "Which of the following is NOT part of the complete set of financial statements required by IFRS, as presented in POP MART's 2024 annual report (pp.188–334)?",
+    "options": ["Consolidated statement of changes in equity", "Notes comprising material accounting policies and other explanatory information", "Consolidated statement of cash flows", "Management discussion and analysis"],
+    "answer": 3,
+    "explanation": "Complete set = statement of financial position、statement of comprehensive income、statement of changes in equity、statement of cash flows 及 notes（連 comparative information）(W3-4 S32)。Pop Mart 2024 年報 pp.188–196 是四份報表，pp.197–334 是附註。MD&A 放在 financial statements 之前（年報 p11 起），屬管理層評論，不是 financial statements 的一部分。",
+    "difficulty": 2,
+    "source": "W3-4 S32; PM AR2024 p188–196",
+    "tags": ["popmart-fs", "complete-set"]
+  },
+  {
+    "id": "pm-q004",
+    "stem": "POP MART reported the following for 2025 (amounts in RMB'000 unless stated):\nProfit for the year: 13,012,042\nProfit attributable to owners of the Company: 12,775,689\nProfit attributable to non-controlling interests: 236,353\nWeighted-average ordinary shares in issue (thousands): 1,330,007\nRestricted shares assumed vested (thousands): 3,138\nPop Mart has no preference shares. Basic earnings per share for 2025 is closest to:",
+    "options": ["RMB9.78", "RMB9.76", "RMB9.58", "RMB9.61"],
+    "answer": 3,
+    "explanation": "Basic EPS = profit attributable to owners ÷ weighted-average ordinary shares = 12,775,689 ÷ 1,330,007 = RMB9.61。RMB9.78 錯在用了 profit for the year（包括 NCI 部分，13,012,042 ÷ 1,330,007）；RMB9.58 是 diluted EPS（分母加 3,138 = 1,333,145）；RMB9.76 同時用錯 numerator 及 diluted 分母（13,012,042 ÷ 1,333,145）。",
+    "difficulty": 3,
+    "source": "W2-3 S25; PM Ann2025 p14–15",
+    "tags": ["popmart-pl", "eps", "calculation"]
+  },
+  {
+    "id": "pm-q005",
+    "stem": "In POP MART's 2025 statement of profit or loss and other comprehensive income, currency translation differences of RMB(33,627) thousand are shown under 'Items that may be reclassified to profit or loss'. These accumulated exchange differences will be reclassified to profit or loss when:",
+    "options": ["The reporting period ends and OCI is closed to retained earnings", "The related foreign operation is disposed of", "Pop Mart declares a dividend out of share premium", "The exchange rate returns to its original level"],
+    "answer": 1,
+    "explanation": "Foreign operation（海外業務）的換算差額累積在 translation reserves（accumulated OCI）；該 foreign operation 被出售時，累計差額會 reclassified (recycled) to profit or loss，成為出售損益的一部分 (PM AR2025 p241)。OCI 不會在年結時 close 到 retained earnings；派息及匯率回落都不是 recycle 的觸發事件。",
+    "difficulty": 2,
+    "source": "W2-3 S36–38; PM AR2025 p219, p241",
+    "tags": ["popmart-pl", "oci"]
+  },
+  {
+    "id": "pm-q006",
+    "stem": "POP MART's 2025 results (RMB'000):\nRevenue: 37,120,052\nGross profit: 26,764,916\nOperating profit: 16,890,474\nProfit before income tax: 17,036,622\nProfit for the year: 13,012,042\nPop Mart's operating profit margin for 2025 is closest to:",
+    "options": ["72.1%", "45.9%", "45.5%", "35.1%"],
+    "answer": 2,
+    "explanation": "Operating margin = operating profit ÷ revenue = 16,890,474 ÷ 37,120,052 = 45.5%（2024：31.9%）。72.1% 是 gross margin（26,764,916 ÷ 37,120,052）；45.9% 用了 profit before income tax（已包括 finance income – net 及 share of JV profit，不屬 operating）；35.1% 是 net margin（13,012,042 ÷ 37,120,052）。",
+    "difficulty": 2,
+    "source": "W3-4 S35; PM AR2025 p218",
+    "tags": ["ratios", "profitability", "calculation"]
+  },
+  {
+    "id": "pm-q007",
+    "stem": "POP MART's 2025 income tax data (RMB'000):\nCurrent income tax liabilities, 1 January 2025: 562,141\nCurrent income tax expense for 2025: 5,631,102\nDeferred income tax credit for 2025: (1,606,522)\nTotal income tax expense for 2025: 4,024,580\nCurrent income tax liabilities, 31 December 2025: 2,115,988\nIgnoring any other movements, income tax paid in 2025 is closest to:",
+    "options": ["2,470,733", "4,077,255", "4,024,580", "5,631,102"],
+    "answer": 1,
+    "explanation": "Tax paid = opening tax payable + current tax expense − closing tax payable = 562,141 + 5,631,102 − 2,115,988 = 4,077,255（CFS 實際列 4,077,256，差 1 屬進位）。Deferred tax credit 是非現金項目（Dr DTA, Cr tax expense），不影響應付稅款，所以用 total tax expense 4,024,580 計算（得 2,470,733）是錯的；4,024,580 及 5,631,102 是 P&L 數字，不是現金。",
+    "difficulty": 3,
+    "source": "PM AR2025 p221, p225; PM Ann2025 p12",
+    "tags": ["popmart-cf", "income-tax", "calculation"]
+  },
+  {
+    "id": "pm-q008",
+    "stem": "In POP MART's consolidated balance sheet at 31 December 2025, 'Term deposits with initial term over three months and within one year' of RMB3,449,922 thousand are best described as:",
+    "options": ["Cash equivalents included in cash and cash equivalents", "Current assets presented separately from cash and cash equivalents", "Non-current financial assets at fair value through profit or loss", "Restricted cash that is not available for use"],
+    "answer": 1,
+    "explanation": "Cash equivalents 一般指原定期限三個月或以下、高流動性而價值變動風險不大的投資。這些 term deposits 的 initial term 超過三個月，所以不屬 cash equivalents；但它們在一年內到期，因此是 current asset，獨立一行列示 (PM AR2025 p329)。它們是銀行定期存款，不是 FVTPL 投資；亦沒有被抵押，不是 restricted cash。",
+    "difficulty": 2,
+    "source": "W3-4 S17; PM AR2025 p220, p329",
+    "tags": ["popmart-bs", "cash"]
+  },
+  {
+    "id": "pm-q009",
+    "stem": "POP MART's note on deferred income tax states that RMB1,720,614 thousand of its deferred income tax assets is expected to be recovered within 12 months. In the consolidated balance sheet at 31 December 2025, the deferred income tax assets of RMB1,753,551 thousand are presented as:",
+    "options": ["Current assets of 1,720,614 and non-current assets of 32,937", "Current assets, because most of the balance will be recovered within 12 months", "Non-current assets, because deferred tax assets are not classified as current under IFRS", "A deduction from current income tax liabilities"],
+    "answer": 2,
+    "explanation": "IFRS 規定 deferred tax assets / liabilities 不可分類為 current，一律列 non-current（W3-4 S11 亦把 deferred tax assets 列作 other non-current assets）。Pop Mart 雖然在附註披露 12 個月內收回的金額，balance sheet 上仍全數 1,753,551 列在 non-current assets。DTA 只會與同一稅務管轄區的 DTL 抵銷（715,276），不會與 current income tax liabilities 抵銷。",
+    "difficulty": 3,
+    "source": "W3-4 S11; PM AR2025 p220, p316",
+    "tags": ["popmart-bs", "deferred-tax"]
+  },
+  {
+    "id": "pm-q010",
+    "stem": "POP MART reports contract liabilities of RMB393,119 thousand at 31 December 2025, consisting mainly of advances for online sales and amounts allocated to its customer loyalty programme. These contract liabilities represent:",
+    "options": ["Unearned revenue — obligations to transfer goods or services for which consideration has already been received", "Revenue that has been earned but not yet billed to customers", "Provisions for expected sales returns and refunds", "Amounts payable to artists under IP licence agreements"],
+    "answer": 0,
+    "explanation": "Contract liability = 已收客戶代價但未履行的 performance obligation，即 Kieso 的 unearned revenue（collections received in advance），屬 current liability (W3-4 S20)。Dr Cash, Cr Contract liabilities；交貨或積分兌換時 Dr Contract liabilities, Cr Revenue。已賺取但未開單的是 contract asset / receivable；應付藝術家的款項是 license fees payables（另列一行）。",
+    "difficulty": 2,
+    "source": "W2-3 S9; W3-4 S20; PM AR2025 p339",
+    "tags": ["popmart-bs", "revenue-recognition"]
+  },
+  {
+    "id": "pm-q011",
+    "stem": "Which of the following POP MART items is classified as a current liability at 31 December 2025?",
+    "options": ["Contract liabilities of RMB393,119 thousand", "Lease liabilities of RMB2,275,301 thousand due after more than one year", "License fees payables of RMB5,525 thousand due after more than one year", "Deferred income tax assets of RMB1,753,551 thousand"],
+    "answer": 0,
+    "explanation": "Contract liabilities（預收款）預期在一年或營業週期內以交貨履行，屬 current liability。一年後才到期的 lease liabilities（2,275,301）及 license fees payables（5,525）列為 non-current liabilities；DTA 是資產（non-current），不是負債。",
+    "difficulty": 2,
+    "source": "W3-4 S19–20; PM AR2025 p221",
+    "tags": ["popmart-bs", "classification"]
+  },
+  {
+    "id": "pm-q012",
+    "stem": "THE MONSTERS generated revenue of about RMB14,161 million for POP MART in 2025, yet Pop Mart's total intangible assets at 31 December 2025 were only RMB208,665 thousand. Which is the best explanation?",
+    "options": ["Internally developed IP value is generally not recognised; only acquired IP rights and licensed IPs are capitalised and then amortised, so much of the IP's economic value is unrecorded", "Artist IPs are financial instruments and are therefore measured at fair value through profit or loss", "IFRS requires all intangible assets to be expensed immediately when acquired", "Artist IPs are classified as inventories because they are sold to customers"],
+    "answer": 0,
+    "explanation": "Pop Mart 只資本化購入的 IP rights（按 cost）及 licensed IPs（fixed minimum payments 的 PV），並按 finite useful life 攤銷；自行培育的 IP / 品牌價值不入賬 → slide S5 的 limitation：'financial value left unrecorded'。Intangible assets 的定義本身已排除 financial instruments (S10)；IFRS 並非要求即時費用化所有 intangibles；賣給客戶的是 pop toys（inventories），不是 IP 本身。",
+    "difficulty": 3,
+    "source": "W3-4 S5, S10; PM AR2025 p295; PM Ann2025 p33",
+    "tags": ["popmart-bs", "intangibles"]
+  },
+  {
+    "id": "pm-q013",
+    "stem": "According to Note 21 in POP MART's 2024 annual report (p.292), which component of 'Prepayments and other receivables' had a portion classified as non-current?",
+    "options": ["Recoverable value-added tax and other taxes", "Prepayments for design fees", "Deposits for lease", "Prepayments for advertising and marketing expense"],
+    "answer": 2,
+    "explanation": "2024 年的 non-current portion 是 deposits for lease（126,114）及 prepayment for PPE（10,449），因為它們要超過一年後才收回或會轉為 PPE。Recoverable VAT、design fees 預付及廣告預付都在一年內收回或耗用，屬 current（slide S15 的例子）。",
+    "difficulty": 2,
+    "source": "W3-4 S15; PM AR2024 p292",
+    "tags": ["popmart-bs", "prepayments"]
+  },
+  {
+    "id": "pm-q014",
+    "stem": "POP MART's Note 24 at 31 December 2024 shows (RMB'000):\nCash at banks and in hand (all currencies): 9,645,809\nRestricted cash pledged for letters of credit: 25,649\nTerm deposits with initial terms over three months and within one year: 3,511,143\nThe amount reported as cash and cash equivalents is:",
+    "options": ["9,645,809", "9,620,160", "6,134,666", "6,109,017"],
+    "answer": 3,
+    "explanation": "Cash and cash equivalents = 9,645,809 − 25,649（restricted cash，不可隨時動用）− 3,511,143（initial term 超過三個月，不是 cash equivalents）= 6,109,017。9,620,160 只扣了 restricted cash；6,134,666 只扣了 term deposits；9,645,809 完全沒有扣除。",
+    "difficulty": 2,
+    "source": "W3-4 S17; PM AR2024 p297",
+    "tags": ["popmart-bs", "cash", "calculation"]
+  },
+  {
+    "id": "pm-q015",
+    "stem": "POP MART's 'Share premium' of RMB9,955,138 thousand at 31 December 2025 (included in other reserves) represents:",
+    "options": ["Accumulated profits that have not yet been distributed as dividends", "The cost of ordinary shares repurchased and held in treasury", "The excess of the amounts paid in by shareholders over the par value of the shares issued", "The portion of subsidiaries' equity not owned by Pop Mart"],
+    "answer": 2,
+    "explanation": "Share premium = excess of amounts paid-in over the par (W3-4 S18)。Pop Mart 每股 par value 只有 US$0.0001，所以 share capital 只有 882，而 share premium 高達 9,955,138。未分派利潤是 retained earnings；回購股份的成本是 treasury shares；附屬公司少數股東的權益是 non-controlling interests。",
+    "difficulty": 1,
+    "source": "W3-4 S18; PM AR2024 p301; PM AR2025 p332",
+    "tags": ["popmart-equity", "share-premium"]
+  },
+  {
+    "id": "pm-q016",
+    "stem": "In POP MART's 2025 consolidated statement of changes in equity, dividends declared of RMB1,083,288 thousand appear in the 'Other reserves' column. Retained earnings moved from 6,402,105 to 19,153,802 while profit attributable to owners was 12,775,689. Which statement is correct?",
+    "options": ["Retained earnings were reduced by the dividends of 1,083,288", "The dividends were recognised as an expense in profit or loss", "The dividends were presented as other comprehensive loss", "The dividends were charged against share premium; retained earnings changed only by profit attributable to owners less a 23,992 transfer to statutory reserves"],
+    "answer": 3,
+    "explanation": "Pop Mart（Cayman Islands 公司）以 share premium 派息，所以 dividends 列在 other reserves 欄（附註 27：share premium 減少 1,083,288）。Retained earnings：6,402,105 + 12,775,689 − 23,992 = 19,153,802，沒有扣股息。Dividends 是 distribution to owners，不是 expense，也不是 OCI。Kieso 的一般情況是 dividends 減少 retained earnings — 這是 Pop Mart 的特殊之處。",
+    "difficulty": 3,
+    "source": "W2-3 S32, S39–41; PM AR2025 p223, p332",
+    "tags": ["popmart-equity", "soce"]
+  },
+  {
+    "id": "pm-q017",
+    "stem": "Where does POP MART present its non-controlling interests of RMB374,632 thousand in the consolidated balance sheet at 31 December 2025?",
+    "options": ["Under non-current liabilities", "Within equity, separately from equity attributable to owners of the Company", "Under current liabilities", "As a deduction from total assets"],
+    "answer": 1,
+    "explanation": "Non-controlling interest = 附屬公司權益中不屬於母公司的部分 (W3-4 S18)，在綜合 balance sheet 的 equity 內、與 equity attributable to owners 分開列示：22,277,735 + 374,632 = total equity 22,652,367。NCI 不是負債，亦不是資產的減項。",
+    "difficulty": 1,
+    "source": "W3-4 S18; PM AR2025 p221",
+    "tags": ["popmart-equity", "nci"]
+  },
+  {
+    "id": "pm-q018",
+    "stem": "POP MART's statement of cash flows begins operating activities with 'Cash generated from operations', and Note 34(a) reconciles profit before income tax to that amount by adding back depreciation and amortisation and adjusting for changes in inventories, receivables and payables. This shows that Pop Mart uses:",
+    "options": ["The direct method", "The two-statement approach", "The accrual method", "The indirect method"],
+    "answer": 3,
+    "explanation": "由 profit before income tax 出發，加回非現金項目（depreciation、amortisation、share-based compensation 等）並調整 working capital 變動 = indirect method (W3-4 S27)。Direct method 會逐項列出 cash received from customers、cash paid to suppliers and employees (W3-4 S28–29)。Two-statement approach 是 comprehensive income 的列報方式；accrual method 不是現金流量表的編製方法。",
+    "difficulty": 2,
+    "source": "W3-4 S27–29; PM AR2025 p225, p342",
+    "tags": ["popmart-cf", "indirect-method"]
+  },
+  {
+    "id": "pm-q019",
+    "stem": "In its 2025 statement of cash flows (before adopting IFRS 18), POP MART classifies interest received of RMB237,628 thousand as:",
+    "options": ["An operating activity", "An investing activity", "A financing activity", "A significant non-cash activity disclosed in the notes"],
+    "answer": 0,
+    "explanation": "Pop Mart 把 interest received 列在 operating activities（緊接 cash generated from operations 之後）。現行 IAS 7 容許 interest received 列 operating 或 investing（會計政策選擇）；IFRS 18 修訂 IAS 7 後，一般企業必須列 investing — Pop Mart 亦在附註說明將會改列 investing (PM AR2025 p233)。利息是現金收款，不是 non-cash activity。",
+    "difficulty": 2,
+    "source": "W3-4 S23; PM AR2025 p225, p233",
+    "tags": ["popmart-cf", "interest-dividends"]
+  },
+  {
+    "id": "pm-q020",
+    "stem": "Which of the following 2025 cash flows of POP MART is classified as a financing activity?",
+    "options": ["Interest received on bank and term deposits", "Purchases of intangible assets", "Payment of lease liabilities, including the interest element of RMB81,887 thousand", "Placement of term deposits with initial terms over three months"],
+    "answer": 2,
+    "explanation": "Lease liabilities 的利息先計入負債，再連同本金經 'Payment of lease liabilities'（608,288）在 financing activities 支付 (PM AR2025 p343)。Interest received 列 operating；purchases of intangible assets 及 term deposits 的存入屬 investing activities。",
+    "difficulty": 3,
+    "source": "W3-4 S23–24; PM AR2025 p225–226, p343",
+    "tags": ["popmart-cf", "classification"]
+  },
+  {
+    "id": "pm-q021",
+    "stem": "POP MART's 2025 statement of cash flows shows (RMB'000):\nNet cash generated from operating activities: 10,865,152\nPurchases of property, plant and equipment: 985,250\nPurchases of intangible assets: 186,287\nDividends paid to owners: 1,083,288\nNet cash used in investing activities: 988,896\nUsing FCF = OCF − Capital expenditures − Cash dividends, Pop Mart's 2025 free cash flow is:",
+    "options": ["8,610,327", "9,693,615", "8,792,968", "8,796,614"],
+    "answer": 0,
+    "explanation": "Capex = 985,250 + 186,287 = 1,171,537；FCF = 10,865,152 − 1,171,537 − 1,083,288 = 8,610,327 (W3-4 S36)。9,693,615 忘記扣 dividends；8,792,968 錯用整個 investing cash flow（包括 FVTPL 及 term deposits 的買賣）代替 capex；8,796,614 漏了 purchases of intangible assets。",
+    "difficulty": 2,
+    "source": "W3-4 S36; PM AR2025 p225–226",
+    "tags": ["popmart-cf", "fcf", "calculation"]
+  },
+  {
+    "id": "pm-q022",
+    "stem": "POP MART's consolidated balance sheet at 31 December 2025 shows (RMB'000):\nTotal current assets: 24,914,643\nInventories: 5,472,839\nTotal current liabilities: 7,168,161\nTotal liabilities: 9,448,987\nPop Mart's current ratio is closest to:",
+    "options": ["2.71", "2.64", "0.29", "3.48"],
+    "answer": 3,
+    "explanation": "Current ratio = current assets ÷ current liabilities = 24,914,643 ÷ 7,168,161 = 3.48（2024：3.63）。2.71 是 (CA − inventories) ÷ CL；2.64 錯用 total liabilities 作分母（24,914,643 ÷ 9,448,987）；0.29 是把分子分母倒轉（7,168,161 ÷ 24,914,643）。",
+    "difficulty": 1,
+    "source": "W3-4 S34; PM AR2025 p220–221",
+    "tags": ["ratios", "liquidity", "calculation"]
+  },
+  {
+    "id": "pm-q023",
+    "stem": "POP MART at 31 December 2025 (RMB'000):\nCash and cash equivalents: 13,775,087\nTerm deposits (initial term over three months, within one year): 3,449,922\nFinancial assets at FVTPL – current: 9,743\nTrade receivables (net): 921,240\nInventories: 5,472,839\nPrepayments and other receivables – current: 1,283,154\nTotal current liabilities: 7,168,161\nUsing quick ratio = (Cash + Short-term investments + Receivables) ÷ Current liabilities, the quick ratio is closest to:",
+    "options": ["1.92", "2.53", "2.71", "3.48"],
+    "answer": 1,
+    "explanation": "Quick assets = 13,775,087 + 3,449,922 + 9,743 + 921,240 = 18,155,992；÷ 7,168,161 = 2.53（2024：3.00）。Inventories 及 prepayments 不屬 quick assets。1.92 只計 cash and cash equivalents；2.71 是 (CA − inventories) ÷ CL（仍包括 prepayments 及 restricted cash）；3.48 是 current ratio。",
+    "difficulty": 3,
+    "source": "W3-4 S34; PM AR2025 p220–221",
+    "tags": ["ratios", "liquidity", "calculation"]
+  },
+  {
+    "id": "pm-q024",
+    "stem": "POP MART at 31 December 2025 (RMB'000):\nTotal assets: 32,101,354\nTotal current liabilities: 7,168,161\nTotal liabilities: 9,448,987\nTotal equity: 22,652,367\nPop Mart's debt to assets ratio is closest to:",
+    "options": ["29.4%", "41.7%", "70.6%", "22.3%"],
+    "answer": 0,
+    "explanation": "Debt to assets = total liabilities ÷ total assets = 9,448,987 ÷ 32,101,354 = 29.4%（即 MD&A 的 gearing ratio；2024：26.8%）(W3-4 S36)。41.7% 是 debt-to-equity（÷ total equity）；70.6% 是 total equity ÷ total assets；22.3% 只用了 current liabilities。",
+    "difficulty": 2,
+    "source": "W3-4 S36; PM AR2025 p220–221; PM Ann2025 p39",
+    "tags": ["ratios", "solvency", "calculation"]
+  },
+  {
+    "id": "pm-q025",
+    "stem": "POP MART (RMB'000):\nProfit for the year 2025: 13,012,042\nProfit attributable to owners of the Company 2025: 12,775,689\nEquity attributable to owners, 31 December 2025: 22,277,735\nEquity attributable to owners, 31 December 2024: 10,683,505\nPop Mart has no preference shares. Using ROE = (Net income − Preference dividends) ÷ Average ordinary shareholders' equity, with net income measured as profit attributable to owners, the 2025 ROE is closest to:",
+    "options": ["57.3%", "119.6%", "77.5%", "79.0%"],
+    "answer": 2,
+    "explanation": "Average owners' equity = (22,277,735 + 10,683,505) ÷ 2 = 16,480,620；ROE = 12,775,689 ÷ 16,480,620 = 77.5%（2024：33.9%）。57.3% 用了年底 equity；119.6% 用了年初 equity；79.0% 錯用 profit for the year（包括 NCI 應佔部分）配 owners' equity。",
+    "difficulty": 3,
+    "source": "W3-4 S35; PM AR2025 p218, p221",
+    "tags": ["ratios", "profitability", "calculation"]
+  },
+  {
+    "id": "pm-q026",
+    "stem": "POP MART 2025 (RMB'000):\nOperating profit: 16,890,474\nDepreciation of property, plant and equipment: 398,202\nDepreciation of right-of-use assets: 592,713\nAmortisation of intangible assets: 127,050\nProfit for the year: 13,012,042\nNet cash generated from operating activities: 10,865,152\nUsing quality of income ratio = Operating cash flow ÷ EBITDA, where EBITDA = operating profit + depreciation and amortisation, the ratio is closest to:",
+    "options": ["0.64", "0.84", "0.62", "0.60"],
+    "answer": 3,
+    "explanation": "EBITDA = 16,890,474 + 398,202 + 592,713 + 127,050 = 18,008,439；QoE = 10,865,152 ÷ 18,008,439 = 0.60（2024：0.99）。0.64 漏加 D&A（OCF ÷ operating profit）；0.84 是 OCF ÷ profit for the year；0.62 漏了 right-of-use assets 的 depreciation（÷ 17,415,726）。",
+    "difficulty": 3,
+    "source": "W2-3 S6; PM Ann2025 p2, p9; PM AR2025 p225",
+    "tags": ["earnings-quality", "calculation"]
+  },
+  {
+    "id": "pm-q027",
+    "stem": "POP MART (RMB'000):\nProfit for the year 2025: 13,012,042\nNet cash generated from operating activities 2025: 10,865,152\nCapital expenditures 2025 (PPE + intangible assets): 1,171,537\nDividends paid 2025: 1,083,288\nTotal assets, 31 December 2025: 32,101,354\nTotal assets, 31 December 2024: 14,870,672\nUsing accruals ratio = (Net income − Free cash flow) ÷ Average total assets, where FCF = OCF − Capital expenditures − Dividends, the 2025 accruals ratio is closest to:",
+    "options": ["14.1%", "18.7%", "13.7%", "9.1%"],
+    "answer": 1,
+    "explanation": "FCF = 10,865,152 − 1,171,537 − 1,083,288 = 8,610,327；NI − FCF = 4,401,715；average total assets = (32,101,354 + 14,870,672) ÷ 2 = 23,486,013；accruals ratio = 18.7%（2024：−6.0%）。14.1% 漏扣 dividends；13.7% 用了年底 total assets；9.1% 是 (NI − OCF) ÷ average total assets，沒有扣 capex 及 dividends。",
+    "difficulty": 3,
+    "source": "W2-3 S7; W3-4 S36; EQ xlsx; PM AR2025 p220, p225–226",
+    "tags": ["earnings-quality", "calculation"]
+  },
+  {
+    "id": "pm-q028",
+    "stem": "POP MART's quality of income ratio fell from 0.99 (2024) to 0.60 (2025), and its accruals ratio rose from −6.0% to 18.7%. During 2025 inventories rose from RMB1.52 billion to RMB5.47 billion and income tax paid rose from RMB0.69 billion to RMB4.08 billion. Which interpretation is most appropriate?",
+    "options": ["Earnings quality improved because profit grew faster than operating cash flow", "The ratios show that Pop Mart has become insolvent and must borrow to pay its liabilities", "A larger share of 2025 earnings was not backed by cash, mainly because cash was absorbed by working capital (especially inventories) and higher tax payments, indicating lower earnings quality", "The ratios cannot be interpreted because Pop Mart prepares its cash flow statement using the indirect method"],
+    "answer": 2,
+    "explanation": "QoE 下降、accruals ratio 上升 = 盈利中由 accruals 而非現金支持的比例增加 → earnings quality 下降 (W2-3 S6–7)。主因是存貨急增（working capital 淨流出約 3.5 billion）及稅款支出上升。盈利增長快過現金流代表質素轉差而非改善；Pop Mart 現金充裕、沒有 bank borrowings，絕非 insolvent；indirect method 不影響 OCF 總額，比率仍可解讀。",
+    "difficulty": 3,
+    "source": "W2-3 S6–7; EQ xlsx; PM AR2025 p342",
+    "tags": ["earnings-quality", "interpretation"]
+  },
+  {
+    "id": "pm-q029",
+    "stem": "When POP MART adopts IFRS 18 (effective for annual periods beginning on or after 1 January 2027), which change to its statement of cash flows is expected?",
+    "options": ["Dividends paid will be reclassified from financing to operating activities", "Interest received will be reclassified from operating to investing activities, and the indirect method will start from operating profit", "Income tax paid will be reclassified to financing activities", "The direct method will become mandatory for all entities"],
+    "answer": 1,
+    "explanation": "IFRS 18 對 IAS 7 的修訂：一般企業 interest received 及 dividends received → investing；interest paid 及 dividends paid → financing；indirect method 以 operating profit 為起點 (KPMG 5.1)。Pop Mart 現時把 interest received 列 operating，所以會改列 investing (PM AR2025 p233)。Dividends paid 仍屬 financing；income tax 不受影響；IFRS 18 沒有強制使用 direct method。",
+    "difficulty": 3,
+    "source": "KPMG 5.1; PM AR2025 p233",
+    "tags": ["ifrs18", "popmart-cf"]
+  },
+  {
+    "id": "pm-q030",
+    "stem": "Under IFRS 18, which of the following POP MART items that are currently included within operating profit is expected to be presented below operating profit, in the investing category?",
+    "options": ["Gains on change in fair value of financial assets at fair value through profit or loss", "Donations", "Government grants recognised in other income", "Provision for impairment losses on trade receivables"],
+    "answer": 0,
+    "explanation": "IFRS 18 下，一般企業的投資回報（例如 FVTPL 投資的 fair value 變動）屬 investing category，須列在 operating profit 之下 — Pop Mart 亦在附註指出這一點 (PM Ann2025 p8)。Donations、government grants 及貿易應收款的 impairment 與主要業務相關，屬 operating category（operating 是 residual category）。",
+    "difficulty": 3,
+    "source": "KPMG 2.1; PM Ann2025 p8; PM AR2025 p232",
+    "tags": ["ifrs18", "popmart-pl"]
+  }
+]

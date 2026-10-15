@@ -1,0 +1,542 @@
+[
+ {
+  "id": "ch4-f001",
+  "front": "SFP 幫手評估三樣嘢：liquidity、____、____ (W3-4 S4)",
+  "back": "Solvency and financial flexibility. Liquidity – current ratio; solvency – debt-to-equity; financial flexibility – working capital ratio, receivable turnover, inventory turnover ratio (W3-4 S4).",
+  "tags": [
+   "list"
+  ],
+  "star": 3
+ },
+ {
+  "id": "ch4-f002",
+  "front": "Liquidity vs solvency —— 定義？",
+  "back": "Liquidity: the amount of time expected to elapse until an asset is realized or converted into cash or until a liability has to be paid. Solvency: the ability of a company to pay its debts as they mature (Kieso).",
+  "tags": [
+   "definition"
+  ],
+  "star": 2
+ },
+ {
+  "id": "ch4-f003",
+  "front": "Financial flexibility = ?",
+  "back": "The ability of a company to take effective actions to alter the amounts and timing of cash flows so it can respond to unexpected needs and opportunities (Kieso).",
+  "tags": [
+   "definition"
+  ],
+  "star": 3
+ },
+ {
+  "id": "ch4-f004",
+  "front": "SFP limitations：(1) historical cost；(2) ____；(3) ____",
+  "back": "(2) Use of judgments & estimates – assessment of uncollectibles, choice of accounting methods; (3) financial value left unrecorded – internally generated goodwill (Siemens), non-cancelable purchase obligations only disclosed (Apple) (W3-4 S5).",
+  "tags": [
+   "list"
+  ],
+  "star": 3
+ },
+ {
+  "id": "ch4-f005",
+  "front": "MC：\"The SFP is useful for analyzing all of the following EXCEPT…\" 答乜？",
+  "back": "Profitability – performance over a period comes from the income statement. The SFP supports liquidity, solvency, financial flexibility and capital-structure analysis (ROE and ROI use SFP figures as denominators).",
+  "tags": [
+   "trap"
+  ],
+  "star": 3
+ },
+ {
+  "id": "ch4-f006",
+  "front": "Asset —— S6 四個特徵",
+  "back": "Classified by expected function and liquidity; a resource controlled by the entity (ownership or contractual rights, e.g., ROU); the result of past events; future economic benefits expected to flow to the entity (W3-4 S6).",
+  "tags": [
+   "definition"
+  ],
+  "star": 2
+ },
+ {
+  "id": "ch4-f007",
+  "front": "Lessee 冇 legal title 嘅 right-of-use (ROU) asset，算唔算 asset？",
+  "back": "Yes. An asset requires control (e.g., contractual rights), not legal ownership (W3-4 S6).",
+  "tags": [
+   "trap"
+  ],
+  "star": 2
+ },
+ {
+  "id": "ch4-f008",
+  "front": "Liability —— S7 特徵",
+  "back": "A present obligation of the entity (trade payables, unearned revenue, borrowings); arising from past events (issuing bonds or debentures); settlement results in an outflow of economic resources; classified by nature and timing (W3-4 S7).",
+  "tags": [
+   "definition"
+  ],
+  "star": 2
+ },
+ {
+  "id": "ch4-f009",
+  "front": "Equity（US: stockholders' equity）= ?",
+  "back": "The residual interest in the assets of the entity after deducting all its liabilities: A − L = SE. IFRS wording: equity / shareholders' equity (W3-4 S8).",
+  "tags": [
+   "definition"
+  ],
+  "star": 2
+ },
+ {
+  "id": "ch4-f010",
+  "front": "Classified SFP —— assets 方嘅次序 (S9)",
+  "back": "Non-current assets: investments; property, plant and equipment; intangible assets; other assets. Then current assets (W3-4 S9).",
+  "tags": [
+   "list"
+  ],
+  "star": 3
+ },
+ {
+  "id": "ch4-f011",
+  "front": "Classified SFP —— equity and liabilities 方嘅次序 (S9)",
+  "back": "Equity (share capital, share premium, retained earnings, accumulated OCI, non-controlling interest) → non-current liabilities → current liabilities (W3-4 S9).",
+  "tags": [
+   "list"
+  ],
+  "star": 3
+ },
+ {
+  "id": "ch4-f012",
+  "front": "Land held for future development 點分類？",
+  "back": "Long-term investments (non-current) – a tangible asset not used in operations. Land used in operations is PPE (Scientific Products, W3-4 S21).",
+  "tags": [
+   "classification"
+  ],
+  "star": 2
+ },
+ {
+  "id": "ch4-f013",
+  "front": "PPE (S10) = ?",
+  "back": "Tangible assets used in regular operations, e.g., land, buildings, machinery, tools and minerals; reported net of accumulated depreciation (land is not depreciated).",
+  "tags": [
+   "definition"
+  ],
+  "star": 2
+ },
+ {
+  "id": "ch4-f014",
+  "front": "Intangible assets = ?",
+  "back": "Assets that lack physical substance and are not financial instruments: patents, copyrights, franchises, goodwill, trademarks, trade names, artist IPs (THE MONSTERS, MOLLY, CRYBABY), licensed IPs (W3-4 S10).",
+  "tags": [
+   "definition"
+  ],
+  "star": 3
+ },
+ {
+  "id": "ch4-f015",
+  "front": "Limited-life vs indefinite-life intangibles 點處理？",
+  "back": "Limited-life: amortize over useful life (Pop Mart IP rights 10 years; licensed IPs 2–10 years). Indefinite-life intangibles and goodwill: not amortized; periodically (at least annually) assessed for impairment (W3-4 S10).",
+  "tags": [
+   "concept"
+  ],
+  "star": 3
+ },
+ {
+  "id": "ch4-f016",
+  "front": "Other (non-current) assets —— S11 清單",
+  "back": "Advances to employees; deferred tax assets; deposits; non-current receivables; property held for sale; restricted cash or securities not readily accessible; financial instruments used to manage financial risk (W3-4 S11).",
+  "tags": [
+   "list"
+  ],
+  "star": 2
+ },
+ {
+  "id": "ch4-f017",
+  "front": "Current asset 定義 (S12)",
+  "back": "An asset the entity expects to convert into cash, sell or consume within one year or its normal operating cycle, whichever is longer (W3-4 S12).",
+  "tags": [
+   "definition"
+  ],
+  "star": 3
+ },
+ {
+  "id": "ch4-f018",
+  "front": "S12 basis of valuation：inventories / prepaid / receivables / short-term investments / cash",
+  "back": "Lower-of-cost-or-net realizable value; cost; estimated amount collectible; generally fair value; fair value (W3-4 S12).",
+  "tags": [
+   "list"
+  ],
+  "star": 2
+ },
+ {
+  "id": "ch4-f019",
+  "front": "FVTPL trading securities 年底升值 800 —— 分錄？",
+  "back": "Dr Investment (FVTPL) 800; Cr Gain on financial assets at fair value (profit or loss) 800. Held-for-trading securities need a year-end fair value adjustment through P&L (W3-4 S16).",
+  "tags": [
+   "journal-entry"
+  ],
+  "star": 3
+ },
+ {
+  "id": "ch4-f020",
+  "front": "Cash and cash equivalents 包括乜？(S17)",
+  "back": "Cash on hand, cash at banks, short-term deposits. Cash equivalents: highly liquid, original maturity of three months or less (Kieso). Pop Mart shows term deposits over three months separately (PM AR2024 p297).",
+  "tags": [
+   "list"
+  ],
+  "star": 2
+ },
+ {
+  "id": "ch4-f021",
+  "front": "Restricted cash（三年內唔可以提取）點列示？",
+  "back": "As a non-current other asset – restricted cash or securities not readily accessible (W3-4 S11); it is not part of cash and cash equivalents.",
+  "tags": [
+   "trap"
+  ],
+  "star": 2
+ },
+ {
+  "id": "ch4-f022",
+  "front": "Equity 六個 components (S18)",
+  "back": "Share capital; share premium; retained earnings; accumulated other comprehensive income; treasury shares (deducted); non-controlling interest (W3-4 S18).",
+  "tags": [
+   "list"
+  ],
+  "star": 3
+ },
+ {
+  "id": "ch4-f023",
+  "front": "Share premium = ?",
+  "back": "The excess of amounts paid-in over par value (US: additional paid-in capital) (W3-4 S18; PM AR2024 p301).",
+  "tags": [
+   "definition"
+  ],
+  "star": 2
+ },
+ {
+  "id": "ch4-f024",
+  "front": "Non-controlling interest = ?",
+  "back": "The portion of equity of subsidiaries not owned by the reporting entity (minority interest); presented within equity, after equity attributable to owners (W3-4 S18).",
+  "tags": [
+   "definition"
+  ],
+  "star": 2
+ },
+ {
+  "id": "ch4-f025",
+  "front": "Treasury shares 喺 SFP 點列？",
+  "back": "As a deduction from equity (contra-equity) – never an asset. Scientific Products: \"Less: Treasury shares 12,750\" (W3-4 S21).",
+  "tags": [
+   "trap"
+  ],
+  "star": 3
+ },
+ {
+  "id": "ch4-f026",
+  "front": "Non-current liability 定義 (S19)",
+  "back": "Obligations that an entity does not reasonably expect to liquidate within the longer of one year or the normal operating cycle (W3-4 S19).",
+  "tags": [
+   "definition"
+  ],
+  "star": 3
+ },
+ {
+  "id": "ch4-f027",
+  "front": "Non-current liabilities 三類 (S19)",
+  "back": "(1) Arising from specific financing situations (e.g., bonds); (2) arising from the ordinary operations of the entity (e.g., pensions, deferred tax); (3) depending on future events to confirm the amount, payee or date (e.g., warranty provisions).",
+  "tags": [
+   "list"
+  ],
+  "star": 2
+ },
+ {
+  "id": "ch4-f028",
+  "front": "Current liability 定義 + 三類 (S20)",
+  "back": "Obligations expected to be settled in the normal operating cycle or one year, whichever is longer: payables for goods & services; collections received in advance; other liabilities liquidated within the cycle or year (W3-4 S20).",
+  "tags": [
+   "definition"
+  ],
+  "star": 3
+ },
+ {
+  "id": "ch4-f029",
+  "front": "Bank loan 100,000，其中 20,000 喺 12 個月內到期 —— 點分類？",
+  "back": "20,000 is a current liability (current maturities of long-term debt); 80,000 is a non-current liability.",
+  "tags": [
+   "trap"
+  ],
+  "star": 3
+ },
+ {
+  "id": "ch4-f030",
+  "front": "Working capital = ?",
+  "back": "Current assets − Current liabilities (an amount, 課本補充). Current (working capital) ratio = Current assets ÷ Current liabilities.",
+  "tags": [
+   "formula"
+  ],
+  "star": 3
+ },
+ {
+  "id": "ch4-f031",
+  "front": "Report form vs account form",
+  "back": "Report form: vertical – assets first, then equity and liabilities below (Scientific Products, W3-4 S21). Account form: assets on the left, equity and liabilities on the right.",
+  "tags": [
+   "concept"
+  ],
+  "star": 2
+ },
+ {
+  "id": "ch4-f032",
+  "front": "Techniques of disclosure（課本補充）：parenthetical explanations、____、____",
+  "back": "Notes; cross-reference and contra items (e.g., allowance for doubtful accounts, accumulated depreciation, treasury shares).",
+  "tags": [
+   "list"
+  ],
+  "star": 1
+ },
+ {
+  "id": "ch4-f033",
+  "front": "Contingent liability：loss possible but not probable —— 點處理？",
+  "back": "Do not recognize; disclose in the notes. Probable and reliably estimable → recognize a provision; remote → no disclosure (IAS 37, 課本補充).",
+  "tags": [
+   "concept"
+  ],
+  "star": 2
+ },
+ {
+  "id": "ch4-f034",
+  "front": "SCF 答三條問題 (S22)",
+  "back": "Where did the cash come from? What was the cash used for? What was the change in the cash balance? (W3-4 S22)",
+  "tags": [
+   "list"
+  ],
+  "star": 3
+ },
+ {
+  "id": "ch4-f035",
+  "front": "Operating / investing / financing activities 定義 (S23)",
+  "back": "Operating: transactions that enter into the determination of net income. Investing: making and collecting loans; acquiring and disposing of investments and PPE. Financing: liability and equity items – debt or equity financing.",
+  "tags": [
+   "definition"
+  ],
+  "star": 3
+ },
+ {
+  "id": "ch4-f036",
+  "front": "Investing inflows / outflows (S24)",
+  "back": "Inflows: sale of PPE; sale of debt or equity securities of other entities; collection of loans to other entities. Outflows: purchase of PPE; purchase of other entities' debt and equity securities; loans to other entities.",
+  "tags": [
+   "classification"
+  ],
+  "star": 3
+ },
+ {
+  "id": "ch4-f037",
+  "front": "Financing inflows / outflows (S24)",
+  "back": "Inflows: issuance of equity securities; issuance of debt (bonds and notes). Outflows: payment of dividends; redemption of debt; reacquisition of ordinary shares (W3-4 S24).",
+  "tags": [
+   "classification"
+  ],
+  "star": 3
+ },
+ {
+  "id": "ch4-f038",
+  "front": "Dividends paid 歸邊類？",
+  "back": "Current IAS 7 allows operating or financing; slide homework rule: financing (W3-4 S24). Under the IFRS 18 amendments to IAS 7: financing.",
+  "tags": [
+   "trap"
+  ],
+  "star": 3
+ },
+ {
+  "id": "ch4-f039",
+  "front": "編製 SCF 需要嘅三種資料 (S25)",
+  "back": "Comparative statements of financial position; current income statement; additional information (e.g., equipment bought for cash, shares issued for cash, dividends declared or paid) (W3-4 S25).",
+  "tags": [
+   "list"
+  ],
+  "star": 2
+ },
+ {
+  "id": "ch4-f040",
+  "front": "SCF 四個步驟 (S27)",
+  "back": "(1) Net cash from operating activities; (2) net cash from investing and financing activities; (3) change (+/−) in cash; (4) reconcile the change with the beginning (b/f) and ending (c/f) cash balance.",
+  "tags": [
+   "list"
+  ],
+  "star": 2
+ },
+ {
+  "id": "ch4-f041",
+  "front": "Telemarketing Inc. CFO（indirect）？",
+  "back": "Net income 39,000 − increase in A/R 41,000 + increase in A/P 12,000 = net cash provided by operating activities 10,000 (W3-4 S27).",
+  "tags": [
+   "example"
+  ],
+  "star": 3
+ },
+ {
+  "id": "ch4-f042",
+  "front": "Telemarketing：investing、financing 同 net change？",
+  "back": "Investing: purchase of land (15,000). Financing: shares 50,000 − dividends 14,000 = 36,000. Net increase 10,000 − 15,000 + 36,000 = 31,000; cash 0 → 31,000 (W3-4 S27).",
+  "tags": [
+   "example"
+  ],
+  "star": 3
+ },
+ {
+  "id": "ch4-f043",
+  "front": "Telemarketing direct method 數字？",
+  "back": "Cash received from customers 172,000 − 41,000 = 131,000; cash paid for operating expenses 120,000 − 12,000 = 108,000; income taxes 13,000; CFO 10,000 (W3-4 S28–S29).",
+  "tags": [
+   "example"
+  ],
+  "star": 2
+ },
+ {
+  "id": "ch4-f044",
+  "front": "Indirect：current operating assets / liabilities 變動點調整？",
+  "back": "Increase in a current operating asset → deduct; decrease → add. Increase in a current operating liability → add; decrease → deduct. Logic: ΔCash = ΔL + ΔSE − ΔNCA (SCF xlsx).",
+  "tags": [
+   "formula"
+  ],
+  "star": 3
+ },
+ {
+  "id": "ch4-f045",
+  "front": "Indirect：depreciation、gains、losses 點調整？",
+  "back": "Add back depreciation, amortization and impairment (non-cash). Add back losses and deduct gains on disposal – the full disposal proceeds are investing inflows (課本補充).",
+  "tags": [
+   "formula"
+  ],
+  "star": 3
+ },
+ {
+  "id": "ch4-f046",
+  "front": "Cash received from customers（direct）= ?",
+  "back": "Revenue − increase in A/R (or + decrease in A/R) (SCF xlsx).",
+  "tags": [
+   "formula"
+  ],
+  "star": 3
+ },
+ {
+  "id": "ch4-f047",
+  "front": "Cash paid to suppliers（direct）= ?",
+  "back": "Purchases = COGS + increase in inventory (− decrease); cash paid = purchases + decrease in A/P (− increase in A/P) (SCF xlsx).",
+  "tags": [
+   "formula"
+  ],
+  "star": 3
+ },
+ {
+  "id": "ch4-f048",
+  "front": "Cash paid for operating expenses（direct）= ?",
+  "back": "Operating expenses (excluding depreciation) + increase in prepayment (− decrease) + decrease in accrued liabilities (− increase) (SCF xlsx).",
+  "tags": [
+   "formula"
+  ],
+  "star": 3
+ },
+ {
+  "id": "ch4-f049",
+  "front": "SCF xlsx 例：COGS 250、purchases 800、cash paid 500 —— 用公式驗證",
+  "back": "Inventory net +550 (800 − 250); A/P net +300 (800 − 500). Cash paid = 250 + 550 − 300 = 500 (SCF xlsx Example 1).",
+  "tags": [
+   "example"
+  ],
+  "star": 2
+ },
+ {
+  "id": "ch4-f050",
+  "front": "Significant non-cash activities 四項 (S30)",
+  "back": "Issuance of ordinary shares to purchase assets; conversion of bonds into ordinary shares; issuance of debt to purchase assets; exchanges of long-lived assets – disclosed separately, not in the body of the SCF.",
+  "tags": [
+   "list"
+  ],
+  "star": 3
+ },
+ {
+  "id": "ch4-f051",
+  "front": "Free cash flow = ?",
+  "back": "Net cash provided by operating activities − capital expenditures − cash dividends. Measures the amount of discretionary cash flow (W3-4 S36).",
+  "tags": [
+   "formula"
+  ],
+  "star": 3
+ },
+ {
+  "id": "ch4-f052",
+  "front": "Current cash debt coverage vs cash debt coverage",
+  "back": "Current cash debt coverage = CFO ÷ average current liabilities (liquidity, S34). Cash debt coverage = CFO ÷ average total liabilities (coverage / financial flexibility, S36).",
+  "tags": [
+   "formula"
+  ],
+  "star": 3
+ },
+ {
+  "id": "ch4-f053",
+  "front": "Quick (acid-test) ratio = ?",
+  "back": "(Cash + short-term investments + accounts receivable (net)) ÷ current liabilities. Excludes inventory and prepaid expenses (W3-4 S34).",
+  "tags": [
+   "formula"
+  ],
+  "star": 3
+ },
+ {
+  "id": "ch4-f054",
+  "front": "Times interest earned = ?",
+  "back": "(Net income + interest expense + income tax expense) ÷ interest expense. Measures ability to meet interest payments as they come due (W3-4 S36).",
+  "tags": [
+   "formula"
+  ],
+  "star": 2
+ },
+ {
+  "id": "ch4-f055",
+  "front": "Debt to assets / book value per share = ?",
+  "back": "Debt to assets = total liabilities ÷ total assets. Book value per share = shareholders' equity—ordinary ÷ outstanding shares (W3-4 S36).",
+  "tags": [
+   "formula"
+  ],
+  "star": 2
+ },
+ {
+  "id": "ch4-f056",
+  "front": "四類 ratios (S33)",
+  "back": "Liquidity (short-term ability to pay maturing obligations); activity (how effectively assets are used); profitability (success or failure for a period); coverage (protection for long-term creditors and investors).",
+  "tags": [
+   "list"
+  ],
+  "star": 2
+ },
+ {
+  "id": "ch4-f057",
+  "front": "IFRS 18 改 IAS 7：一般企業嘅 interest / dividends 點分類？",
+  "back": "Interest paid and dividends paid → financing; interest received and dividends received → investing; the IAS 7 choices are removed. The indirect method starts from operating profit or loss. Effective 1 January 2027 (KPMG 5.1).",
+  "tags": [
+   "concept"
+  ],
+  "star": 3
+ },
+ {
+  "id": "ch4-f058",
+  "front": "DTA doc：tax loss 100,000、tax rate 30% —— 分錄？",
+  "back": "2022: Dr Deferred tax asset 30,000; Cr Income tax expense 30,000. 2023: Dr Income tax expense 30,000; Cr Deferred tax asset 30,000; Dr Income tax expense 15,000; Cr Cash or Tax payable 15,000.",
+  "tags": [
+   "journal-entry"
+  ],
+  "star": 3
+ },
+ {
+  "id": "ch4-f059",
+  "front": "DTA doc：accrued interest 3,000、tax rate 20% —— DTL 分錄？",
+  "back": "2022: Dr Deferred tax expense 600; Cr Deferred tax liabilities 600. 2023 (release): Dr Deferred tax liabilities 600; Cr Deferred tax expense 600.",
+  "tags": [
+   "journal-entry"
+  ],
+  "star": 3
+ },
+ {
+  "id": "ch4-f060",
+  "front": "Taxable vs deductible temporary differences",
+  "back": "Taxable → future taxable amounts → DTL (e.g., interest accrued now, taxed when received). Deductible differences and unused tax losses → DTA (e.g., warranty provision, NOL carryforward). Both non-current; standard is IAS 12, not IFRS 12.",
+  "tags": [
+   "concept"
+  ],
+  "star": 2
+ }
+]
