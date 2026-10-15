@@ -13,11 +13,20 @@ Personal study kit for the HKUST ACCT3030 (Intermediate Financial Accounting for
 
 Totals: 323 flashcards, 230 MC questions and 31 Section B questions.
 
+**Live site (phone-friendly):** https://twngan.github.io/ACCT3030/ — served by GitHub Pages from the `gh-pages` branch, which holds only the contents of `site/`. Progress on the live site is saved separately from a copy opened as a local file.
+
 ## Rebuild
 
 ```
 python tools/build_site.py          # notes/<topic>/* -> site/data.js
 python tools/build_cheatsheet.py    # cheatsheet/cheatsheet.md -> PDF via Edge headless (7.2 pt = 2 pages)
+```
+
+After committing a rebuilt site to `main`, publish it:
+
+```
+git subtree split --prefix site -b gh-pages
+git push origin gh-pages
 ```
 
 Needs Python 3 with `markdown` (and `PyMuPDF` for the cheat-sheet previews) and Microsoft Edge.

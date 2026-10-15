@@ -745,9 +745,9 @@
     const end = now() + 45 * 60e3;
     function render() {
       const q = list[i];
-      app.innerHTML = `<div class="grid" style="grid-template-columns:1fr 250px;align-items:start">
+      app.innerHTML = `<div class="grid mock-grid">
         <div class="panel">
-          <div class="q-head"><b>Section A</b> · Q${i + 1} / ${list.length} <span class="spacer"></span><button class="btn small" id="flag">${flags.has(i) ? '🚩 已標記' : '🚩 標記'}</button></div>
+          <div class="q-head"><b>Section A</b> · Q${i + 1} / ${list.length} <span class="timer-inline" id="timer2"></span><span class="spacer"></span><button class="btn small" id="flag">${flags.has(i) ? '🚩 已標記' : '🚩 標記'}</button></div>
           <div class="q-stem rich">${q.stem}</div>
           <div class="opts">${q.options.map((o, k) => `<button class="opt ${answers[i] === k ? 'picked' : ''}" data-k="${k}"><span class="letter">${LETTERS[k]}</span><span class="rich">${o}</span></button>`).join('')}</div>
           <div class="row" style="margin-top:14px"><button class="btn" id="prev" ${i === 0 ? 'disabled' : ''}>← 上一題</button><span class="spacer"></span><button class="btn" id="nxt" ${i === list.length - 1 ? 'disabled' : ''}>下一題 →</button></div>
@@ -770,8 +770,10 @@
     }
     function tick() {
       const sec = (end - now()) / 1000;
-      const el = $('#timer');
-      if (el) { el.textContent = fmtClock(sec); el.classList.toggle('low', sec < 300); }
+      ['#timer', '#timer2'].forEach(id => {
+        const el = $(id);
+        if (el) { el.textContent = (id === '#timer2' ? '⏱ ' : '') + fmtClock(sec); el.classList.toggle('low', sec < 300); }
+      });
       if (sec <= 0) submit();
     }
     function submit() {
@@ -856,6 +858,7 @@
           <li>想加自己嘅嘢：印出嚟之後用筆喺空位補。</li>
         </ul>
       </div>
+      <p class="pdf-mobile-note panel">📱 手機版：撳上面「開 PDF」喺新分頁睇（或者下載）。手機瀏覽器通常唔可以直接喺頁面內顯示 PDF。</p>
       <iframe class="pdf" src="cheatsheet.pdf" title="Cheat sheet PDF"></iframe>`;
   }
   function method() {
