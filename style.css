@@ -146,9 +146,10 @@ h3 { font-size: 18px; }
 
 /* ---------- notes ---------- */
 .notes-layout { display: grid; grid-template-columns: 270px 1fr; gap: 22px; align-items: start; }
+.notes-layout > * { min-width: 0; }  /* let wide tables/code scroll inside the note instead of widening the page */
 @media (max-width: 900px) {
   .notes-layout { grid-template-columns: 1fr; }
-  .toc { position: static !important; max-height: none !important; }
+  .toc { position: static !important; max-height: 36vh; }
   .notes-toolbar { position: static; }
 }
 .toc {
@@ -267,4 +268,35 @@ iframe.pdf { width: 100%; height: 82vh; border: 1px solid var(--line); border-ra
   opacity: 0; transition: opacity .2s;
 }
 .toast.show { opacity: 1; }
+.mock-grid { grid-template-columns: 1fr 250px; align-items: start; }
+.timer-inline { display: none; font: 700 14px var(--mono); color: var(--ink); }
+.timer-inline.low { color: var(--bad); }
+.pdf-mobile-note { display: none; }
+
+/* ---------- phones ---------- */
+@media (max-width: 700px) {
+  body { font-size: 15.5px; }
+  .topbar { position: static; padding: 8px 12px; gap: 8px; }
+  .brand { order: 0; }
+  .brand span { display: none; }
+  .countdown { order: 1; margin-left: auto; font-size: 12px; }
+  .search { order: 2; margin-left: 0; flex: 1 1 100%; }
+  .search input { width: 100%; }
+  .mainnav { order: 3; width: 100%; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
+  .mainnav::-webkit-scrollbar { display: none; }
+  .mainnav a { padding: 6px 9px; }
+  main { padding: 14px 12px 70px; }
+  .panel { padding: 14px; }
+  .note { padding: 14px; }
+  .hero .big { font-size: 32px; }
+  .plan-item { grid-template-columns: 24px 1fr; }
+  .plan-item .plan-what { grid-column: 2; }
+  .metrics { gap: 6px; }
+  .flash { padding: 20px 16px; font-size: 17px; min-height: 200px; }
+  .rate .btn { font-size: 13px; padding: 8px 2px; }
+  .mock-grid { grid-template-columns: 1fr; }
+  .timer-inline { display: inline; }
+  iframe.pdf { display: none; }
+  .pdf-mobile-note { display: block; }
+}
 @media print { .topbar, .notes-toolbar, .toc, .sec-mark, .recall-cover { display: none !important; } .recall .sec > .sec-body { display: block !important; } }
