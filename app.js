@@ -1,4 +1,4 @@
-/* ACCT3030 Midterm 溫習站 — vanilla JS, no build step. Content comes from data.js (window.DATA). */
+/* ACCT3030 Final Exam 溫習站 — vanilla JS, no build step. Content comes from data.js (window.DATA). */
 (() => {
   'use strict';
 
@@ -10,7 +10,7 @@
   const LETTERS = 'ABCD';
 
   // ---------- storage ----------
-  const NS = 'acct3030:';
+  const NS = 'acct3030-final:';
   const store = {
     get(k, d) {
       try { const v = JSON.parse(localStorage.getItem(NS + k)); return v == null ? d : v; } catch (e) { return d; }
@@ -131,7 +131,7 @@
   function tickCountdown() {
     const el = document.getElementById('countdown');
     const ms = EXAM - now();
-    el.textContent = ms > 0 ? `⏳ 距離 Midterm ${fmtDur(ms)}` : (ms > -90 * 60e3 ? '📝 考緊試！加油' : '✅ Midterm 已完');
+    el.textContent = ms > 0 ? `⏳ 距離 Final ${fmtDur(ms)}` : (ms > -120 * 60e3 ? '📝 考緊試！加油' : '✅ Final 已完');
   }
   tickCountdown();
   setInterval(tickCountdown, 30000);
@@ -158,28 +158,28 @@
   // HOME
   // =====================================================================
   const PLAN = [
-    { id: 'p1', when: '週四 19:00–19:15', title: 'Pretest 15 題', what: '未讀書先試做（答錯都有用：pretesting effect）。睇結果知道邊個 topic 最弱。', link: '#/quiz/pretest' },
-    { id: 'p2', when: '週四 19:15–23:00', title: 'Round 1：讀筆記 + 即刻閃卡', what: '順序 Ch 1–2 → Revenue → Ch 3（最重）→ IFRS 18。每讀完一節即撳 😵/🤔/😎；每讀完一個 topic 做佢嘅新閃卡 + 10 題 MC。', link: '#/notes' },
-    { id: 'p3', when: '週四 23:00–23:30', title: '瞓前：到期閃卡 + 😵 節數', what: '用 Recall mode 再試一次標咗 😵 嘅節。然後瞓 ≥ 7 小時（瞓覺幫記憶鞏固，通頂反而差）。', link: '#/cards' },
-    { id: 'p4', when: '週五 09:00–12:00', title: 'Round 2：Ch 4 + Pop Mart + 混合練習', what: '讀 Ch 4、Pop Mart；然後做到期閃卡 → Mixed MC 20 題 ×2（interleaving）→ Section B 逐步顯示 2–3 題。', link: '#/notes/ch4' },
-    { id: 'p5', when: '週五 13:00–15:00', title: 'Round 3：模擬考（90 分鐘）', what: '用你嘅 cheat sheet，計時做 30 MC + 3 短答題。之後對答案、做 Weak spots。（有堂就搬去堂前／堂後）', link: '#/mock' },
-    { id: 'p6', when: '週五 15:00–17:30', title: '修補弱點', what: 'Weak spots MC → 😵 節 Recall mode → 到期閃卡 → 熟悉 cheat sheet 每樣嘢喺邊。', link: '#/quiz/weak' },
-    { id: 'p7', when: '週五 17:30–18:30', title: '最後檢查 + 食飯', what: '只溫到期閃卡，唔好再學新嘢。執好：pencil + eraser、pen、calculator（非智能）、學生證、A4 cheat sheet。', link: '#/strategy' },
-    { id: 'p8', when: '週五 19:15–20:45', title: '考試 📝', what: '4620 / 4621 / 2407 — 睇 seating plan 搵座位。Section A 約 40 分鐘，Section B 約 45 分鐘。', link: '#/strategy' },
+    { id: 'p1', when: '週日 21:00–21:20', title: 'Pretest 18 題', what: '未讀書先試做跨 7 個模組（pretesting effect）。睇結果知道邊個 topic 最弱。', link: '#/quiz/pretest' },
+    { id: 'p2', when: '週日 21:20–23:15', title: 'Round 1：Topics 1–2（Cash + Inventories）', what: '順序 Cash & Receivables → Inventories。每節完即撳 😵/🤔/😎；讀完即做新閃卡 + 15 題 MC。', link: '#/notes/cash' },
+    { id: 'p3', when: '週日 23:15–23:40', title: '瞓前：到期閃卡 + 😵 節數', what: '用 Recall mode 重溫標咗 😵 嘅節，然後瞓 ≥ 7 小時鞏固記憶。', link: '#/cards' },
+    { id: 'p4', when: '週一 09:00–12:30', title: 'Round 2：Topics 3–4（PPE + Intangibles）', what: '讀 PPE & Impairments（IAS 16/23/36）同 Intangible Assets（IAS 38 + BrightLife / Goodwill 個案），配合新閃卡 + MC。', link: '#/notes/ppe' },
+    { id: 'p5', when: '週一 13:30–16:30', title: 'Round 3：Topics 5–6 + Ratios', what: '讀 Liabilities（IAS 37 個案 + 環境負債 PV）、Equities（ROE/Payout/BVPS 三大個案）同 Financial Ratios 總表。', link: '#/notes/liab' },
+    { id: 'p6', when: '週一 16:30–18:30', title: '混合練習 + Section B 個案特訓', what: '到期閃卡 → Mixed MC 25 題 ×2（interleaving）→ Section B 逐步顯示 4–5 題。', link: '#/quiz/mixed' },
+    { id: 'p7', when: '週一 19:30–21:30', title: 'Round 4：完整模擬考（120 分鐘）', what: '配雙面 A4 cheat sheet，計時做 50 MC + 4 短答題。之後檢討錯題 + Weak spots，23:30 前瞓覺。', link: '#/mock' },
+    { id: 'p8', when: '週二 考前 1 小時', title: '最後檢查 + 出發考試 📝', what: '只溫到期閃卡 + 掃一次 cheat sheet 位置。帶齊：pencil + eraser、pen、計數機、學生證、雙面 A4 cheat sheet。', link: '#/strategy' },
   ];
   function planWindow(p) {
-    // parse "週四 19:00–19:15" relative to exam date (Fri 16 Oct)
-    const m = p.when.match(/週(四|五)\s+(\d\d):(\d\d)–(\d\d):(\d\d)/);
+    // parse "週日/週一/週二 HH:MM–HH:MM" relative to exam date (Tue 8 Dec)
+    const m = p.when.match(/週(日|一|二)\s+(\d\d):(\d\d)–(\d\d):(\d\d)/);
     if (!m) return null;
-    const day = m[1] === '四' ? -1 : 0;
+    const day = m[1] === '日' ? -2 : (m[1] === '一' ? -1 : 0);
     const base = new Date(EXAM);
     const mk = (hh, mm) => { const d = new Date(base); d.setDate(d.getDate() + day); d.setHours(+hh, +mm, 0, 0); return d.getTime(); };
     return [mk(m[2], m[3]), mk(m[4], m[5])];
   }
   function nextAction() {
     const pre = store.get('pretest', null);
-    if (!pre) return { title: '先做 15 題 Pretest（10–15 分鐘）', why: '未讀書先試答，就算答錯都會令之後讀書記得更牢（pretesting effect），亦會話你知邊個 topic 最弱。', href: '#/quiz/pretest', label: '開始 Pretest' };
-    if (Object.keys(pre.by || {}).length < 3) return { title: '重做 Pretest：而家全部 topics 都有題目', why: '你之前嗰次 Pretest 只涵蓋一兩個 topic。重做一次跨 6 個 topics 嘅 15 題，先知道真正邊度最弱。', href: '#/quiz/pretest', label: '重做 Pretest' };
+    if (!pre) return { title: '先做 18 題 Pretest（10–15 分鐘）', why: '未讀書先試答，就算答錯都會令之後讀書記得更牢（pretesting effect），亦會話你知邊個 topic 最弱。', href: '#/quiz/pretest', label: '開始 Pretest' };
+    if (Object.keys(pre.by || {}).length < 4) return { title: '重做 Pretest：而家全部 7 個模組都有題目', why: '重做一次跨 7 個模組嘅 18 題，先知道真正邊度最弱。', href: '#/quiz/pretest', label: '重做 Pretest' };
     const due = dueCards(TOPIC_IDS).length;
     if (due >= 5) return { title: `溫 ${due} 張到期閃卡`, why: '佢哋啱啱到咗最佳重溫時間——依家答一次，記憶最牢（spacing + retrieval）。', href: '#/cards/start/all', label: '開始閃卡' };
     for (const t of D.topics) {
@@ -187,7 +187,7 @@
       if (st.marked < st.secs) return { title: `讀「${t.short}」筆記（${st.marked}/${st.secs} 節已標記）`, why: '每讀完一節，閂埋眼講一次重點再撳 😵/🤔/😎——咁就係 retrieval practice，唔係單純重讀。', href: `#/notes/${t.id}`, label: '去讀筆記' };
       if (st.cards && st.seenCards < st.cards) return { title: `做「${t.short}」新閃卡（${st.cards - st.seenCards} 張未見過）`, why: '讀完即刻自我測驗，比再讀一次有效得多（Roediger & Karpicke 2006）。', href: `#/cards/start/${t.id}`, label: '開始閃卡' };
     }
-    if (!store.get('mocks', []).length) return { title: '做一次 90 分鐘模擬考', why: '用考試格式 + 你嘅 cheat sheet 練習，順便熟習 cheat sheet 每樣嘢嘅位置。', href: '#/mock', label: '開始模擬考' };
+    if (!store.get('mocks', []).length) return { title: '做一次 120 分鐘完整模擬考', why: '用真考格式（50 MC + 4 短答題）+ 你嘅雙面 A4 cheat sheet 練習，順便熟習每個區域喺邊。', href: '#/mock', label: '開始模擬考' };
     return { title: 'Weak spots：重做錯過嘅題目', why: '集中火力喺答錯過嘅題目，配合即時 feedback 修正錯誤概念。', href: '#/quiz/weak', label: '開始' };
   }
   function home() {
@@ -230,9 +230,9 @@
     app.innerHTML = `
       <div class="hero">
         <div class="panel">
-          <div class="muted small">HKUST ACCT3030 · Fri 16 Oct 2026 · 19:15–20:45 · 4620 / 4621 / 2407</div>
+          <div class="muted small">HKUST ACCT3030 · Final Exam · Tue 8 Dec 2026 · Non-cumulative (50% of grade)</div>
           <div class="big">${ms > 0 ? fmtDur(ms) : '考試時間到'}</div>
-          <div class="muted">距離 Midterm。Section A 30 MC + Section B 3 短答題 · Closed book + 1 張 A4 cheat sheet（雙面）</div>
+          <div class="muted">距離 Final Exam。Section A 50 MC (50%) + Section B 4 短答題 (50%) · 1 張 A4 cheat sheet（雙面）</div>
           <div class="row" style="margin-top:12px">
             <a class="btn" href="#/strategy">🎯 考試策略</a>
             <a class="btn" href="#/cheatsheet">📄 Cheat sheet</a>
@@ -518,14 +518,14 @@
   // MCQ PRACTICE
   // =====================================================================
   const MODE_INFO = {
-    pretest: { name: 'Pretest（診斷）', desc: '15 題跨 topic、未讀書都可以做。做完先睇答案同各 topic 分數。' },
+    pretest: { name: 'Pretest（診斷）', desc: '18 題跨 7 個模組、未讀書都可以做。做完先睇答案同各 topic 分數。' },
     topic: { name: '單一 topic', desc: '讀完一個 topic 即做，每題即時 feedback。' },
     mixed: { name: 'Mixed（interleaving）', desc: '跨 topic 隨機混合 20 題，未做過 + 答錯過優先。最接近真考。' },
     weak: { name: 'Weak spots', desc: '只做你最近答錯 / 未曾答啱嘅題目。' },
   };
   function quiz(args) {
     const mode = args[0];
-    if (mode === 'pretest') return startQuiz('pretest', pickStratified(15, { 'ch1-2': 3, rev: 2, ch3: 4, ifrs18: 2, ch4: 3, popmart: 1 }), { feedback: false });
+    if (mode === 'pretest') return startQuiz('pretest', pickStratified(18, { cash: 3, inv: 3, ppe: 3, intangibles: 2, liab: 3, equity: 2, ratios: 2 }), { feedback: false });
     if (mode === 'topic' && T[args[1]]) return startQuiz('topic', orderForPractice(D.mcq.filter(q => q.topic === args[1])), { feedback: true, topic: args[1] });
     if (mode === 'mixed') return startQuiz('mixed', interleave(orderForPractice(D.mcq.filter(q => store.get('quizTopics', TOPIC_IDS).includes(q.topic))).slice(0, 20)), { feedback: true });
     if (mode === 'weak') {
@@ -724,25 +724,25 @@
   }
 
   // =====================================================================
-  // MOCK EXAM (30 MC in 45 min + 3 short questions in 45 min)
+  // MOCK EXAM (50 MC in 60 min + 4 short questions in 60 min)
   // =====================================================================
   function mock() {
     const hist = store.get('mocks', []);
-    app.innerHTML = `<h1>📝 模擬考</h1>
+    app.innerHTML = `<h1>📝 Final Exam 模擬考</h1>
       <div class="panel">
-        <p>格式同真考一樣：<b>Section A 30 MC（45 分鐘）</b>，跟住 <b>Section B 3 條短答題（45 分鐘）</b>。準備好紙、筆、計數機同你嘅 <b>cheat sheet</b>——用佢練習查嘢，你會知道每樣嘢喺邊，考試時快好多。</p>
+        <p>格式同真考一樣：<b>Section A 50 MC（50%，60 分鐘）</b>，跟住 <b>Section B 4 條短答題（50%，60 分鐘）</b>。準備好紙、筆、計數機同你嘅<b>雙面 A4 cheat sheet</b>——用佢練習查嘢，你會知道每樣嘢喺邊，考試時快好多。</p>
         <p class="small muted">MC 做完先睇答案（同真考一樣冇即時 feedback），之後逐題有解釋。</p>
-        <button class="btn primary" id="go">開始 Section A →</button>
+        <button class="btn primary" id="go">開始 Section A (50 MC) →</button>
       </div>
       ${hist.length ? `<div class="panel"><h3 style="margin-top:0">紀錄</h3>${hist.map(m => `<div class="small">${new Date(m.at).toLocaleString('zh-HK')} · MC ${m.a}/${m.an}${m.b != null ? ` · 短答 ${m.b}/${m.bn}` : ''}</div>`).join('')}</div>` : ''}`;
     $('#go').addEventListener('click', () => mockA());
   }
   function mockA() {
-    const list = pickStratified(30, { 'ch1-2': 5, rev: 4, ch3: 9, ifrs18: 4, ch4: 7, popmart: 1 });
+    const list = pickStratified(50, { cash: 8, inv: 8, ppe: 9, intangibles: 6, liab: 8, equity: 7, ratios: 4 });
     const answers = new Array(list.length).fill(null);
     const flags = new Set();
     let i = 0;
-    const end = now() + 45 * 60e3;
+    const end = now() + 60 * 60e3;
     function render() {
       const q = list[i];
       app.innerHTML = `<div class="grid mock-grid">
@@ -785,7 +785,7 @@
       store.set('mocks', hist);
       app.innerHTML = `<div style="max-width:900px;margin:0 auto"><div class="panel"><h1 style="margin-top:0">Section A：${score} / ${list.length}</h1>
         <div class="qnav">${list.map((q, k) => `<button class="${answers[k] === q.answer ? 'ok' : 'no'}" onclick="document.getElementById('mq${k}').scrollIntoView({behavior:'smooth'})">${k + 1}</button>`).join('')}</div>
-        <div class="row" style="margin-top:12px"><span class="muted small">先檢討錯題，然後做 Section B。</span><span class="spacer"></span><button class="btn primary" id="toB">開始 Section B（45 分鐘）→</button></div></div>
+        <div class="row" style="margin-top:12px"><span class="muted small">先檢討錯題，然後做 Section B。</span><span class="spacer"></span><button class="btn primary" id="toB">開始 Section B（4 題 · 60 分鐘）→</button></div></div>
         ${list.map((q, k) => `<div class="panel" id="mq${k}"><div class="q-head">Q${k + 1} ${topicTag(q.topic)} <span class="verdict ${answers[k] === q.answer ? 'ok' : 'no'}">${answers[k] === q.answer ? '✔' : '✘'}</span></div>
           <div class="rich">${q.stem}</div>
           <div class="small">你揀：<b>${answers[k] != null ? LETTERS[answers[k]] : '—'}</b> · 答案：<b>${LETTERS[q.answer]}</b>（${stripTags(q.options[q.answer])}）</div>
@@ -804,10 +804,10 @@
   }
   function mockB(histIdx) {
     clearView();
-    // one calculation-heavy question from Ch 3, one from Ch 4 / revenue, one from the rest
+    // 4 short questions spanning all 6 topics + ratios
     const pick = ids => shuffle(D.short.filter(s => ids.includes(s.topic)))[0];
-    const qs = [pick(['ch3']), pick(['ch4', 'rev']), pick(['ch1-2', 'ifrs18', 'popmart'])].filter(Boolean);
-    const end = now() + 45 * 60e3;
+    const qs = [pick(['cash', 'inv']), pick(['ppe', 'intangibles']), pick(['liab']), pick(['equity', 'ratios'])].filter(Boolean);
+    const end = now() + 60 * 60e3;
     let k = 0;
     const scores = [];
     function render() {
