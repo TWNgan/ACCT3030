@@ -1,0 +1,317 @@
+[
+  {
+    "id": "equity-f001",
+    "front": "List the 4 proportional rights of ordinary shareholders in a company limited by shares.",
+    "back": "1. Share in profits/losses; 2. Share in management (voting rights); 3. Share in assets upon liquidation; 4. Preemptive right to purchase new issues of shares of the same class.",
+    "tags": ["list", "concept"],
+    "star": 2
+  },
+  {
+    "id": "equity-f002",
+    "front": "What is the preemptive right of ordinary shareholders?",
+    "back": "The right to maintain one's proportionate ownership interest by purchasing a pro rata share of any newly issued shares of the same class before they are offered to outsiders.",
+    "tags": ["definition"],
+    "star": 2
+  },
+  {
+    "id": "equity-f003",
+    "front": "List the 6 main components of Equity under IFRS.",
+    "back": "1. Share capital; 2. Share premium; 3. Retained earnings; 4. Accumulated Other Comprehensive Income (AOCI); 5. Treasury shares (contra-equity); 6. Non-controlling interest (NCI).",
+    "tags": ["list", "classification"],
+    "star": 3
+  },
+  {
+    "id": "equity-f004",
+    "front": "How are Outstanding Shares related to Issued Shares and Treasury Shares?",
+    "back": "Outstanding Shares = Issued Shares - Treasury Shares. Also, Authorized Shares >= Issued Shares >= Outstanding Shares.",
+    "tags": ["formula"],
+    "star": 3
+  },
+  {
+    "id": "equity-f005",
+    "front": "Under IAS 32, how are direct incremental share issue costs (underwriting, legal, accounting fees) accounted for?",
+    "back": "As a deduction from equity (debit Share Premium—Ordinary, or Share Capital if no-par without share premium). They are NEVER expensed in Profit or Loss.",
+    "tags": ["concept", "trap"],
+    "star": 3
+  },
+  {
+    "id": "equity-f006",
+    "front": "Journal entry for issuing true no-par ordinary shares (no stated value) for cash.",
+    "back": "Dr. Cash / Cr. Share Capital—Ordinary (for the full proceeds). There is no Share Premium account.",
+    "tags": ["journal-entry"],
+    "star": 2
+  },
+  {
+    "id": "equity-f007",
+    "front": "Lump-sum share issuance: when do you use the Proportional Method vs. the Incremental Method?",
+    "back": "Use Proportional Method when fair values of ALL classes of securities issued are known (allocate by relative aggregate FV). Use Incremental Method when fair value of only one class is known (assign known FV first; remainder goes to the unknown class).",
+    "tags": ["concept"],
+    "star": 3
+  },
+  {
+    "id": "equity-f008",
+    "front": "State the 3-level valuation priority for shares issued in non-cash transactions (e.g., for a patent or services).",
+    "back": "Priority 1: Fair value of goods/services or property received. Priority 2: Fair value of shares issued (if property/service FV is not reliably measurable). Priority 3: Independent consultant valuation (e.g., discounted expected cash flows).",
+    "tags": ["list", "concept"],
+    "star": 2
+  },
+  {
+    "id": "equity-f009",
+    "front": "List 6 common features of Preference Shares.",
+    "back": "1. Preference as to dividends; 2. Preference as to assets in liquidation; 3. Convertible into ordinary shares; 4. Callable at the corporation's option; 5. Redeemable; 6. Non-voting.",
+    "tags": ["list"],
+    "star": 2
+  },
+  {
+    "id": "equity-f010",
+    "front": "How are mandatorily redeemable preference shares (or puttable at holder's option) classified under IAS 32?",
+    "back": "As a Financial Liability (not Equity) because the issuer has a contractual obligation to deliver cash. Dividends paid on them are recognized as Interest Expense in P&L.",
+    "tags": ["classification", "trap"],
+    "star": 3
+  },
+  {
+    "id": "equity-f011",
+    "front": "Cumulative preference shares: how are dividends in arrears reported on the financial statements?",
+    "back": "Dividends in arrears are NOT a liability until formally declared by the Board of Directors. They must be disclosed in the Notes to the Financial Statements.",
+    "tags": ["classification", "trap"],
+    "star": 3
+  },
+  {
+    "id": "equity-f012",
+    "front": "Difference between Cumulative and Non-Cumulative preference shares when dividends are omitted.",
+    "back": "Cumulative: omitted dividends accumulate as dividends in arrears and must be paid in full before ordinary shareholders receive any dividend. Non-cumulative: omitted dividends are permanently lost.",
+    "tags": ["concept"],
+    "star": 3
+  },
+  {
+    "id": "equity-f013",
+    "front": "Difference between Participating and Non-Participating preference shares.",
+    "back": "Participating preference shares share ratably (pro rata by total par value) with ordinary shares in any remaining dividends after both classes receive their base rate. Non-participating receive only their fixed dividend.",
+    "tags": ["definition"],
+    "star": 2
+  },
+  {
+    "id": "equity-f014",
+    "front": "List 5 reasons why a corporation reacquires its own shares (Treasury Shares).",
+    "back": "1. Tax-efficient distribution of excess cash; 2. Increase EPS and ROE; 3. Provide shares for employee compensation or mergers; 4. Thwart takeover attempts or reduce shareholders; 5. Make a market in the shares.",
+    "tags": ["list"],
+    "star": 2
+  },
+  {
+    "id": "equity-f015",
+    "front": "How are Treasury Shares classified on the Statement of Financial Position?",
+    "back": "As a contra-equity account (deduction from Total Equity), NEVER as an asset. Treasury shares carry no voting, dividend, preemptive, or liquidation rights.",
+    "tags": ["classification", "trap"],
+    "star": 3
+  },
+  {
+    "id": "equity-f016",
+    "front": "Journal entry to purchase treasury shares under the Cost Method.",
+    "back": "Dr. Treasury Shares (at reacquisition cost) / Cr. Cash. Both Total Assets and Total Equity decrease by the purchase cost. Original issue price and par value are ignored.",
+    "tags": ["journal-entry"],
+    "star": 3
+  },
+  {
+    "id": "equity-f017",
+    "front": "Journal entry to reissue treasury shares ABOVE cost (Cost Method).",
+    "back": "Dr. Cash (selling price) / Cr. Treasury Shares (cost) / Cr. Share Premium—Treasury (excess). NEVER credit a gain to Profit or Loss.",
+    "tags": ["journal-entry"],
+    "star": 3
+  },
+  {
+    "id": "equity-f018",
+    "front": "Journal entry to reissue treasury shares BELOW cost (Cost Method).",
+    "back": "Dr. Cash (selling price); Dr. Share Premium—Treasury (up to existing credit balance); Dr. Retained Earnings (any remaining excess) / Cr. Treasury Shares (cost). NEVER debit Loss in P&L or Share Premium—Ordinary.",
+    "tags": ["journal-entry", "trap"],
+    "star": 3
+  },
+  {
+    "id": "equity-f019",
+    "front": "TRAP: Does reissuing treasury shares BELOW cost increase or decrease Total Equity?",
+    "back": "It INCREASES Total Equity (and Total Assets) by the cash proceeds received! Although Share Premium—Treasury or Retained Earnings decreases, the contra-equity Treasury Shares decreases by a larger amount.",
+    "tags": ["trap", "concept"],
+    "star": 3
+  },
+  {
+    "id": "equity-f020",
+    "front": "Can treasury share transactions ever affect Profit or Loss (Net Income)?",
+    "back": "NEVER. Purchasing, reissuing (above or below cost), or retiring treasury shares are transactions with owners in their capacity as owners and affect ONLY Equity accounts.",
+    "tags": ["concept", "trap"],
+    "star": 3
+  },
+  {
+    "id": "equity-f021",
+    "front": "What are the consequences of retiring treasury shares?",
+    "back": "1. Cancellation of treasury shares; 2. Reduction in Issued Shares (Outstanding Shares already fell at buyback); 3. Shares revert to authorized and unissued status; 4. Zero effect on Total Equity.",
+    "tags": ["concept"],
+    "star": 2
+  },
+  {
+    "id": "equity-f022",
+    "front": "Journal entry to retire par-value treasury shares bought back above original issue price.",
+    "back": "Dr. Share Capital—Ordinary (par); Dr. Share Premium—Ordinary (original premium per share); Dr. Retained Earnings (cost exceeding original issue price) / Cr. Treasury Shares (reacquisition cost).",
+    "tags": ["journal-entry"],
+    "star": 2
+  },
+  {
+    "id": "equity-f023",
+    "front": "Journal entry to retire no-par treasury shares bought back above original issue price.",
+    "back": "Dr. Share Capital—Ordinary (original issue price); Dr. Retained Earnings (cost exceeding original issue price) / Cr. Treasury Shares (reacquisition cost).",
+    "tags": ["journal-entry"],
+    "star": 2
+  },
+  {
+    "id": "equity-f024",
+    "front": "List 5 reasons companies usually pay dividends in amounts less than legally available retained earnings.",
+    "back": "1. Maintain agreements with creditors (debt covenants); 2. Meet corporate/legal reserve requirements; 3. Finance growth or expansion; 4. Smooth out dividend payments; 5. Build a cushion against possible losses.",
+    "tags": ["list"],
+    "star": 2
+  },
+  {
+    "id": "equity-f025",
+    "front": "Why is having positive Retained Earnings NOT sufficient to pay a cash dividend?",
+    "back": "Retained Earnings is an equity account, not a pool of cash. Management must evaluate cash availability, current liabilities (working capital), and present and future financial position before paying a cash dividend.",
+    "tags": ["concept"],
+    "star": 2
+  },
+  {
+    "id": "equity-f026",
+    "front": "Which types of dividends reduce Total Equity, and which type does NOT?",
+    "back": "Cash dividends, property dividends, and liquidating dividends ALL reduce Total Equity. ONLY Share Dividends do NOT reduce Total Equity (pure reclassification within Equity).",
+    "tags": ["classification", "concept"],
+    "star": 3
+  },
+  {
+    "id": "equity-f027",
+    "front": "Cash dividends: what happens on the Date of Declaration, Date of Record, and Date of Payment?",
+    "back": "Declaration: Dr. Retained Earnings / Cr. Dividends Payable (Current Liability; WC & Equity decrease). Record: No journal entry. Payment: Dr. Dividends Payable / Cr. Cash (Assets & CL decrease; WC & Equity unchanged).",
+    "tags": ["journal-entry"],
+    "star": 3
+  },
+  {
+    "id": "equity-f028",
+    "front": "TRAP: Are cash dividends declared or paid on Treasury Shares?",
+    "back": "NO. Dividends are declared and paid ONLY on Outstanding Shares (Issued Shares minus Treasury Shares).",
+    "tags": ["trap"],
+    "star": 3
+  },
+  {
+    "id": "equity-f029",
+    "front": "Property dividends: what 2 journal entries are required on the Date of Declaration?",
+    "back": "Step 1: Remeasure the property to Fair Value and recognize Gain/Loss in P&L (e.g., Dr. Equity Investments / Cr. Unrealized Holding Gain—Income). Step 2: Dr. Retained Earnings / Cr. Property Dividends Payable (at Fair Value).",
+    "tags": ["journal-entry"],
+    "star": 3
+  },
+  {
+    "id": "equity-f030",
+    "front": "Property dividends: what is the journal entry on the Date of Distribution?",
+    "back": "Dr. Property Dividends Payable (at Fair Value) / Cr. Asset (e.g., Equity Investments, now carried at Fair Value).",
+    "tags": ["journal-entry"],
+    "star": 2
+  },
+  {
+    "id": "equity-f031",
+    "front": "Liquidating dividends: how is the return-of-capital portion recorded at declaration?",
+    "back": "Any dividend not based on earnings is a return of capital: Dr. Retained Earnings (earnings portion), Dr. Share Premium—Ordinary (return-of-capital portion) / Cr. Dividends Payable.",
+    "tags": ["journal-entry"],
+    "star": 2
+  },
+  {
+    "id": "equity-f032",
+    "front": "Under IFRS (Kieso IFRS 5th ed.), at what value is a Share Dividend recorded?",
+    "back": "At PAR VALUE (or stated value), NOT fair value! Dr. Retained Earnings (shares x par) / Cr. Ordinary Share Dividend Distributable (shares x par).",
+    "tags": ["trap", "journal-entry"],
+    "star": 3
+  },
+  {
+    "id": "equity-f033",
+    "front": "How is 'Ordinary Share Dividend Distributable' classified on the Statement of Financial Position?",
+    "back": "In the EQUITY section as an addition to Share Capital—Ordinary. It is NEVER a liability because no assets will be sacrificed to settle it.",
+    "tags": ["classification", "trap"],
+    "star": 3
+  },
+  {
+    "id": "equity-f034",
+    "front": "Compare Share Split vs. Share Dividend (IFRS) on: (1) Journal entry, (2) Par value per share, (3) Total Share Capital, (4) Retained Earnings.",
+    "back": "Share Split: No JE; Par/share decreases; Total Share Capital unchanged; RE unchanged. Share Dividend: JE at par; Par/share unchanged; Total Share Capital increases; RE decreases. Both increase shares outstanding and leave Total Equity unchanged.",
+    "tags": ["concept", "classification"],
+    "star": 3
+  },
+  {
+    "id": "equity-f035",
+    "front": "What is the effect of (a) declaring and (b) paying a cash dividend on Working Capital?",
+    "back": "(a) Declaration DECREASES Working Capital (Current Liabilities increase via Dividends Payable). (b) Payment has NO EFFECT on Working Capital (Cash and Dividends Payable decrease by equal amounts).",
+    "tags": ["trap", "concept"],
+    "star": 3
+  },
+  {
+    "id": "equity-f036",
+    "front": "What 3 items must be revealed in note disclosures for Restrictions on Retained Earnings?",
+    "back": "1. The source of the restriction (e.g., loan agreement, commercial code); 2. Pertinent provisions; 3. The amount of retained earnings subject to restriction (or amount not restricted).",
+    "tags": ["list"],
+    "star": 2
+  },
+  {
+    "id": "equity-f037",
+    "front": "Does appropriating Retained Earnings (e.g., Legal Reserve or Reserve for Expansion) reduce Total Retained Earnings or set aside cash?",
+    "back": "NO. Appropriating Retained Earnings only restricts a portion from dividend distribution; Total Retained Earnings, Total Equity, and Cash remain unchanged.",
+    "tags": ["trap", "concept"],
+    "star": 2
+  },
+  {
+    "id": "equity-f038",
+    "front": "Formula for Return on Ordinary Share Equity (ROE).",
+    "back": "ROE = (Net Income - Preference Dividends) / Average Ordinary Shareholders' Equity, where Average Ordinary Equity = (Beginning + Ending Ordinary Equity) / 2.",
+    "tags": ["formula"],
+    "star": 3
+  },
+  {
+    "id": "equity-f039",
+    "front": "DragonTech Case: Why can ROE (24.2%) be nearly 3x ROA (8.8%) and rise without major operational gains?",
+    "back": "Two financial actions: (1) Financial leverage — heavy borrowing (HK$800M) lets equity holders control far more assets; (2) Share buybacks (HK$300M) shrink the ordinary equity denominator. High ROE with high D/E (2.0x) and low interest coverage (3.8x) carries higher financial risk.",
+    "tags": ["example", "concept"],
+    "star": 3
+  },
+  {
+    "id": "equity-f040",
+    "front": "Formula for Dividend Payout Ratio (when preference shares exist).",
+    "back": "Dividend Payout Ratio = Cash Dividends to Ordinary Shareholders / (Net Income - Preference Dividends).",
+    "tags": ["formula"],
+    "star": 3
+  },
+  {
+    "id": "equity-f041",
+    "front": "Harbor Holdings Case: Why is a jump in Dividend Payout Ratio (30% to 70%) NOT automatically a positive sign?",
+    "back": "CapEx plunged (HK$280M to HK$50M), suggesting fewer profitable growth opportunities, while long-term debt jumped (HK$500M to HK$900M), indicating the firm may be borrowing to fund dividends and threatening sustainability.",
+    "tags": ["example", "concept"],
+    "star": 3
+  },
+  {
+    "id": "equity-f042",
+    "front": "Harbor Holdings Case: What additional information should an analyst request to evaluate a high payout ratio?",
+    "back": "Operating cash flow (OCF), free cash flow (FCF), future expansion plans, debt repayment schedule, industry outlook, earnings forecasts, dividend policy, and historical payout ratios.",
+    "tags": ["list", "example"],
+    "star": 2
+  },
+  {
+    "id": "equity-f043",
+    "front": "Formula for Book Value Per Share (BVPS).",
+    "back": "BVPS = Ordinary Shareholders' Equity / Outstanding Ordinary Shares, where Ordinary Shareholders' Equity = Total Equity - Preference Share Capital (and any preference liquidation premium/arrears).",
+    "tags": ["formula"],
+    "star": 3
+  },
+  {
+    "id": "equity-f044",
+    "front": "Pearl Innovation Case: Why did BVPS rise 50% (HK$2.00 to HK$3.00) while actual shareholder wealth fell?",
+    "back": "BVPS jumped largely because repurchasing and cancelling 100M shares shrank the denominator (500M to 400M), alongside higher retained earnings. However, market price per share actually fell from HK$3.60 to HK$3.10.",
+    "tags": ["example", "concept"],
+    "star": 3
+  },
+  {
+    "id": "equity-f045",
+    "front": "Pearl Innovation Case: List 4 major limitations of using BVPS to evaluate a company.",
+    "back": "1. Historical cost accounting understates appreciated assets (e.g., 20-year-old land); 2. Internally generated intangibles (brands, customer relationships, workforce, data) are omitted; 3. Share buybacks artificially boost BVPS; 4. Ignores future earnings and growth prospects.",
+    "tags": ["list", "example"],
+    "star": 3
+  }
+]

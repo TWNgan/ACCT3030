@@ -1,0 +1,512 @@
+[
+  {
+    "id": "cash-q001",
+    "stem": "Which of the following items should be excluded from 'Cash and Cash Equivalents' on the Statement of Financial Position?",
+    "options": [
+      "A 6-month Treasury bill purchased 4 months before the reporting date",
+      "Petty cash and change funds",
+      "Certified cheques and cashier's cheques",
+      "A 60-day commercial paper purchased 1 month before the reporting date"
+    ],
+    "answer": 0,
+    "explanation": "Cash equivalents 必須於「購入日（at acquisition）」起計到期日少於 3 個月。6 個月期 Treasury bill 雖然於資產負債表日只剩 2 個月到期，但購入時原始到期日為 6 個月，因此只屬 Short-term investments，不能計入 Cash equivalents。其他三項均屬 Cash 或 Cash equivalents。",
+    "difficulty": 2,
+    "source": "W5-6 S3-4, S7",
+    "tags": ["cash", "classification"]
+  },
+  {
+    "id": "cash-q002",
+    "stem": "Under IFRS, how should a bank overdraft be reported on the Statement of Financial Position?",
+    "options": [
+      "Always offset against positive cash balances in other banks",
+      "Generally as a current liability, unless it is repayable on demand and forms an integral part of cash management/offsetting arrangements at the same bank",
+      "Always as a non-current liability",
+      "Always deducted from Accounts Receivable"
+    ],
+    "answer": 1,
+    "explanation": "根據 IFRS（W5-6 S6），Bank overdrafts 一般列報為 Current liability；只有在「repayable on demand（按要求償還）」且屬於同一銀行現金管理／抵銷安排（offsetting arrangements）組成部分時，先可以納入 Cash 並與正數現金餘額抵銷。絕不能跨銀行抵銷。",
+    "difficulty": 1,
+    "source": "W5-6 S6-7",
+    "tags": ["cash", "classification"]
+  },
+  {
+    "id": "cash-q003",
+    "stem": "At December 31, 2026, Alpha Co. has the following items: Unrestricted chequing account $64,000; Savings account $18,000; Postdated cheque from customer $3,500; Travel advances to employees $1,200; Postage stamps on hand $250; Restricted cash for plant expansion $25,000; Petty cash fund (all currency) $500; Bank overdraft at a different bank (no offsetting) $4,000. What total should Alpha report as Cash on its Statement of Financial Position?",
+    "options": [
+      "$82,500",
+      "$78,500",
+      "$86,000",
+      "$107,500"
+    ],
+    "answer": 0,
+    "explanation": "計入 Cash 嘅項目：$64,000（chequing）+ $18,000（savings）+ $500（petty cash）= $82,500。排除項目：Postdated cheque（Receivables）、Travel advances（Non-trade receivables）、Postage stamps（Prepaid expenses）、Restricted cash for plant expansion（Non-current asset）、不同銀行且無抵銷安排嘅 Bank overdraft $4,000（Current liability，唔扣減 Cash）。",
+    "difficulty": 3,
+    "source": "W5-6 S3-7",
+    "tags": ["cash", "calculation", "classification"]
+  },
+  {
+    "id": "cash-q004",
+    "stem": "How should postage stamps on hand and employee travel advances be classified on the Statement of Financial Position?",
+    "options": [
+      "Postage stamps as Prepaid expenses (or supplies); travel advances as Receivables",
+      "Postage stamps as Cash; travel advances as Prepaid expenses",
+      "Both as Cash",
+      "Postage stamps as Receivables; travel advances as Cash"
+    ],
+    "answer": 0,
+    "explanation": "根據 Slide 7 分類表：Postage on hand (stamps or postage meters) 屬於 Prepaid expenses（或 Office supplies inventory）；Travel advances 預計向員工收回或由薪金扣除，屬於 Non-trade Receivables。兩者皆非 Cash。",
+    "difficulty": 1,
+    "source": "W5-6 S7",
+    "tags": ["cash", "classification"]
+  },
+  {
+    "id": "cash-q005",
+    "stem": "A company maintains a compensating balance of $50,000 as a legally restricted minimum deposit required under a 4-year bank loan agreement. How should this compensating balance be reported?",
+    "options": [
+      "Included in unrestricted Cash and Cash Equivalents",
+      "Deducted directly from the 4-year bank loan liability",
+      "Reported as a current asset under Short-term Investments",
+      "Segregated from regular cash, classified as a non-current asset, and disclosed separately in the notes"
+    ],
+    "answer": 3,
+    "explanation": "Compensating balances 屬於 Restricted cash（W5-6 S5, S7），須與普通 Cash 分開列示；因相關貸款屬 4 年期長期貸款，故分類為 Non-current asset，並於附註（notes）獨立披露安排詳情。",
+    "difficulty": 2,
+    "source": "W5-6 S5, S7",
+    "tags": ["cash", "classification"]
+  },
+  {
+    "id": "cash-q006",
+    "stem": "On December 31, 2026, Beta Ltd. wrote and recorded cheques totaling $12,000 to suppliers, reducing its book Cash balance to $45,000. However, these cheques were kept in the treasurer's desk and not mailed until January 4, 2027. What is Beta's correct Cash balance on December 31, 2026?",
+    "options": [
+      "$33,000",
+      "$45,000",
+      "$45,000, with $12,000 disclosed as a contingent liability",
+      "$57,000"
+    ],
+    "answer": 3,
+    "explanation": "已開出並入帳但於年末仍未寄出（not yet mailed）嘅支票並未構成現金流出，必須加回 Cash 並恢復 Accounts Payable（Dr. Cash 12,000; Cr. AP 12,000）。正確 Cash = $45,000 + $12,000 = $57,000。",
+    "difficulty": 2,
+    "source": "Kieso Ch 6",
+    "tags": ["cash", "calculation"]
+  },
+  {
+    "id": "cash-q007",
+    "stem": "In preparing a bank reconciliation, which of the following items requires an adjusting journal entry on the company's books?",
+    "options": [
+      "Deposits in transit",
+      "Outstanding cheques",
+      "A bank error where the bank charged another company's cheque to our account",
+      "A customer's NSF cheque returned by the bank"
+    ],
+    "answer": 3,
+    "explanation": "銀行對帳中，只有 Book side 項目先需要做調整分錄。Deposits in transit、Outstanding cheques 及 Bank errors 全部屬於 Bank side 項目（公司帳簿本身無錯，無需做分錄）。NSF cheque 屬 Book side 扣減項目，必須做分錄：Dr. Accounts Receivable; Cr. Cash。",
+    "difficulty": 1,
+    "source": "Kieso Ch 6 App 6A",
+    "tags": ["cash", "concept"]
+  },
+  {
+    "id": "cash-q008",
+    "stem": "Gamma Co.'s bank statement shows a balance of $32,400 on June 30. Deposits in transit are $4,800, outstanding cheques are $3,100, bank service charges are $50, and a customer's NSF cheque of $650 was returned by the bank. The bank also collected a $2,000 note for Gamma. What is the adjusted cash balance on June 30?",
+    "options": [
+      "$34,100",
+      "$35,400",
+      "$32,700",
+      "$30,700"
+    ],
+    "answer": 0,
+    "explanation": "從 Bank statement side 計算最直接：Adjusted Cash = $32,400 + $4,800 (Deposits in transit) - $3,100 (Outstanding cheques) = $34,100。Bank service charges ($50)、NSF cheque ($650) 及銀行代收票據 ($2,000) 係 Book side 調整項目，銀行對帳單早已反映，切勿重複加減！",
+    "difficulty": 3,
+    "source": "Kieso Ch 6 App 6A",
+    "tags": ["cash", "calculation"]
+  },
+  {
+    "id": "cash-q009",
+    "stem": "A company establishes a $500 imprest petty cash fund. At month-end, the box contains $145 in cash and receipts totaling $348 for office supplies and postage. What journal entry is required to replenish the fund?",
+    "options": [
+      "Dr. Expenses 348, Dr. Petty Cash 7 / Cr. Cash 355",
+      "Dr. Expenses 348, Dr. Cash Over and Short 7 / Cr. Cash 355",
+      "Dr. Expenses 355 / Cr. Petty Cash 355",
+      "Dr. Expenses 348 / Cr. Cash Over and Short 7, Cr. Cash 341"
+    ],
+    "answer": 1,
+    "explanation": "Imprest petty cash 補款金額 = 定額 $500 - 剩餘現金 $145 = $355（Cr. Cash 355）。收據總額 $348 少過需補金額 $355，現金短少 $7，應借記 Cash Over and Short $7（費用）。注意補款時絕不觸及 Petty Cash 帳戶！",
+    "difficulty": 2,
+    "source": "Kieso Ch 6 App 6A",
+    "tags": ["cash", "journal-entry"]
+  },
+  {
+    "id": "cash-q010",
+    "stem": "Which of the following is classified as a trade receivable rather than a non-trade receivable?",
+    "options": [
+      "Advances to corporate officers",
+      "Claims against an insurance company for fire damage",
+      "Dividends receivable from an equity investment",
+      "Open accounts owed by customers for merchandise sold on credit"
+    ],
+    "answer": 3,
+    "explanation": "Trade receivables 來自日常營業銷售商品或服務（如客戶賒購商品之應收帳款）。Advances to officers、Insurance claims 及 Dividends receivable 均屬 Non-trade receivables（W5-6 S9-10），須分開列報。",
+    "difficulty": 1,
+    "source": "W5-6 S8-10",
+    "tags": ["receivables", "classification"]
+  },
+  {
+    "id": "cash-q011",
+    "stem": "Which of the following is NOT one of the five key indicators that control of goods has transferred to the customer for recognizing Accounts Receivable?",
+    "options": [
+      "The seller has a present right to payment for the asset",
+      "The seller has transferred physical possession of the asset",
+      "The customer has paid cash in full prior to delivery",
+      "The customer has the significant risks and rewards of ownership"
+    ],
+    "answer": 2,
+    "explanation": "Slide 12 列出 5 大控制權轉移指標：right to payment、legal title passed、physical possession transferred、significant risks & rewards transferred、buyer acceptance。客戶是否於送貨前已付全額現金（選項 C）並非控制權轉移指標（預收現金只會形成 Contract Liability / Unearned Revenue）。",
+    "difficulty": 2,
+    "source": "W5-6 S11-12",
+    "tags": ["receivables", "concept"]
+  },
+  {
+    "id": "cash-q012",
+    "stem": "Which statement correctly describes trade discounts?",
+    "options": [
+      "They are recorded in a contra-revenue account called Trade Discounts",
+      "They are offered to induce prompt cash payment after invoicing",
+      "They are deducted from the list price directly and are not recorded in the accounting records",
+      "They are reported under Other Income and Expense if forfeited by the buyer"
+    ],
+    "answer": 2,
+    "explanation": "Trade discounts（商業折扣）用於避免頻密更改價目表、按購買量調整價格及向競爭對手隱藏真實售價，直接由標價扣減，**不入帳**（W5-6 S14）。選項 B 及 D 描述嘅係 Cash discounts（現金折扣）。",
+    "difficulty": 1,
+    "source": "W5-6 S14",
+    "tags": ["receivables", "concept"]
+  },
+  {
+    "id": "cash-q013",
+    "stem": "On March 1, Delta Co. sells goods with a list price of $20,000, subject to a 10% trade discount and credit terms of 2/10, n/30. Delta uses the NET method to record cash discounts. If the customer pays on March 25 (after the discount period), how much 'Sales Discounts Forfeited' does Delta recognize?",
+    "options": [
+      "$400",
+      "$360",
+      "$0",
+      "$2,000"
+    ],
+    "answer": 1,
+    "explanation": "先扣 10% Trade discount（不入帳）：發票金額 = $20,000 × 90% = $18,000。Net Method 下銷售時入帳 AR = $18,000 × 98% = $17,640。客戶於折扣期後支付全額 $18,000，差額 $18,000 - $17,640 = $360 確認為 Sales Discounts Forfeited（列報於 Other income and expense）。",
+    "difficulty": 3,
+    "source": "W5-6 S14",
+    "tags": ["receivables", "calculation"]
+  },
+  {
+    "id": "cash-q014",
+    "stem": "Under the Net Method of accounting for cash discounts, where is 'Sales Discounts Forfeited' reported on the Income Statement?",
+    "options": [
+      "Added to Gross Sales Revenue",
+      "Deducted from Gross Sales Revenue as a contra-revenue",
+      "Reported in Other Income and Expense (financing income)",
+      "Credited directly to Retained Earnings"
+    ],
+    "answer": 2,
+    "explanation": "Net Method 下，客戶放棄現金折扣等同支付高昂嘅延期付款財務費用，因此賣方將 Sales Discounts Forfeited 列報於 Other Income and Expense（融資收入），而唔係 Sales Revenue。",
+    "difficulty": 2,
+    "source": "W5-6 S14",
+    "tags": ["receivables", "classification"]
+  },
+  {
+    "id": "cash-q015",
+    "stem": "On January 4, Co. A sells $8,000 of goods on account to Co. B and expects $600 of returns. On January 15, Co. A grants a $450 allowance to Co. B for defective items. What are Co. A's Net Sales Revenue, Accounts Receivable, and Return Liability after the January 15 transaction?",
+    "options": [
+      "Net Sales $7,400; AR $7,550; Return Liability $150",
+      "Net Sales $7,550; AR $7,400; Return Liability $150",
+      "Net Sales $7,400; AR $7,400; Return Liability $0",
+      "Net Sales $8,000; AR $7,550; Return Liability $600"
+    ],
+    "answer": 0,
+    "explanation": "比照 Slide 15–16：Jan 4 分錄 Dr. AR 8,000 / Cr. Sales Revenue 7,400, Cr. Return Liability 600。Jan 15 折讓分錄 Dr. Return Liability 450 / Cr. AR 450。結果：Net Sales Revenue = $7,400；AR = $8,000 - $450 = $7,550；Return Liability = $600 - $450 = $150。",
+    "difficulty": 2,
+    "source": "W5-6 S15-16",
+    "tags": ["receivables", "calculation"]
+  },
+  {
+    "id": "cash-q016",
+    "stem": "Why does IFRS prohibit the direct write-off method when bad debts are material?",
+    "options": [
+      "It always results in higher bad debt expense than the allowance method",
+      "It violates the historical cost principle",
+      "It fails to record bad debt expense in the period incurred and fails to state receivables at cash realizable value",
+      "It requires complex present value discounting of short-term receivables"
+    ],
+    "answer": 2,
+    "explanation": "根據 Slide 18，Direct write-off method 存在兩大理論缺陷：1. Fails to record expenses as incurred（違反配比）；2. Receivables not stated at cash realizable value。因此 IFRS 於壞帳金額重大時強制要求使用 Allowance method。",
+    "difficulty": 1,
+    "source": "W5-6 S18",
+    "tags": ["receivables", "concept"]
+  },
+  {
+    "id": "cash-q017",
+    "stem": "Under the allowance method, what is the effect of writing off a specific uncollectible account of $2,500 on Cash Realizable Value (Net AR) and Net Income?",
+    "options": [
+      "Cash Realizable Value decreases by $2,500; Net Income decreases by $2,500",
+      "Cash Realizable Value decreases by $2,500; Net Income is unchanged",
+      "Cash Realizable Value is unchanged; Net Income decreases by $2,500",
+      "Both Cash Realizable Value and Net Income are unchanged"
+    ],
+    "answer": 3,
+    "explanation": "Write-off 分錄係 Dr. Allowance for Doubtful Accounts 2,500 / Cr. Accounts Receivable 2,500。Gross AR 同 contra-asset AFDA 同時減少 $2,500，所以 Net AR（Cash Realizable Value）完全不變！且不觸及 Bad Debt Expense，Net Income 亦完全不變。呢個係經典必考陷阱！",
+    "difficulty": 2,
+    "source": "W5-6 S23",
+    "tags": ["receivables", "concept"]
+  },
+  {
+    "id": "cash-q018",
+    "stem": "Under the allowance method, a customer pays $1,500 on an account that had been written off in the previous year. What is the net effect of recording this recovery on Total Assets and Net Accounts Receivable?",
+    "options": [
+      "Total Assets increase by $1,500; Net AR is unchanged",
+      "Total Assets are unchanged; Net AR decreases by $1,500",
+      "Total Assets increase by $1,500; Net AR increases by $1,500",
+      "Both Total Assets and Net AR are unchanged"
+    ],
+    "answer": 1,
+    "explanation": "Recovery 兩條分錄：(1) Dr. AR 1,500 / Cr. AFDA 1,500；(2) Dr. Cash 1,500 / Cr. AR 1,500。合併效果係 Dr. Cash 1,500 / Cr. AFDA 1,500。因此 Cash +$1,500，而 AFDA（contra-asset）+$1,500 令 Net AR 減少 $1,500，兩者抵銷，Total Assets 完全不變！",
+    "difficulty": 3,
+    "source": "W5-6 S24",
+    "tags": ["receivables", "concept"]
+  },
+  {
+    "id": "cash-q019",
+    "stem": "At December 31, 2026, Epsilon Co.'s aging schedule indicates that the required ending balance in Allowance for Doubtful Accounts is $31,200. Before year-end adjustment, the Allowance account has a DEBIT balance of $1,400. What is Bad Debt Expense for 2026?",
+    "options": [
+      "$29,800",
+      "$31,200",
+      "$1,400",
+      "$32,600"
+    ],
+    "answer": 3,
+    "explanation": "Aging schedule 計出嘅係期末目標 Credit 餘額（$31,200）。由於調整前有 $1,400 Debit balance（期內沖銷超過期初備抵），必須加回先可以由 Dr. $1,400 調到 Cr. $31,200：Bad Debt Expense = $31,200 + $1,400 = $32,600（W5-6 S26）。",
+    "difficulty": 2,
+    "source": "W5-6 S26",
+    "tags": ["receivables", "calculation"]
+  },
+  {
+    "id": "cash-q020",
+    "stem": "Zeta Co. had a beginning credit balance of $14,000 in Allowance for Doubtful Accounts on January 1, 2026. During 2026, Zeta wrote off $16,500 of uncollectible accounts and recovered $1,200 of previously written-off accounts. At December 31, 2026, gross AR is $350,000 and Zeta estimates 5% of ending AR will be uncollectible. What is Bad Debt Expense for 2026?",
+    "options": [
+      "$18,800",
+      "$17,500",
+      "$16,200",
+      "$20,000"
+    ],
+    "answer": 0,
+    "explanation": "先計調整前 AFDA 餘額：期初 Cr. $14,000 - Write-offs $16,500 + Recoveries $1,200 = -$1,300（即 Debit balance $1,300）。期末目標 AFDA = $350,000 × 5% = $17,500 (Cr.)。因此 Bad Debt Expense = $17,500 + $1,300 = $18,800。",
+    "difficulty": 3,
+    "source": "W5-6 S23-26",
+    "tags": ["receivables", "calculation"]
+  },
+  {
+    "id": "cash-q021",
+    "stem": "In the corrected IFRS Statement of Financial Position presentation (Slide 22 announcement), how are current assets ordered and how is Allowance for Doubtful Accounts presented?",
+    "options": [
+      "Most liquid to least liquid (Cash first); AFDA reported as a Current Liability",
+      "Least liquid to most liquid (Prepaid, Inventory, AR net of AFDA, Cash); AFDA deducted from Gross AR to show Cash Realizable Value",
+      "Alphabetical order; AFDA disclosed only in the footnotes",
+      "Least liquid to most liquid; Gross AR reported without deducting AFDA"
+    ],
+    "answer": 1,
+    "explanation": "根據 Prof. Kelvin 嘅 Slide 22 修正公告，IFRS 流動資產採用逆流動性排序（Prepaid insurance → Inventory → Accounts receivable less Allowance for doubtful accounts → Cash），AFDA 作為 contra-asset 由 Gross AR 扣減，顯示 Cash Realizable Value。",
+    "difficulty": 2,
+    "source": "W5-6 S22 Correction",
+    "tags": ["receivables", "classification"]
+  },
+  {
+    "id": "cash-q022",
+    "stem": "Under IFRS 9's simplified approach for trade receivables (as reflected in the aging schedule footnote), how should uncollectible percentages be determined?",
+    "options": [
+      "Using historical loss rates only, ignoring future economic forecasts",
+      "Using only actual bankruptcies that have already occurred by the reporting date",
+      "Using historical loss rates adjusted for current conditions and reasonable and supportable forecasts about the future",
+      "Using a mandatory flat 2% rate prescribed by the IASB"
+    ],
+    "answer": 2,
+    "explanation": "Slide 20 及 Slide 26 註腳明確指出：估計壞帳率須建基於 historical loss rates，並因應現時經濟狀況（current conditions）及合理有據嘅未來預測（reasonable and supportable forecasts about the future）作調整，即 IFRS 9 預期信用損失（ECL）模型。",
+    "difficulty": 2,
+    "source": "W5-6 S20, S26",
+    "tags": ["receivables", "concept"]
+  },
+  {
+    "id": "cash-q023",
+    "stem": "How should short-term notes receivable and long-term notes receivable be initially measured on the Statement of Financial Position?",
+    "options": [
+      "Both at face value less allowance",
+      "Both at present value discounted at the stated rate",
+      "Short-term at face value (less allowance); long-term at present value of expected future cash flows discounted at the market rate",
+      "Short-term at present value; long-term at face value"
+    ],
+    "answer": 2,
+    "explanation": "根據 Slide 29 及 Slide 41：Short-term notes receivable 按 Face value（less allowance / cash realizable value）記錄；Long-term notes receivable 因貨幣時間值重大，須以 Market (effective) rate 折現計算 Present Value 入帳。",
+    "difficulty": 1,
+    "source": "W5-6 S29, S41",
+    "tags": ["notes", "classification"]
+  },
+  {
+    "id": "cash-q024",
+    "stem": "A 3-year promissory note has a stated interest rate of 8% when the prevailing market interest rate for notes of similar risk is 10%. At what value will the note be issued, and why?",
+    "options": [
+      "At a discount, because the lender requires a lower issue price to achieve the 10% market yield",
+      "At a premium, because the stated rate is lower than the market rate",
+      "At face value, because the borrower's stated rate always determines issue price",
+      "At a discount, because the borrower has a superior credit rating"
+    ],
+    "answer": 0,
+    "explanation": "當 Stated rate (8%) < Market rate (10%) 時，票據以 **Discount（折價）** 發行（PV < Face Value），讓貸款人以較低價格購入票據，從而獲得相等於 10% 市場利率嘅實際回報（yield = market return）（W5-6 S29, 3-ways doc）。",
+    "difficulty": 1,
+    "source": "W5-6 S29, 3-ways doc",
+    "tags": ["notes", "concept"]
+  },
+  {
+    "id": "cash-q025",
+    "stem": "On January 1, 2026, Nova Co. lends cash and receives a 3-year, $50,000 zero-interest-bearing note when the market interest rate is 8%. Given PVIF(3, 8%) = 0.79383, how much Interest Revenue does Nova recognize in 2026 and 2027 respectively (rounded to nearest dollar)?",
+    "options": [
+      "2026: $4,000; 2027: $4,000",
+      "2026: $3,175; 2027: $3,429",
+      "2026: $3,175; 2027: $3,175",
+      "2026: $3,436; 2027: $3,711"
+    ],
+    "answer": 1,
+    "explanation": "初始 PV = $50,000 × 0.79383 = $39,691.50（約 $39,692）。2026 年 Interest Revenue = $39,691.50 × 8% = $3,175.32 ≈ $3,175。2026 年底帳面值 = $39,691.50 + $3,175.32 = $42,866.82。2027 年 Interest Revenue = $42,866.82 × 8% = $3,429.35 ≈ $3,429。零息票據折價攤銷下，利息收入逐年遞增！",
+    "difficulty": 3,
+    "source": "W5-6 S33-35",
+    "tags": ["notes", "calculation"]
+  },
+  {
+    "id": "cash-q026",
+    "stem": "On January 1, 2026, Meridian Bank lends cash in exchange for a 3-year, $10,000 note bearing 10% annual interest payable each December 31. The market rate is 12% (PVIF(3,12%) = 0.71178; PVIFA(3,12%) = 2.40183). What is the carrying amount of the note on December 31, 2027 (end of Year 2)?",
+    "options": [
+      "$9,520",
+      "$9,662",
+      "$9,821",
+      "$10,000"
+    ],
+    "answer": 2,
+    "explanation": "比照 Slide 36–38 & Excel：初始 PV = 10,000×0.71178 + 1,000×2.40183 = 7,118 + 2,402 = $9,520。Y1：Int Rev = 9,520×12% = $1,142；Cash = $1,000；Amort = $142；Y1 期末 CA = $9,520 + $142 = $9,662。Y2：Int Rev = 9,662×12% = $1,159；Amort = $159；Y2 期末 CA = $9,662 + $159 = $9,821。",
+    "difficulty": 3,
+    "source": "W5-6 S36-38, Par/Disc xlsx",
+    "tags": ["notes", "calculation"]
+  },
+  {
+    "id": "cash-q027",
+    "stem": "A 3-year, $10,000 note bearing 12% annual interest is issued when the market rate is 10% (PVIF(3,10%) = 0.75132; PVIFA(3,10%) = 2.48685). Using the effective-interest method, how much Interest Revenue and Premium Amortization are recorded in Year 1?",
+    "options": [
+      "Interest Revenue $1,050; Premium Amortized $150",
+      "Interest Revenue $1,200; Premium Amortized $0",
+      "Interest Revenue $1,000; Premium Amortized $200",
+      "Interest Revenue $1,260; Premium Amortized $60"
+    ],
+    "answer": 0,
+    "explanation": "來自 `Par Discount Premium.xlsx` 溢價範例：PV = 10,000×0.75132 + 1,200×2.48685 = 7,513 + 2,984 = $10,497（Premium = $497）。Y1 Cash Received = $1,200；Y1 Interest Revenue = $10,497 × 10% = $1,049.70 ≈ $1,050；Y1 Premium Amortized = $1,200 - $1,050 = $150。",
+    "difficulty": 3,
+    "source": "Par/Disc xlsx",
+    "tags": ["notes", "calculation"]
+  },
+  {
+    "id": "cash-q028",
+    "stem": "For a long-term note receivable issued at a PREMIUM and amortized using the effective-interest method, how do annual Interest Revenue and annual Premium Amortization change over the life of the note?",
+    "options": [
+      "Interest Revenue increases; Premium Amortization increases",
+      "Interest Revenue decreases; Premium Amortization decreases",
+      "Interest Revenue increases; Premium Amortization decreases",
+      "Interest Revenue decreases; Premium Amortization increases"
+    ],
+    "answer": 3,
+    "explanation": "溢價票據下，Carrying Amount 逐年下降趨向面值，故 Interest Revenue（Beg. CA × Market Rate）逐年**下降**。由於每年 Cash Received 固定，Premium Amortization = `Cash Received - Interest Revenue`，扣減項愈來愈細，故 Premium Amortization 逐年**上升**！",
+    "difficulty": 3,
+    "source": "Par/Disc xlsx",
+    "tags": ["notes", "concept"]
+  },
+  {
+    "id": "cash-q029",
+    "stem": "In a bargained arm's-length exchange of property for a note receivable, the stated interest rate is presumed to be fair EXCEPT when:",
+    "options": [
+      "The note matures in more than 12 months",
+      "No interest rate is stated, the stated rate is unreasonable, or the face amount materially differs from the current cash sales price",
+      "The property sold is land rather than inventory",
+      "The seller uses the allowance method for bad debts"
+    ],
+    "answer": 1,
+    "explanation": "Slide 39 明確列出 3 個例外情況：(a) No interest rate is stated；(b) Stated interest rate is unreasonable；(c) Face amount materially differs from current cash sales price or current market value of the debt instrument。",
+    "difficulty": 2,
+    "source": "W5-6 S39",
+    "tags": ["notes", "concept"]
+  },
+  {
+    "id": "cash-q030",
+    "stem": "Summit Co. sells land (original cost $45,000; fair market value $72,000) in exchange for a 5-year zero-interest-bearing note with a maturity value of $110,000. What amount should Summit recognize as Gain on Sale of Land on the date of sale?",
+    "options": [
+      "$65,000",
+      "$38,000",
+      "$27,000",
+      "$0"
+    ],
+    "answer": 2,
+    "explanation": "比照 Slide 40（Oasis 例子）：因票據無列明利率，須以土地公平價值 $72,000 作為 Note Receivable 嘅初始 PV。分錄：Dr. Notes Receivable 72,000 / Cr. Land 45,000, Cr. Gain on Sale of Land 27,000（$72,000 - $45,000）。餘額 $38,000（$110,000 - $72,000）為未來 5 年嘅 Interest Revenue。",
+    "difficulty": 2,
+    "source": "W5-6 S40",
+    "tags": ["notes", "calculation"]
+  },
+  {
+    "id": "cash-q031",
+    "stem": "Under IFRS 9, when a company factors $300,000 of its accounts receivable WITHOUT recourse, how should the transfer be accounted for?",
+    "options": [
+      "As a sale of receivables, derecognizing Accounts Receivable",
+      "As a secured borrowing, keeping Accounts Receivable on the books",
+      "As a contingent liability disclosed only in the notes",
+      "As a reduction of Sales Revenue"
+    ],
+    "answer": 0,
+    "explanation": "IFRS 9 規定，Factoring without recourse 已將信用風險（substantially all risks and rewards of ownership）轉移予保理商，因此符合終止確認條件，作為 **Sale（出售）** 處理並終止確認 AR。",
+    "difficulty": 1,
+    "source": "Kieso Ch 6",
+    "tags": ["derecognition", "concept"]
+  },
+  {
+    "id": "cash-q032",
+    "stem": "Orion Co. factors $250,000 of accounts receivable WITHOUT recourse to Apex Factor. Apex charges a 4% finance fee and retains 6% of receivables for probable sales returns and discounts. What is the net cash received by Orion and the Loss on Sale of Receivables?",
+    "options": [
+      "Cash $240,000; Loss $10,000",
+      "Cash $225,000; Loss $25,000",
+      "Cash $225,000; Loss $10,000",
+      "Cash $235,000; Loss $15,000"
+    ],
+    "answer": 2,
+    "explanation": "Finance fee（Loss on Sale of Receivables）= $250,000 × 4% = $10,000。Holdback（Due from Factor，屬流動資產，唔係 Loss！）= $250,000 × 6% = $15,000。實收現金 Cash = $250,000 - $10,000 - $15,000 = $225,000。最易中伏係將 6% holdback 誤計入 Loss！",
+    "difficulty": 3,
+    "source": "Kieso Ch 6",
+    "tags": ["derecognition", "calculation"]
+  },
+  {
+    "id": "cash-q033",
+    "stem": "Under IFRS 9, if a company transfers $200,000 of accounts receivable to a bank WITH recourse (guaranteeing payment on customer defaults) for cash of $192,000, what is the proper accounting treatment?",
+    "options": [
+      "Derecognize AR of $200,000 and record a Loss on Sale of $8,000",
+      "Keep AR of $200,000 on the books, record Cash $192,000, Finance Charge $8,000, and Recourse Liability $200,000",
+      "Derecognize AR of $192,000 and keep $8,000 in Allowance for Doubtful Accounts",
+      "Record Cash $192,000 and Deferred Revenue $192,000"
+    ],
+    "answer": 1,
+    "explanation": "在 IFRS 9 下，With recourse 代表企業仍保留客戶違約嘅信用風險（未轉移 substantially all risks and rewards），故視為 **Secured Borrowing（擔保借款）**：AR 保留於帳上，借記 Cash $192,000 及 Finance Charge $8,000，貸記 Recourse Liability $200,000。",
+    "difficulty": 3,
+    "source": "Kieso Ch 6",
+    "tags": ["derecognition", "journal-entry"]
+  },
+  {
+    "id": "cash-q034",
+    "stem": "Apex Corp. reports 2026 Net Credit Sales of $1,825,000, Beginning Net Trade Receivables of $220,000, and Ending Net Trade Receivables of $280,000. What are Apex's Accounts Receivable Turnover and Average Collection Period (using a 365-day year)?",
+    "options": [
+      "6.52 times; 56.0 days",
+      "8.30 times; 44.0 days",
+      "7.30 times; 45.0 days",
+      "7.30 times; 50.0 days"
+    ],
+    "answer": 3,
+    "explanation": "Average Net Trade Receivables = ($220,000 + $280,000) ÷ 2 = $250,000。AR Turnover = $1,825,000 ÷ $250,000 = 7.30 times。Average Collection Period (DSO) = 365 ÷ 7.30 = 50.0 days。注意分母必須用「平均（Average）」Net Trade Receivables，唔好直接用期末 $280,000（選項 A 陷阱）或期初 $220,000（選項 B 陷阱）。",
+    "difficulty": 3,
+    "source": "Kieso Ch 6",
+    "tags": ["ratios", "calculation"]
+  }
+]

@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cash-f001",
+    "front": "What are the 3 defining characteristics of Cash?",
+    "back": "1. Most liquid current asset; 2. Standard medium of exchange; 3. Basis for measuring and accounting for all other items. Examples: coins, bank notes, foreign currencies, bank deposits, money orders, certified/cashier's cheques, bank drafts, savings accounts.",
+    "tags": ["definition"],
+    "star": 2
+  },
+  {
+    "id": "cash-f002",
+    "front": "What 3 criteria must an investment meet to be classified as a Cash Equivalent under IAS 7?",
+    "back": "1. Short-term, highly liquid investment; 2. Readily convertible into known amounts of cash; 3. Subject to an insignificant risk of changes in value — with original maturity of less than 3 months AT ACQUISITION.",
+    "tags": ["definition", "classification"],
+    "star": 3
+  },
+  {
+    "id": "cash-f003",
+    "front": "TRAP: A 6-month Treasury bill has only 2 months remaining at the statement date. Cash equivalent or Short-term investment?",
+    "back": "Short-term investment. The 3-month maturity test is measured from the DATE OF ACQUISITION, not from the statement of financial position date.",
+    "tags": ["trap", "classification"],
+    "star": 3
+  },
+  {
+    "id": "cash-f004",
+    "front": "How is Restricted Cash (e.g., plant expansion fund, debt retirement fund, L/C pledge) reported?",
+    "back": "Segregated from regular cash and classified as either a Current Asset or Non-Current Asset depending on the timing of the related obligation.",
+    "tags": ["classification"],
+    "star": 3
+  },
+  {
+    "id": "cash-f005",
+    "front": "How are Compensating Balances classified and disclosed?",
+    "back": "Separately classified as a deposit maintained as compensating balance (Current or Non-current based on the related loan) and details of the arrangement must be disclosed separately in the notes.",
+    "tags": ["classification"],
+    "star": 3
+  },
+  {
+    "id": "cash-f006",
+    "front": "Under IFRS, how are Bank Overdrafts reported?",
+    "back": "Generally reported as a Current Liability. Included as a component of Cash (offset against positive cash) ONLY if repayable on demand AND an integral part of cash management / offsetting arrangements at the same bank.",
+    "tags": ["classification", "trap"],
+    "star": 3
+  },
+  {
+    "id": "cash-f007",
+    "front": "Classify: (1) Petty cash & change funds; (2) Postdated cheques & IOUs; (3) Travel advances; (4) Postage stamps on hand.",
+    "back": "(1) Cash; (2) Receivables; (3) Receivables (non-trade, from employees); (4) Prepaid expenses (or Office supplies inventory). None of (2)-(4) are Cash.",
+    "tags": ["classification", "list"],
+    "star": 3
+  },
+  {
+    "id": "cash-f008",
+    "front": "How are cheques written and recorded before year-end but NOT yet mailed treated?",
+    "back": "They are NOT cash disbursements yet: add them back to Cash and restore Accounts Payable (Dr. Cash; Cr. Accounts Payable).",
+    "tags": ["trap", "journal-entry"],
+    "star": 2
+  },
+  {
+    "id": "cash-f009",
+    "front": "Bank Reconciliation: What items adjust the BANK statement balance, and do they require journal entries?",
+    "back": "Bank Balance + Deposits in Transit - Outstanding Cheques +/- Bank Errors = Adjusted Cash. NO journal entries are required for bank-side items.",
+    "tags": ["formula", "concept"],
+    "star": 3
+  },
+  {
+    "id": "cash-f010",
+    "front": "Bank Reconciliation: What items adjust the BOOK balance, and do they require journal entries?",
+    "back": "Book Balance + Bank Collections (notes/interest) - NSF Cheques - Bank Service Charges +/- Book Errors = Adjusted Cash. ALL book-side items REQUIRE adjusting journal entries.",
+    "tags": ["formula", "journal-entry"],
+    "star": 3
+  },
+  {
+    "id": "cash-f011",
+    "front": "Journal entry for an NSF (non-sufficient funds) cheque returned by the bank?",
+    "back": "Dr. Accounts Receivable (Customer) / Cr. Cash. It reverses the original cash collection and reinstates the receivable from the customer.",
+    "tags": ["journal-entry"],
+    "star": 2
+  },
+  {
+    "id": "cash-f012",
+    "front": "Under the Imprest Petty Cash system, when is the Petty Cash account debited or credited?",
+    "back": "ONLY when establishing the fund or changing its fixed size. During replenishment, debit expenses (and Dr./Cr. Cash Over and Short) and credit Cash — never touch Petty Cash.",
+    "tags": ["trap", "journal-entry"],
+    "star": 2
+  },
+  {
+    "id": "cash-f013",
+    "front": "Distinguish Accounts Receivable from Notes Receivable.",
+    "back": "Accounts Receivable are informal/oral promises by purchasers to pay for goods sold or services rendered (typically 30-60 days). Notes Receivable are formal written promises to pay a certain sum on a specified future date.",
+    "tags": ["definition"],
+    "star": 2
+  },
+  {
+    "id": "cash-f014",
+    "front": "List 5 examples of Non-Trade Receivables (reported separately from trade receivables).",
+    "back": "1. Advances to officers/employees; 2. Advances to subsidiaries; 3. Deposits for potential damages/performance guarantee; 4. Dividends & interest receivable; 5. Claims against insurers, tax bodies, carriers, legal defendants, or customers for returnable containers.",
+    "tags": ["list", "classification"],
+    "star": 2
+  },
+  {
+    "id": "cash-f015",
+    "front": "What are the 5 key indicators of change in control (for recognizing Accounts Receivable & Sales Revenue)?",
+    "back": "1. Seller has right to receive payment; 2. Legal title passed; 3. Physical possession transferred; 4. Seller no longer has significant risks & rewards of ownership; 5. Buyer has accepted the goods.",
+    "tags": ["list", "concept"],
+    "star": 2
+  },
+  {
+    "id": "cash-f016",
+    "front": "Why do companies use Trade Discounts, and how are they recorded in the accounts?",
+    "back": "Used to avoid frequent catalog changes, alter prices for different quantities, and hide true invoice prices from competitors. They are NOT recorded in accounting books — sales are recorded net of trade discounts.",
+    "tags": ["concept", "trap"],
+    "star": 2
+  },
+  {
+    "id": "cash-f017",
+    "front": "Cash Discounts (2/10, n/30): Compare Gross Method vs Net Method at the date of sale (€10,000).",
+    "back": "Gross Method: Dr. AR 10,000 / Cr. Sales Revenue 10,000. Net Method: Dr. AR 9,800 / Cr. Sales Revenue 9,800.",
+    "tags": ["journal-entry"],
+    "star": 3
+  },
+  {
+    "id": "cash-f018",
+    "front": "Cash Discounts (2/10, n/30): Compare Gross vs Net Method when €6,000 of sales is collected AFTER the discount period.",
+    "back": "Gross: Dr. Cash 6,000 / Cr. AR 6,000. Net: Dr. Cash 6,000 / Cr. AR 5,880, Cr. Sales Discounts Forfeited 120.",
+    "tags": ["journal-entry"],
+    "star": 3
+  },
+  {
+    "id": "cash-f019",
+    "front": "Where are 'Sales Discounts' (Gross Method) and 'Sales Discounts Forfeited' (Net Method) reported on the Income Statement?",
+    "back": "Sales Discounts is a contra-revenue account deducted from Sales Revenue. Sales Discounts Forfeited is reported in Other Income and Expense (financing income), NOT in Sales Revenue.",
+    "tags": ["classification", "trap"],
+    "star": 3
+  },
+  {
+    "id": "cash-f020",
+    "front": "Sales Returns & Allowances (IFRS 15): Co. A sells $5,000 on account and expects $400 of returns. What is the JE?",
+    "back": "Dr. Accounts Receivable 5,000 / Cr. Sales Revenue 4,600, Cr. Return Liability 400. Return Liability is a current liability.",
+    "tags": ["journal-entry", "example"],
+    "star": 3
+  },
+  {
+    "id": "cash-f021",
+    "front": "Following Co. A's $5,000 sale ($400 Return Liability), Co. A grants a $300 allowance for defective goods. JE and ending balances?",
+    "back": "Dr. Return Liability 300 / Cr. Accounts Receivable 300. Net Sales = $4,600; Ending AR = $4,700; Ending Return Liability = $100.",
+    "tags": ["journal-entry", "example"],
+    "star": 3
+  },
+  {
+    "id": "cash-f022",
+    "front": "Why is the Direct Write-Off Method theoretically deficient and not permitted under IFRS when bad debts are material?",
+    "back": "1. Fails to match/record bad debt expense in the period incurred; 2. Fails to state receivables at Cash Realizable Value on the Statement of Financial Position.",
+    "tags": ["concept"],
+    "star": 3
+  },
+  {
+    "id": "cash-f023",
+    "front": "Define Cash Realizable Value (Net AR) and state the account type of Allowance for Doubtful Accounts (AFDA).",
+    "back": "Cash Realizable Value = Gross Accounts Receivable - Allowance for Doubtful Accounts. AFDA is a contra-asset account with a normal Credit balance.",
+    "tags": ["definition", "formula"],
+    "star": 3
+  },
+  {
+    "id": "cash-f024",
+    "front": "Journal entry to record an actual write-off of a $1,000 uncollectible account under the Allowance Method?",
+    "back": "Dr. Allowance for Doubtful Accounts 1,000 / Cr. Accounts Receivable 1,000. Bad Debt Expense is NOT debited.",
+    "tags": ["journal-entry"],
+    "star": 3
+  },
+  {
+    "id": "cash-f025",
+    "front": "TRAP: How does writing off an uncollectible account under the Allowance Method affect Net AR, Total Assets, and Net Income?",
+    "back": "NO EFFECT on Net AR (Cash Realizable Value), Total Assets, or Net Income. Both Gross AR and contra-asset AFDA decrease by the same amount.",
+    "tags": ["trap", "concept"],
+    "star": 3
+  },
+  {
+    "id": "cash-f026",
+    "front": "What two journal entries record the Recovery of a previously written-off $1,000 account under the Allowance Method?",
+    "back": "1. Reinstate: Dr. Accounts Receivable 1,000 / Cr. Allowance for Doubtful Accounts 1,000. 2. Collect: Dr. Cash 1,000 / Cr. Accounts Receivable 1,000.",
+    "tags": ["journal-entry"],
+    "star": 3
+  },
+  {
+    "id": "cash-f027",
+    "front": "TRAP: How does a Recovery of a previously written-off account affect Total Assets, Net AR, and Net Income?",
+    "back": "Total Assets and Net Income are UNCHANGED. Cash increases and Net AR decreases by the same amount (because AFDA is restored while Gross AR nets to 0 change).",
+    "tags": ["trap", "concept"],
+    "star": 3
+  },
+  {
+    "id": "cash-f028",
+    "front": "Slide 22 Correction: How are Current Assets ordered on an IFRS Statement of Financial Position (Brown Furniture)?",
+    "back": "Reverse liquidity order (least liquid to most liquid): Prepaid insurance (£25,000) -> Inventory (£300,000) -> AR (£150,000) less AFDA (£10,000) = £140,000 -> Cash (£15,000) = Total £480,000.",
+    "tags": ["classification", "example"],
+    "star": 3
+  },
+  {
+    "id": "cash-f029",
+    "front": "Under the Aging Schedule (Percentage-of-Receivables) approach, how do you compute Bad Debt Expense?",
+    "back": "Aging schedule gives Required Ending AFDA. Bad Debt Expense = Required Ending AFDA - Unadjusted Credit Balance in AFDA (or + Unadjusted Debit Balance in AFDA).",
+    "tags": ["formula", "trap"],
+    "star": 3
+  },
+  {
+    "id": "cash-f030",
+    "front": "Compare Percentage-of-Sales vs Percentage-of-Receivables regarding the unadjusted balance in AFDA.",
+    "back": "Percentage-of-Sales directly calculates Bad Debt Expense and IGNORES the unadjusted AFDA balance. Percentage-of-Receivables calculates Required Ending AFDA and MUST adjust for the existing balance.",
+    "tags": ["trap", "concept"],
+    "star": 3
+  },
+  {
+    "id": "cash-f031",
+    "front": "What does IFRS 9 require companies to consider when estimating uncollectible percentages in an aging schedule?",
+    "back": "Historical loss rates adjusted for current conditions AND reasonable and supportable forecasts about future collectability (Simplified Lifetime Expected Credit Loss model).",
+    "tags": ["concept"],
+    "star": 2
+  },
+  {
+    "id": "cash-f032",
+    "front": "What are the 7 key components of a Promissory Note?",
+    "back": "1. Maker (borrower); 2. Payee (lender); 3. Principal amount; 4. Interest rate; 5. Maturity date; 6. Payment schedule; 7. Maker's signature.",
+    "tags": ["list"],
+    "star": 2
+  },
+  {
+    "id": "cash-f033",
+    "front": "How are Short-Term vs Long-Term Notes Receivable initially measured?",
+    "back": "Short-term: Face value (less allowance / cash realizable value). Long-term: Present value of expected future cash flows discounted at the market (effective) interest rate.",
+    "tags": ["classification", "concept"],
+    "star": 3
+  },
+  {
+    "id": "cash-f034",
+    "front": "How does Stated Rate vs Market Rate determine whether a note is issued at Par, Discount, or Premium?",
+    "back": "Stated = Market -> Face Value (Par); Stated < Market -> Discount (PV < Face); Stated > Market -> Premium (PV > Face).",
+    "tags": ["concept"],
+    "star": 3
+  },
+  {
+    "id": "cash-f035",
+    "front": "Formula to compute Present Value of an interest-bearing long-term Note Receivable using PV tables?",
+    "back": "PV = [Face Value × PVIF(n, i_market)] + [Periodic Cash Interest × PVIFA(n, i_market)]. Always discount using the MARKET rate, while Cash Interest uses the STATED rate.",
+    "tags": ["formula"],
+    "star": 3
+  },
+  {
+    "id": "cash-f036",
+    "front": "How do you compute Present Value of a Zero-Interest-Bearing Note Receivable?",
+    "back": "PV = Face Value × PVIF(n, i_market). Since periodic cash interest is $0, only the single-sum PVIF factor is used.",
+    "tags": ["formula"],
+    "star": 3
+  },
+  {
+    "id": "cash-f037",
+    "front": "Effective-Interest Method: State the formulas for Cash Received, Interest Revenue, and Discount/Premium Amortized.",
+    "back": "Cash Received = Face Value × Stated Rate; Interest Revenue = Beginning Carrying Amount × Market Rate; Amortization = |Interest Revenue - Cash Received|.",
+    "tags": ["formula"],
+    "star": 3
+  },
+  {
+    "id": "cash-f038",
+    "front": "For a Note Receivable issued at a DISCOUNT, how do Carrying Amount, Interest Revenue, and Discount Amortized trend each year?",
+    "back": "ALL THREE INCREASE each year as the carrying amount rises toward face value.",
+    "tags": ["concept", "trap"],
+    "star": 3
+  },
+  {
+    "id": "cash-f039",
+    "front": "For a Note Receivable issued at a PREMIUM, how do Carrying Amount, Interest Revenue, and Premium Amortized trend each year?",
+    "back": "Carrying Amount DECREASES and Interest Revenue DECREASES each year, while Premium Amortized INCREASES each year (fixed cash minus shrinking interest revenue).",
+    "tags": ["concept", "trap"],
+    "star": 3
+  },
+  {
+    "id": "cash-f040",
+    "front": "Why might a borrower issue a note at a Discount vs at a Premium? (Notes issued in 3 ways doc)",
+    "back": "Discount: higher perceived credit risk / lower credit rating, or high market rates requiring lower issue price to achieve market yield. Premium: lower risk / higher credit rating, locking current stated rate, or lender expecting market rates to fall.",
+    "tags": ["concept"],
+    "star": 2
+  },
+  {
+    "id": "cash-f041",
+    "front": "Notes received for Property, Goods, or Services: When is the stated interest rate NOT presumed fair?",
+    "back": "When: 1. No interest rate is stated; 2. Stated rate is unreasonable; or 3. Face amount materially differs from current cash sales price or current market value of the debt instrument.",
+    "tags": ["list", "concept"],
+    "star": 2
+  },
+  {
+    "id": "cash-f042",
+    "front": "Oasis sells land (cost $14,000, FMV $20,000) for a 5-year zero-interest note of $35,247. What is the JE on the sale date?",
+    "back": "Dr. Notes Receivable 20,000 / Cr. Land 14,000, Cr. Gain on Sale of Land 6,000. The remaining $15,247 is recognized as Interest Revenue over 5 years.",
+    "tags": ["journal-entry", "example"],
+    "star": 3
+  },
+  {
+    "id": "cash-f043",
+    "front": "Under IFRS 9, when is a transfer (factoring) of receivables accounted for as a SALE vs a SECURED BORROWING?",
+    "back": "Without recourse (substantially all risks & rewards, especially credit risk, transferred) = SALE (derecognize AR). With recourse (seller retains credit risk) = SECURED BORROWING (keep AR on books).",
+    "tags": ["concept", "classification"],
+    "star": 3
+  },
+  {
+    "id": "cash-f044",
+    "front": "Journal entry for Factoring $500,000 AR WITHOUT recourse (3% finance fee = $15,000; 5% holdback = $25,000)?",
+    "back": "Dr. Cash 460,000, Dr. Due from Factor 25,000, Dr. Loss on Sale of Receivables 15,000 / Cr. Accounts Receivable 500,000.",
+    "tags": ["journal-entry"],
+    "star": 3
+  },
+  {
+    "id": "cash-f045",
+    "front": "State the formulas for Accounts Receivable Turnover and Average Collection Period (DSO).",
+    "back": "AR Turnover = Net Credit Sales ÷ Average Net Trade Receivables. Average Collection Period (DSO) = 365 ÷ AR Turnover.",
+    "tags": ["formula"],
+    "star": 3
+  }
+]

@@ -20,18 +20,20 @@ NOTES = Path(sys.argv[1]).resolve() if len(sys.argv) > 1 else ROOT / "notes"
 SITE = Path(sys.argv[2]).resolve() if len(sys.argv) > 2 else ROOT / "site"
 
 TOPICS = [
-    {"id": "ch1-2", "short": "Ch 1–2 準則與框架", "color": "#2563eb",
-     "blurb": "IFRS 制定機構、Conceptual Framework、qualitative characteristics、5 assumptions + 4 principles、accrual & deferral"},
-    {"id": "rev", "short": "收入確認 Revenue", "color": "#7c3aed",
-     "blurb": "5-step model、multiple performance obligations、按 SSP 分配、unearned revenue"},
-    {"id": "ch3", "short": "Ch 3 Income Statement", "color": "#dc2626",
-     "blurb": "格式、nature vs function、EPS、discontinued operations、intraperiod tax、OCI、會計變更與錯誤、QoE"},
-    {"id": "ifrs18", "short": "IFRS 18", "color": "#d97706",
-     "blurb": "5 個 categories、operating profit 等新 subtotals、operating expenses 分析、cash flow 變更"},
-    {"id": "ch4", "short": "Ch 4 SFP & Cash Flows", "color": "#059669",
-     "blurb": "分類、current vs non-current、equity 組成、SCF 三大活動、indirect / direct method、ratios"},
-    {"id": "popmart", "short": "Pop Mart 實例", "color": "#db2777",
-     "blurb": "真實報表對應課堂概念、2025 vs 2024 ratios"},
+    {"id": "cash", "short": "1. Cash & Receivables", "color": "#2563eb",
+     "blurb": "Cash composition、bank reconciliation、allowance/ECL、notes receivable (par/discount/premium)、derecognition & factoring"},
+    {"id": "inv", "short": "2. Inventories Valuation", "color": "#059669",
+     "blurb": "LCNRV、COGS vs Loss method & reversal、purchase commitments、gross profit method、retail inventory method (conventional vs cost)"},
+    {"id": "ppe", "short": "3. PPE & Impairments", "color": "#dc2626",
+     "blurb": "IAS 16 initial cost、IAS 23 borrowing costs (specific vs general)、exchanges、depreciation & components、IAS 36 impairment & reversal、revaluation"},
+    {"id": "intangibles", "short": "4. Intangible Assets", "color": "#7c3aed",
+     "blurb": "IAS 38 definition、Research vs Development (6 criteria)、amortization vs indefinite life、Goodwill & Bargain Purchase、BrightLife case"},
+    {"id": "liab", "short": "5. Liabilities", "color": "#d97706",
+     "blurb": "Current liabilities & refinancing、IAS 37 provisions vs contingencies、warranties、environmental/decommissioning PV、onerous contracts & restructuring"},
+    {"id": "equity", "short": "6. Equities", "color": "#db2777",
+     "blurb": "Share issuance、treasury shares (cost method)、preference share features、dividends (cash/property/share) & splits、ROE / Payout / BVPS cases"},
+    {"id": "ratios", "short": "7. Financial Ratios", "color": "#0891b2",
+     "blurb": "Wk 3–4 PPT #33–36 全部 17 條比率 + Topics 1–6 專屬比率、Transaction Impact Matrix、DuPont & 案例批判分析"},
 ]
 
 CALLOUTS = {
@@ -328,7 +330,7 @@ def main():
         p = NOTES / "_site" / f"{name}.md"
         pages[name] = selftest(callouts(stars(md_block(p.read_text(encoding="utf-8"))))) if p.exists() else ""
     data = {
-        "meta": {"exam": "2026-10-16T19:15:00+08:00", "examEnd": "2026-10-16T20:45:00+08:00"},
+        "meta": {"exam": "2026-12-08T09:00:00+08:00", "examEnd": "2026-12-08T11:00:00+08:00"},
         "topics": topics, "cards": cards, "mcq": mcqs, "short": shorts, "pages": pages,
     }
     js = "window.DATA = " + json.dumps(data, ensure_ascii=False).replace("</", "<\\/") + ";\n"

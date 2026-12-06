@@ -1,0 +1,512 @@
+[
+  {
+    "id": "ppe-q001",
+    "stem": "Which of the following is NOT a defining characteristic of Property, Plant, and Equipment (PPE) under IAS 16?",
+    "options": [
+      "They possess physical substance.",
+      "They are acquired for use in operations rather than for resale.",
+      "They are long-term in nature and usually depreciated.",
+      "They are held primarily for capital appreciation or resale to customers."
+    ],
+    "answer": 3,
+    "explanation": "PPE 必須係用於營運（production, admin, or leasing），而唔係攞嚟轉售或投資增值（轉售屬 Inventory，投資增值屬 Investment Property）。A、B、C 均為 PPE 嘅四大特徵。",
+    "difficulty": 1,
+    "source": "W8-9 S3",
+    "tags": ["ppe", "definition"]
+  },
+  {
+    "id": "ppe-q002",
+    "stem": "Harbour Ltd. purchased a plot of land with an old warehouse for $500,000. It also incurred attorney's fees of $12,000, demolition costs of $35,000 (salvage materials sold for $5,000), grading and clearing costs of $18,000, paving of a parking lot for $40,000, and architect's fees for a new building of $25,000. What amount should be capitalized to the Land account?",
+    "options": [
+      "$560,000",
+      "$565,000",
+      "$600,000",
+      "$530,000"
+    ],
+    "answer": 0,
+    "explanation": "Land 成本包括買價 $500,000 + 律師費 $12,000 + 舊樓拆毀淨成本 ($35,000 − $5,000 = $30,000) + 平整場地 $18,000 = $560,000。Parking lot $40,000 屬有限年期 Land Improvements（另開賬戶折舊）；Architect's fees $25,000 入 Building。",
+    "difficulty": 2,
+    "source": "W8-9 S5",
+    "tags": ["ppe", "initial-cost"]
+  },
+  {
+    "id": "ppe-q003",
+    "stem": "How should the cost of installing fences, driveways, and outdoor lighting on company-owned land be accounted for under IAS 16?",
+    "options": [
+      "Capitalized to Land and not depreciated.",
+      "Capitalized to Land Improvements and depreciated over their useful lives.",
+      "Expensed immediately as site maintenance.",
+      "Capitalized to Buildings and depreciated over the building's life."
+    ],
+    "answer": 1,
+    "explanation": "Fences、driveways 及 outdoor lighting 屬於有限使用年期嘅土地改良（limited-life land improvements），必須計入獨立賬戶 Land Improvements 並按其使用年期折舊，唔可以計入不折舊嘅 Freehold Land。",
+    "difficulty": 1,
+    "source": "W8-9 S5",
+    "tags": ["ppe", "classification"]
+  },
+  {
+    "id": "ppe-q004",
+    "stem": "Apex Co. purchased a specialized machine with a list price of $200,000, receiving a 5% trade discount. It also paid non-refundable import duties of $8,000, refundable VAT of $15,000, freight and transit insurance of $6,000, installation and testing costs of $11,000, staff training costs of $4,000, and first-year fire insurance after installation of $3,000. What is the initial cost of the machine?",
+    "options": [
+      "$230,000",
+      "$219,000",
+      "$215,000",
+      "$225,000"
+    ],
+    "answer": 2,
+    "explanation": "初始成本 = 淨買價 ($200,000 × 95% = $190,000) + 不可退關稅 $8,000 + 運費及途中保險 $6,000 + 安裝測試 $11,000 = $215,000。可退還 VAT $15,000 唔計成本；員工培訓 $4,000 及投產後火險 $3,000 均須支銷（expense）。",
+    "difficulty": 2,
+    "source": "W8-9 S5-8",
+    "tags": ["ppe", "initial-cost"]
+  },
+  {
+    "id": "ppe-q005",
+    "stem": "When a company constructs its own manufacturing facility (self-constructed asset), which of the following should be EXCLUDED from the capitalized cost of the asset?",
+    "options": [
+      "Direct materials and direct labor used in construction.",
+      "A pro-rata share of fixed manufacturing overhead allocated to construction.",
+      "Qualifying borrowing costs incurred during construction under IAS 23.",
+      "Abnormal amounts of wasted materials and internal profit margins."
+    ],
+    "answer": 3,
+    "explanation": "根據 IAS 16，自建資產成本包括直接材料、直接人工、合理分攤嘅製造費用（pro-rata overhead）及合資格借款成本，但異常浪費（abnormal waste）同內部利潤（internal profit）嚴禁資本化。",
+    "difficulty": 2,
+    "source": "W8-9 S6",
+    "tags": ["ppe", "self-constructed"]
+  },
+  {
+    "id": "ppe-q006",
+    "stem": "Under IAS 23, capitalization of borrowing costs begins when which of the following conditions are met?",
+    "options": [
+      "Expenditures for the asset are being incurred, activities to prepare the asset are in progress, and borrowing costs are being incurred.",
+      "A construction contract is signed and a specific loan is approved by the bank.",
+      "The qualifying asset is substantially complete and ready for its intended use.",
+      "Borrowing costs are incurred and the company has positive net income."
+    ],
+    "answer": 0,
+    "explanation": "IAS 23 規定必須同時滿足三個條件先開始資本化：(1) 已發生資產支出、(2) 建造活動正在進行、(3) 已發生借款成本。單單簽約或獲批貸款並不足夠；C 係停止資本化嘅條件。",
+    "difficulty": 1,
+    "source": "W8-9 S10",
+    "tags": ["ias23", "concept"]
+  },
+  {
+    "id": "ppe-q007",
+    "stem": "On January 1, 2026, Orion Ltd. borrowed $1,000,000 at 8% specifically to finance the construction of a qualifying building, which took all of 2026 to complete. Total construction expenditures were $1,000,000 (weighted-average accumulated expenditures of $600,000). During 2026, Orion invested idle proceeds from the specific loan and earned $18,000 of investment income. Under IAS 23, how much borrowing cost should Orion capitalize in 2026?",
+    "options": [
+      "$48,000",
+      "$62,000",
+      "$80,000",
+      "$30,000"
+    ],
+    "answer": 1,
+    "explanation": "IAS 23 下，Specific Borrowing 資本化金額 = 實際專門借款利息 ($1,000,000 × 8% = $80,000) − 閒置資金臨時投資收益 ($18,000) = $62,000。切記 IFRS 下專門借款唔係用 WAAE $600,000 乘利率（$48,000 及 $30,000 係常見陷阱）。",
+    "difficulty": 3,
+    "source": "W8-9 S13-16",
+    "tags": ["ias23", "calculation"]
+  },
+  {
+    "id": "ppe-q008",
+    "stem": "During 2026, Beacon Corp. constructed a factory using only general borrowings and completed it on December 31, 2026. Construction expenditures were: Jan 1, $300,000; May 1, $600,000; Nov 1, $300,000. General debt outstanding all year consisted of an 8%, $500,000 note payable and 11%, $1,000,000 bonds payable. Under IAS 23, how much borrowing cost should Beacon capitalize in 2026?",
+    "options": [
+      "$150,000",
+      "$120,000",
+      "$75,000",
+      "$71,250"
+    ],
+    "answer": 2,
+    "explanation": "Step 1: WAAE = $300,000×(12/12) + $600,000×(8/12) + $300,000×(2/12) = $300,000 + $400,000 + $50,000 = $750,000。Step 2: 實際一般利息 = $40,000 + $110,000 = $150,000；Capitalization Rate = $150,000 ÷ $1,500,000 = 10%。Step 3: Avoidable = $750,000 × 10% = $75,000 (< $150,000)。$71,250 係誤用簡單平均利率 9.5% 嘅陷阱。",
+    "difficulty": 3,
+    "source": "W8-9 S17-21",
+    "tags": ["ias23", "calculation"]
+  },
+  {
+    "id": "ppe-q009",
+    "stem": "Pacific Co. constructed a warehouse during 2026 (completed Dec 31, 2026) with expenditures of $400,000 on Jan 1 and $800,000 on Jul 1. On Jan 1, 2026, Pacific obtained a 9%, $600,000 specific construction loan and earned $12,000 temporary investment income on idle specific funds. Pacific also had a 10%, $1,000,000 general bank loan outstanding all year. Under IAS 23, what is the total borrowing cost capitalized in 2026?",
+    "options": [
+      "$54,000",
+      "$62,000",
+      "$84,000",
+      "$72,000"
+    ],
+    "answer": 3,
+    "explanation": "混合借款須先將支出按時間順序撥予 Specific ($600,000)：Jan 1 $400,000 全入 Specific；Jul 1 $800,000 中 $200,000 入 Specific（用盡 $600,000），餘下 $600,000 入 General → General WAAE = $600,000 × 6/12 = $300,000。Specific 資本化 = $600,000×9% − $12,000 = $42,000；General 資本化 = $300,000 × 10% = $30,000。合計 = $42,000 + $30,000 = $72,000。",
+    "difficulty": 3,
+    "source": "W8-9 S22-26",
+    "tags": ["ias23", "calculation"]
+  },
+  {
+    "id": "ppe-q010",
+    "stem": "Under IAS 23, how should temporary investment income earned on idle funds from a SPECIFIC construction borrowing be recorded?",
+    "options": [
+      "As a reduction of the capitalized borrowing cost of the qualifying asset.",
+      "As Investment Income in Profit or Loss.",
+      "As Other Comprehensive Income (OCI).",
+      "As a direct credit to Retained Earnings."
+    ],
+    "answer": 0,
+    "explanation": "IAS 23 規定專門借款嘅閒置資金臨時投資收益必須直接扣減資本化借款成本（Dr Cash / Cr Buildings—Capitalized Borrowing Cost），唔可以確認為損益表嘅 Investment Income。",
+    "difficulty": 2,
+    "source": "W8-9 S15-16",
+    "tags": ["ias23", "classification"]
+  },
+  {
+    "id": "ppe-q011",
+    "stem": "On January 1, 2026, Nova AG purchased machinery by issuing a $150,000, 5-year, zero-interest-bearing note payable in 5 equal annual installments of $30,000 at each year-end. The prevailing market interest rate is 8% (PVF-OA for 5 periods at 8% = 3.99271). Rounded to the nearest dollar, what is Nova's Interest Expense for 2026?",
+    "options": [
+      "$12,000",
+      "$9,582",
+      "$6,044",
+      "$0"
+    ],
+    "answer": 1,
+    "explanation": "機器及票據初始入賬現值 PV = $30,000 × 3.99271 = $119,781。按有效利率法，2026 年利息費用 = $119,781 × 8% = $9,582。$12,000 誤用面值 $150,000 × 8%；$6,044 係誤用直線法攤銷折價。",
+    "difficulty": 3,
+    "source": "W8-9 S28-29",
+    "tags": ["valuation", "calculation"]
+  },
+  {
+    "id": "ppe-q012",
+    "stem": "Starlight Co. issued 10,000 ordinary shares ($5 par value, actively traded at $14 per share) to acquire a parcel of land. How should this transaction be recorded?",
+    "options": [
+      "Dr Land $50,000; Cr Share Capital—Ordinary $50,000.",
+      "Dr Land $140,000; Cr Share Capital—Ordinary $140,000.",
+      "Dr Land $140,000; Cr Share Capital—Ordinary $50,000; Cr Share Premium—Ordinary $90,000.",
+      "Dr Land $50,000; Dr Share Discount $90,000; Cr Share Capital—Ordinary $140,000."
+    ],
+    "answer": 2,
+    "explanation": "發股換取 PPE 時，以股份市價（10,000 × $14 = $140,000）作為土地成本；Share Capital 按面值入賬（10,000 × $5 = $50,000），溢價 $90,000 入 Share Premium—Ordinary。",
+    "difficulty": 1,
+    "source": "W8-9 S30-31",
+    "tags": ["valuation", "journal-entry"]
+  },
+  {
+    "id": "ppe-q013",
+    "stem": "Metro Corp. paid a lump-sum price of $900,000 to acquire land, a building, and equipment with appraised fair values of $400,000, $500,000, and $100,000, respectively. What cost should be allocated to the Building?",
+    "options": [
+      "$500,000",
+      "$300,000",
+      "$400,000",
+      "$450,000"
+    ],
+    "answer": 3,
+    "explanation": "Lump-sum purchase 須按相對公允價值比例分攤：總 FV = $400,000 + $500,000 + $100,000 = $1,000,000；Building 分攤成本 = $900,000 × ($500,000 ÷ $1,000,000) = $450,000。",
+    "difficulty": 1,
+    "source": "Kieso Ch 9",
+    "tags": ["valuation", "calculation"]
+  },
+  {
+    "id": "ppe-q014",
+    "stem": "Delta Ltd. exchanged Machine A (cost $120,000, accumulated depreciation $70,000, fair value $62,000) plus $8,000 cash for Machine B. The exchange has commercial substance. What are the recorded cost of Machine B and the gain or loss recognized?",
+    "options": [
+      "Cost of Machine B: $70,000; Gain: $12,000.",
+      "Cost of Machine B: $58,000; Gain: $0.",
+      "Cost of Machine B: $62,000; Gain: $4,000.",
+      "Cost of Machine B: $70,000; Loss: $50,000."
+    ],
+    "answer": 0,
+    "explanation": "具 Commercial Substance 時：換入資產成本 = 換出資產 FV ($62,000) + 支付現金 ($8,000) = $70,000；處置損益 = 換出資產 FV ($62,000) − 賬面值 ($120,000 − $70,000 = $50,000) = $12,000 Gain，即時確認於損益表。",
+    "difficulty": 3,
+    "source": "Kieso Ch 9",
+    "tags": ["exchange", "calculation"]
+  },
+  {
+    "id": "ppe-q015",
+    "stem": "Assume the same facts as the previous scenario (Machine A: cost $120,000, accumulated depreciation $70,000, fair value $62,000; cash paid $8,000), EXCEPT that the exchange LACKS commercial substance. What are the recorded cost of Machine B and the gain recognized?",
+    "options": [
+      "Cost of Machine B: $70,000; Gain: $12,000.",
+      "Cost of Machine B: $58,000; Gain: $0.",
+      "Cost of Machine B: $50,000; Gain: $0.",
+      "Cost of Machine B: $62,000; Gain: $12,000."
+    ],
+    "answer": 1,
+    "explanation": "缺乏 Commercial Substance 時，不得確認任何損益（Gain = $0），換入資產按換出資產賬面值加上支付現金入賬：$50,000 + $8,000 = $58,000。",
+    "difficulty": 3,
+    "source": "Kieso Ch 9",
+    "tags": ["exchange", "calculation"]
+  },
+  {
+    "id": "ppe-q016",
+    "stem": "Under IAS 20, a company receives a $500,000 government grant to purchase $2,000,000 of lab equipment (5-year life, straight-line, $0 residual). Comparing Method 1 (Deferred Grant Revenue) to Method 2 (Deduct Grant from Asset Cost) at the end of Year 1, which statement is TRUE?",
+    "options": [
+      "Method 1 reports higher Net Income than Method 2.",
+      "Method 2 reports higher Net Income than Method 1.",
+      "Both methods report the exact same Net Income effect (-$300,000), but Method 1 reports higher Total Assets and higher Total Liabilities.",
+      "Both methods report the exact same Total Assets, but Method 1 reports higher Equity."
+    ],
+    "answer": 2,
+    "explanation": "IAS 20 兩種方法對 Net Income 嘅影響完全相同（Method 1: +$100k Grant Rev − $400k Dep = -$300k；Method 2: -$300k Dep = -$300k），但 Method 1 令資產（$1.6M vs $1.2M）及負債（$400k vs $0）較高。",
+    "difficulty": 2,
+    "source": "W8-9 S32-34",
+    "tags": ["ias20", "classification"]
+  },
+  {
+    "id": "ppe-q017",
+    "stem": "Which of the following subsequent expenditures on an existing machine should be EXPENSED as incurred rather than capitalized?",
+    "options": [
+      "Replacing a worn-out major motor that extends the machine's useful life by 4 years.",
+      "Adding a robotic feeding attachment that increases production output by 25%.",
+      "Performing a mandatory major overhaul required every 5 years to keep the machine operating.",
+      "Replacing routine lubricant, belts, and small parts during annual preventive maintenance."
+    ],
+    "answer": 3,
+    "explanation": "日常維修保養（ordinary repairs & maintenance）只係維持原有性能，唔會增加未來經濟利益，必須支銷。A（改良／延長壽命）、B（新增擴充產能）、C（重大檢修）均應資本化。",
+    "difficulty": 1,
+    "source": "Kieso Ch 9",
+    "tags": ["subsequent-costs", "classification"]
+  },
+  {
+    "id": "ppe-q018",
+    "stem": "Which statement best describes the accounting concept of depreciation under IAS 16?",
+    "options": [
+      "A systematic and rational process of allocating an asset's cost to expense over its useful life.",
+      "A valuation process that adjusts PPE to its current market value each year.",
+      "A method of accumulating a cash fund to replace the asset at retirement.",
+      "A measure of physical deterioration only, ignoring economic obsolescence."
+    ],
+    "answer": 0,
+    "explanation": "折舊係「成本分攤（cost allocation）」而非「資產估值（valuation）」，亦唔會產生現金基金；使用年期同時考慮 physical factors 同 economic factors（如 obsolescence）。",
+    "difficulty": 1,
+    "source": "W8-9 S35-36",
+    "tags": ["depreciation", "concept"]
+  },
+  {
+    "id": "ppe-q019",
+    "stem": "On January 1, 2025, Summit Co. bought equipment for $100,000 with a 4-year useful life and a $15,000 residual value. Using the double-declining-balance (DDB) method, what is the depreciation expense for Year 3 (2027)?",
+    "options": [
+      "$12,500",
+      "$10,000",
+      "$10,625",
+      "$21,250"
+    ],
+    "answer": 1,
+    "explanation": "DDB 率 = 2 ÷ 4 = 50%（不減殘值）。Year 1: $100,000 × 50% = $50,000 (BV $50,000)；Year 2: $50,000 × 50% = $25,000 (BV $25,000)；Year 3: 若按 $25,000 × 50% = $12,500，BV 會跌至 $12,500 低過殘值 $15,000！因此 Year 3 折舊上限為 $25,000 − $15,000 = $10,000。",
+    "difficulty": 3,
+    "source": "W8-9 S36",
+    "tags": ["depreciation", "calculation"]
+  },
+  {
+    "id": "ppe-q020",
+    "stem": "AirLink Ltd. purchased a commercial aircraft for $10,000,000 consisting of three significant components: Airframe $6,000,000 (20-year life), Engines $3,000,000 (10-year life), and Cabin Interior $1,000,000 (5-year life), all with zero residual value. Under IAS 16 component depreciation (straight-line), what is total depreciation expense in Year 1?",
+    "options": [
+      "$500,000",
+      "$666,667",
+      "$800,000",
+      "$1,000,000"
+    ],
+    "answer": 2,
+    "explanation": "IAS 16 強制部件折舊：Airframe ($6,000,000 ÷ 20 = $300,000) + Engines ($3,000,000 ÷ 10 = $300,000) + Interior ($1,000,000 ÷ 5 = $200,000) = $800,000。$500,000 係無分拆全按 20 年計嘅錯誤答案。",
+    "difficulty": 2,
+    "source": "Kieso Ch 10",
+    "tags": ["depreciation", "calculation"]
+  },
+  {
+    "id": "ppe-q021",
+    "stem": "On January 1, 2023, Crest Co. purchased a machine for $240,000 with an 8-year useful life, $0 residual value, depreciated straight-line. On January 1, 2026, Crest revised the TOTAL useful life to 6 years and the residual value to $15,000. What is the depreciation expense for 2026?",
+    "options": [
+      "$37,500",
+      "$22,500",
+      "$50,000",
+      "$45,000"
+    ],
+    "answer": 3,
+    "explanation": "原每年折舊 = $240,000 ÷ 8 = $30,000；截至 2026 年初已用 3 年，累計折舊 $90,000，賬面值 CA = $150,000。修訂後總年期 6 年 → 剩餘年期 = 6 − 3 = 3 年。Prospective 2026 折舊 = ($150,000 − $15,000) ÷ 3 = $45,000。",
+    "difficulty": 3,
+    "source": "Kieso Ch 10",
+    "tags": ["depreciation", "calculation"]
+  },
+  {
+    "id": "ppe-q022",
+    "stem": "Under IAS 36, an equipment item has a carrying amount of $200,000, fair value less costs of disposal (FVLCD) of $180,000, and value-in-use (VIU) of $205,000. What impairment loss should be recognized?",
+    "options": [
+      "$0",
+      "$20,000",
+      "$5,000",
+      "$25,000"
+    ],
+    "answer": 0,
+    "explanation": "Recoverable Amount = max(FVLCD $180,000, VIU $205,000) = $205,000。因為 Recoverable Amount ($205,000) > Carrying Amount ($200,000)，資產並未減值，減值損失為 $0。",
+    "difficulty": 2,
+    "source": "W8-9 S37",
+    "tags": ["impairment", "concept"]
+  },
+  {
+    "id": "ppe-q023",
+    "stem": "Which of the following accurately contrasts accounting for Assets Held for Use (IAS 36) versus Assets Held for Sale (IFRS 5)?",
+    "options": [
+      "Both categories continue to be depreciated after an impairment write-down.",
+      "Assets Held for Sale are measured at the lower of carrying amount or FVLCD, and NO depreciation is taken.",
+      "Reversal of impairment losses is permitted for Assets Held for Use, but prohibited for Assets Held for Sale.",
+      "Assets Held for Sale use Value-in-Use as their recoverable amount."
+    ],
+    "answer": 1,
+    "explanation": "見講義 S41 圖表：Assets Held for Sale 按 Lower of carrying amount or FVLCD 計量且停止計提折舊（NO depreciation taken）；兩者於 IFRS 下均可撥回減值損失。",
+    "difficulty": 2,
+    "source": "W8-9 S41",
+    "tags": ["impairment", "classification"]
+  },
+  {
+    "id": "ppe-q024",
+    "stem": "On January 1, 2024, Zenith Co. acquired equipment for $300,000 (6-year life, SL, $0 residual). On December 31, 2025, an impairment test showed a recoverable amount of $140,000, and Zenith recorded an impairment loss. On December 31, 2026, market conditions improved and the recoverable amount rose to $165,000. Under IAS 36, what is the MAXIMUM reversal of impairment loss Zenith can recognize on December 31, 2026?",
+    "options": [
+      "$60,000",
+      "$35,000",
+      "$45,000",
+      "$15,000"
+    ],
+    "answer": 2,
+    "explanation": "2025 底減值後 CA = $140,000（剩餘 4 年），2026 折舊 = $140,000 ÷ 4 = $35,000，故 2026 底撥回前 CA = $105,000。IAS 36 撥回上限 = 無減值情況下 2026 底應有賬面值 = $300,000 − (3 × $50,000) = $150,000。雖然新可收回金額為 $165,000，但賬面值最高只可撥回至 $150,000，故最大撥回額 = $150,000 − $105,000 = $45,000！",
+    "difficulty": 3,
+    "source": "W8-9 S39",
+    "tags": ["impairment", "calculation"]
+  },
+  {
+    "id": "ppe-q025",
+    "stem": "When an impairment loss is recognized on a Cash-Generating Unit (CGU) under IAS 36, how must the loss be allocated among the assets in the CGU?",
+    "options": [
+      "Pro-rata across all assets including goodwill based on carrying amounts.",
+      "To depreciable PPE first, and then to goodwill.",
+      "Equally in dollar terms to every asset in the CGU.",
+      "First to reduce any goodwill allocated to the CGU to zero, then pro-rata to the remaining assets (not reducing any asset below the highest of its FVLCD, VIU, or zero)."
+    ],
+    "answer": 3,
+    "explanation": "IAS 36 規定 CGU 減值損失必須先全數沖減商譽（Goodwill），剩餘損失再按賬面值比例（pro-rata）分攤至 CGU 內其他資產，且任何單項資產均不得減低至其 FVLCD、VIU 或零三者中之較高者以下。",
+    "difficulty": 3,
+    "source": "Kieso Ch 10",
+    "tags": ["impairment", "concept"]
+  },
+  {
+    "id": "ppe-q026",
+    "stem": "Under IAS 36, reversal of a previously recognized impairment loss is PROHIBITED for which of the following assets?",
+    "options": [
+      "Goodwill.",
+      "Buildings measured under the cost model.",
+      "Machinery held for use.",
+      "Equipment classified as held for sale."
+    ],
+    "answer": 0,
+    "explanation": "IAS 36 允許 PPE 及有限年期無形資產撥回減值損失（受上限約束），但明確禁止撥回商譽（Goodwill）嘅減值損失。",
+    "difficulty": 2,
+    "source": "W8-9 S39",
+    "tags": ["impairment", "concept"]
+  },
+  {
+    "id": "ppe-q027",
+    "stem": "SilverPeak Mining acquired a mineral deposit for $1,200,000 with an estimated residual value of $100,000 and 550,000 tons of recoverable ore. In Year 1, SilverPeak extracted 100,000 tons and sold 70,000 tons. What amount of depletion is included in Cost of Goods Sold (COGS) for Year 1?",
+    "options": [
+      "$200,000",
+      "$140,000",
+      "$152,727",
+      "$60,000"
+    ],
+    "answer": 1,
+    "explanation": "Depletion rate = ($1,200,000 − $100,000) ÷ 550,000 tons = $2.00/ton。開採 100,000 tons 時 Dr Inventory $200,000 / Cr Accumulated Depletion $200,000；售出 70,000 tons 轉入 COGS = 70,000 × $2 = $140,000（餘下 $60,000 留喺期末存貨）。",
+    "difficulty": 3,
+    "source": "W8-9 S44-47",
+    "tags": ["depletion", "calculation"]
+  },
+  {
+    "id": "ppe-q028",
+    "stem": "When mineral resources are extracted during the period, which account is DEBITED to record the depletion?",
+    "options": [
+      "Depletion Expense.",
+      "Accumulated Depletion.",
+      "Inventory (e.g., Inventory—Silver).",
+      "Cost of Goods Sold."
+    ],
+    "answer": 2,
+    "explanation": "開採出嚟嘅礦石屬於存貨，所以折耗分錄係 Dr Inventory / Cr Accumulated Depletion；只有當存貨實際售出時先會轉入 Cost of Goods Sold。",
+    "difficulty": 2,
+    "source": "W8-9 S46-47",
+    "tags": ["depletion", "journal-entry"]
+  },
+  {
+    "id": "ppe-q029",
+    "stem": "Under the IAS 16 Revaluation Model, if a company elects to revalue one of its office buildings, which of the following rules applies?",
+    "options": [
+      "It may selectively revalue only buildings whose fair value has increased.",
+      "It must revalue all of its PPE across every asset class (land, buildings, and equipment).",
+      "It only needs to revalue the asset once every 10 years regardless of fair value changes.",
+      "It must revalue ALL assets within the same class (Buildings) and keep their carrying amounts reasonably up to date."
+    ],
+    "answer": 3,
+    "explanation": "IAS 16 實行 class-by-class 規則：公司可只選 Buildings 類別採用重估模式而 Equipment 維持成本模式，但選定類別內「所有」資產都必須重估以防 cherry-picking，且須定期更新。",
+    "difficulty": 2,
+    "source": "W8-9 S54",
+    "tags": ["revaluation", "concept"]
+  },
+  {
+    "id": "ppe-q030",
+    "stem": "Land purchased for $400,000 is accounted for under the IAS 16 Revaluation Model. At the end of Year 1, its fair value is $450,000. At the end of Year 2, its fair value drops to $380,000. How is the Year 2 revaluation decrease of $70,000 recorded?",
+    "options": [
+      "Debit Revaluation Surplus (OCI) $50,000 and Debit Revaluation Loss (P&L) $20,000.",
+      "Debit Revaluation Surplus (OCI) $70,000 (resulting in a -$20,000 AOCI balance).",
+      "Debit Revaluation Loss (P&L) $70,000 and leave Revaluation Surplus at $50,000.",
+      "No entry is made because fair value fluctuations on land are ignored."
+    ],
+    "answer": 0,
+    "explanation": "重估減值必須先沖銷該資產現有嘅 Revaluation Surplus (OCI) $50,000，令 AOCI 歸零（AOCI 永遠唔可以係負數！），剩餘超出部分 $20,000 確認為 P&L 損失。",
+    "difficulty": 3,
+    "source": "W8-9 S50, S53",
+    "tags": ["revaluation", "calculation"]
+  },
+  {
+    "id": "ppe-q031",
+    "stem": "Land purchased for $400,000 is accounted for under the IAS 16 Revaluation Model. At the end of Year 1, its fair value drops to $360,000. At the end of Year 2, its fair value rebounds to $430,000. How is the Year 2 upward revaluation of $70,000 recorded?",
+    "options": [
+      "Credit Unrealized Gain on Revaluation (OCI) $70,000.",
+      "Credit Revaluation Gain/Recovery (P&L) $40,000 and Credit Unrealized Gain on Revaluation (OCI) $30,000.",
+      "Credit Revaluation Gain/Recovery (P&L) $70,000.",
+      "Credit Retained Earnings $40,000 and Credit OCI $30,000."
+    ],
+    "answer": 1,
+    "explanation": "Year 1 已喺 P&L 確認 $40,000 重估損失。Year 2 重估增值 $70,000 時，須先喺 P&L 轉回過往已確認嘅損失 $40,000，餘下超出部分 $30,000 方計入 OCI (Revaluation Surplus)。",
+    "difficulty": 3,
+    "source": "W8-9 S50",
+    "tags": ["revaluation", "calculation"]
+  },
+  {
+    "id": "ppe-q032",
+    "stem": "When a company disposes of a revalued building that has a remaining Revaluation Surplus (AOCI) balance of $80,000, how is the $80,000 Revaluation Surplus treated under IAS 16?",
+    "options": [
+      "It is recycled into Profit or Loss as part of the Gain on Disposal.",
+      "It is reclassified as a liability.",
+      "It may be transferred directly to Retained Earnings and is NEVER recycled through Profit or Loss.",
+      "It must remain permanently in AOCI and can never be transferred."
+    ],
+    "answer": 2,
+    "explanation": "IAS 16 明確規定，Revaluation Surplus 永遠唔可以經 Profit or Loss 轉回（no recycling）；處置時（或使用期間按超額折舊）可直接轉入 Retained Earnings。",
+    "difficulty": 3,
+    "source": "W8-9 S50-53",
+    "tags": ["revaluation", "concept"]
+  },
+  {
+    "id": "ppe-q033",
+    "stem": "On January 1, 2024, Vector Co. bought equipment for $80,000 (5-year life, $5,000 residual value, straight-line). On July 1, 2026, Vector sold the equipment for $45,000 cash. What gain or loss on disposal should Vector recognize?",
+    "options": [
+      "$5,000 loss",
+      "$10,000 gain",
+      "$7,500 gain",
+      "$2,500 gain"
+    ],
+    "answer": 3,
+    "explanation": "年折舊 = ($80,000 − $5,000) ÷ 5 = $15,000/yr。由 2024/1/1 至 2026/7/1 共使用 2.5 年，累計折舊 = 2.5 × $15,000 = $37,500，處置日賬面值 = $80,000 − $37,500 = $42,500。處置利得 = $45,000 − $42,500 = $2,500 Gain。",
+    "difficulty": 2,
+    "source": "Kieso Ch 10",
+    "tags": ["disposal", "calculation"]
+  },
+  {
+    "id": "ppe-q034",
+    "stem": "Titan Ltd. reported Net Sales of $2,400,000, Net Income of $180,000, Beginning Total Assets of $1,500,000, and Ending Total Assets of $1,700,000. What is Titan's Asset Turnover ratio?",
+    "options": [
+      "1.50 times",
+      "1.41 times",
+      "1.60 times",
+      "0.11 times"
+    ],
+    "answer": 0,
+    "explanation": "Average Total Assets = ($1,500,000 + $1,700,000) ÷ 2 = $1,600,000。Asset Turnover = Net Sales ÷ Average Total Assets = $2,400,000 ÷ $1,600,000 = 1.50 times。1.41 係誤用期末資產；0.11 係 ROA。",
+    "difficulty": 2,
+    "source": "Kieso Ch 10",
+    "tags": ["ratios", "calculation"]
+  }
+]

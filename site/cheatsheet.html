@@ -1,10 +1,10 @@
-<!doctype html><html lang="zh-Hant-HK"><head><meta charset="utf-8"><title>ACCT3030 Midterm Cheat Sheet</title><style>
+<!doctype html><html lang="zh-Hant-HK"><head><meta charset="utf-8"><title>ACCT3030 Final Exam Cheat Sheet</title><style>
 @page { size: A4; margin: 3.2mm 3.2mm 3mm 3.2mm; }
 * { box-sizing: border-box; }
 html, body { margin: 0; padding: 0; }
 body {
   font-family: "Arial Narrow", "Segoe UI", "Microsoft JhengHei", sans-serif;
-  font-size: 7.2pt; line-height: 1.13; color: #111;
+  font-size: 7.7pt; line-height: 1.13; color: #111;
   -webkit-print-color-adjust: exact; print-color-adjust: exact;
 }
 .sheet { column-count: 4; column-gap: 1.8mm; column-rule: 0.3pt solid #bbb; column-fill: auto; }
@@ -30,664 +30,711 @@ strong { font-weight: 700; }
 .idx { font-size: .95em; margin: 0 0 1pt; padding: 1pt 2pt; border: 0.5pt solid #999; border-radius: 1.5pt; break-inside: avoid; }
 .idx b { font-size: 1.1em; }
 .warn { color: #b42318; }
-</style></head><body><div class="sheet"><div class="idx"><b>ACCT3030 Midterm · Ch 1, 3, 4 + IFRS 18</b> · <b>1A–F</b> standards & framework · <b>R1–4</b> revenue · <b>3A–I</b> income statement · <b>4A–C</b> IFRS 18 · <b>5A–E</b> SFP, deferred tax, SCF, ratios · <b>P1–2</b> Pop Mart · <b>X1–2</b> model answers & traps</div>
-<div class="topic" style="background:#2563eb">Ch 1–2 Standards & Conceptual Framework</div>
-<h2 style="color:#2563eb"><span class="code" style="background:#2563eb">1A</span>Standard setters (W1-2 S6–8)</h2>
+</style></head><body><div class="sheet"><div class="idx"><b>ACCT3030 FINAL CHEAT SHEET</b> (IFRS · 8 Dec 2026)<br>
+<b>Side 1:</b> [1] Cash/AR · [2] Inv · [3] PPE · [4] Intangibles · [5A]<br>
+<b>Side 2:</b> [5B–D] Liab · [6] Equity · [7] Ratios &amp; PV/Traps</div>
+<div class="topic" style="background:#2563eb">1. Cash & Receivables (Ch 6)</div>
+<h2 style="color:#2563eb"><span class="code" style="background:#2563eb">1A</span>Cash &amp; Classification</h2>
 <ul>
-<li><strong>IASC</strong> 1973 → issued <strong>IAS</strong> · <strong>IASC Foundation</strong> (1973) → renamed <strong>IFRS Foundation</strong> 2010 (not-for-profit; oversees IASB + ISSB)</li>
-<li><strong>IASB</strong> 2001 (reorganised from IASC): issues <strong>IFRS</strong>, endorses &amp; amends IAS</li>
-<li><strong>ISSB</strong> 3 Nov 2021: <strong>IFRS S1</strong> (general sustainability) + <strong>S2</strong> (climate); S3 biodiversity, S4 human capital in pipeline · <strong>SASB</strong> (2011) → ISSB assumed responsibility 2022</li>
-<li><strong>IOSCO</strong>: regulates world securities &amp; futures markets; supports IFRS in cross-border deals</li>
-<li>Jurisdictions: <strong>FASB</strong> (US GAAP) · EU Accounting Directive 2013/34/EU · HK: <strong>HKICPA FRSC</strong> → HKFRS (closely aligned with IFRS; 25 HKAS + 16 HKFRS + 20 Interpretations)</li>
-<li>Why one set (GFL case): different local GAAPs → numbers not comparable / reliable → ↑ risk, ↑ <strong>cost of capital</strong> → adopt IFRS group-wide → consistent revenue recognition, inventory, depreciation → <strong>transparency, comparability, investor confidence, cross-border financing</strong></li>
+<li><strong>Cash</strong>: currency, unrestricted bank deposits, savings, petty cash, change funds, money orders, certified/cashier's cheques, bank drafts.</li>
+<li><strong>Cash Equivalents</strong>: liquid, known cash, insignificant risk; <strong>maturity &lt;3m AT ACQUISITION</strong> (<span class="warn">⚠</span> NOT SFP date). 3–12m = Short-term investments.</li>
+<li><strong>Non-Cash Traps</strong>: Postdated cheques/IOUs → Receivables; Travel advances → Non-trade AR; Postage → Prepaid/supplies; Unmailed cheques → Add back to Cash &amp; AP.</li>
+<li><strong>Restricted Cash / Compensating Balances</strong>: segregate (Current/Non-current per obligation); disclose in notes.</li>
+<li><strong>Bank Overdrafts (IFRS)</strong>: <strong>Current Liability</strong>; offset in Cash ONLY if repayable on demand + integral cash management/offsetting at <strong>same bank</strong>.</li>
 </ul>
-<h2 style="color:#2563eb"><span class="code" style="background:#2563eb">1B</span>Conceptual Framework (W1-2 S9–11)</h2>
+<h2 style="color:#2563eb"><span class="code" style="background:#2563eb">1B</span>Bank Reconciliation &amp; Petty Cash</h2>
 <ul>
-<li>Objective: provide <strong>decision-useful (relevant) info about the reporting entity</strong> to users (existing &amp; potential <strong>investors, lenders &amp; other creditors</strong>; also government)</li>
-<li>Why needed: users can't demand all info; sets qualitative characteristics → consistent standards over time</li>
-<li>8 chapters: 1 Objective · 2 Qualitative characteristics · 3 FS &amp; reporting entity · 4 Elements · 5 Recognition &amp; derecognition · 6 Measurement · 7 Presentation &amp; disclosure · 8 Capital &amp; capital maintenance</li>
-<li>3 levels: L1 Ch1 objective (<strong>why</strong>) · L2 Ch2–4 qualitative characteristics, reporting entity, elements (<strong>bridge</strong>) · L3 Ch5–7 recognition, measurement, presentation (<strong>how</strong>)</li>
+<li><strong>Bank</strong> (NO JE): <code>Bank + Deposits in transit − Outstanding cheques ± Bank errors = Adj. cash</code>.</li>
+<li><strong>Book</strong> (JE): <code>Book + Collections − NSF − Bank charges ± Book errors = Adj. cash</code>.</li>
+<li><strong>Petty Cash</strong>: Establish <code>Dr Petty Cash / Cr Cash</code>. Replenish <code>Dr Expenses (± Cash Over &amp; Short) / Cr Cash</code> (<span class="warn">⚠</span> never touch Petty Cash).</li>
 </ul>
-<h2 style="color:#2563eb"><span class="code" style="background:#2563eb">1C</span>Qualitative characteristics (W1-2 S12–14)</h2>
-<table>
-<thead>
-<tr>
-<th>Fundamental</th>
-<th>Components</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><strong>Relevance</strong></td>
-<td>predictive value · confirmatory value · <strong>materiality</strong> (entity-specific; quantitative size + qualitative nature)</td>
-</tr>
-<tr>
-<td><strong>Faithful representation</strong></td>
-<td><strong>complete · neutral · free from error</strong></td>
-</tr>
-</tbody>
-</table>
+<h2 style="color:#2563eb"><span class="code" style="background:#2563eb">1C</span>AR Recognition, Discounts &amp; Returns</h2>
 <ul>
-<li><strong>Enhancing</strong>: comparability (incl. consistency) · verifiability · timeliness · understandability · Constraint: <strong>cost</strong> (benefits &gt; costs)</li>
-<li><span class="warn">⚠</span> Neutral = not biased toward any user group (prudence supports neutrality); free from error ≠ perfectly accurate · materiality rule of thumb ≈ 5% of profit before tax · consistency = same company over time</li>
+<li><strong>Control (5)</strong>: payment right, legal title, possession, risks/rewards transferred, buyer acceptance.</li>
+<li><strong>Trade Discounts</strong>: NOT recorded; deduct from list price.</li>
+<li><strong>Cash Discounts (<code>2/10, n/30</code>)</strong>:<ul>
+<li><strong>Gross</strong>: Sale 100%; in-period <code>Dr Cash, Sales Discounts (contra-rev) / Cr AR</code>; late <code>Dr Cash / Cr AR</code>.</li>
+<li><strong>Net</strong>: Sale 98%; in-period <code>Dr Cash / Cr AR</code>; late <code>Dr Cash / Cr AR (98%), Sales Discounts Forfeited (Other inc.)</code>.</li>
 </ul>
-<h2 style="color:#2563eb"><span class="code" style="background:#2563eb">1D</span>Elements (2018 CF, 課本)</h2>
-<ul>
-<li><strong>Asset</strong>: present economic resource controlled by the entity as a result of past events (resource = right with potential to produce economic benefits)</li>
-<li><strong>Liability</strong>: present obligation to transfer an economic resource as a result of past events · <strong>Equity</strong> = A − L (residual)</li>
-<li><strong>Income</strong>: ↑A / ↓L → ↑equity, other than owners' contributions · <strong>Expenses</strong>: ↓A / ↑L → ↓equity, other than distributions</li>
+</li>
+<li><strong>Returns (IFRS 15)</strong>: Sale <code>Dr AR / Cr Sales Rev (net), Return Liability</code>. Allowance <code>Dr Return Liability / Cr AR</code>.</li>
 </ul>
-<h2 style="color:#2563eb"><span class="code" style="background:#2563eb">1E</span>5 assumptions + 4 principles (W1-2 S15–20)</h2>
+<h2 style="color:#2563eb"><span class="code" style="background:#2563eb">1D</span>Uncollectibles (Allowance) &amp; Slide 22</h2>
 <ul>
-<li>Assumptions: <strong>economic entity</strong> (separate from owners) · <strong>going concern</strong> · <strong>monetary unit</strong> · <strong>periodicity</strong> · <strong>accrual basis</strong> (vs cash basis)</li>
-<li>Principles: <strong>measurement</strong> (historical cost vs <strong>fair value</strong> = exit price at measurement date; inputs L1 quoted identical/active · L2 other observable · L3 unobservable/own data) · <strong>revenue recognition</strong> (5 steps) · <strong>expense recognition</strong> (when consumed; "let expense follow revenues") · <strong>full disclosure</strong> (FS + notes + supplementary info)</li>
-<li>A = L + SE · A = L + Capital + R/E; R/E = Rev − Exp (− Div)</li>
-<li>Going concern justifies historical cost, depreciation, current/non-current split; if not → liquidation basis (NRV) · FV option: financial items at FVTPL, at initial recognition, irrevocable</li>
-<li>Scenario keys: owner's personal bills → economic entity · liquidation values → going concern · employee morale as asset → monetary unit · deposit recorded as revenue → revenue recognition · prepaid expensed → expense recognition · hidden lawsuit → full disclosure · switching methods → consistency/comparability · late report → timeliness · stapler expensed → materiality (OK)</li>
+<li><strong>IFRS</strong>: Allowance required if material (Direct write-off fails matching &amp; CRV).</li>
+<li><code>Cash Realizable Value = Gross AR − AFDA</code> (contra-asset, Cr.).</li>
+<li><strong>Slide 22 SFP Order (IFRS)</strong>: Prepaid → Inventory → AR less AFDA (= Net AR) → Cash.</li>
+<li><strong>JE</strong>: Est. <code>Dr Bad Debt Exp / Cr AFDA</code>. Write-off <code>Dr AFDA / Cr AR</code> (<span class="warn">⚠</span> Net AR &amp; NI unchanged). Recovery: (1) <code>Dr AR / Cr AFDA</code>, (2) <code>Dr Cash / Cr AR</code> (<span class="warn">⚠</span> Assets &amp; NI unchanged; Net AR↓).</li>
+<li><strong>Aging Schedule</strong> = <strong>Req. End AFDA</strong>: <code>Bad Debt Exp = Req. End AFDA − Unadj. Cr.</code> (or <code>+ Unadj. Dr.</code>). (%-of-sales ignores unadj. bal).</li>
 </ul>
-<h2 style="color:#2563eb"><span class="code" style="background:#2563eb">1F</span>Adjusting entries (accrual vs deferral)</h2>
-<table>
-<thead>
-<tr>
-<th>Type</th>
-<th>Entry</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Accrued revenue</td>
-<td>Dr A/R / Cr Revenue</td>
-</tr>
-<tr>
-<td>Unearned revenue (liability)</td>
-<td>Dr Cash / Cr Unearned → Dr Unearned / Cr Revenue</td>
-</tr>
-<tr>
-<td>Accrued expense</td>
-<td>Dr Expense / Cr Payable</td>
-</tr>
-<tr>
-<td>Prepaid (deferred) expense</td>
-<td>Dr Prepaid / Cr Cash → Dr Expense / Cr Prepaid</td>
-</tr>
-</tbody>
-</table>
+<h2 style="color:#2563eb"><span class="code" style="background:#2563eb">1E</span>Notes Receivable &amp; Effective-Interest</h2>
 <ul>
-<li>Adjusting entries never involve cash · omitted accrued expense → profit ↑, liabilities ↓ · Profit = Δequity − share issues + dividends</li>
+<li><strong>Short-term</strong>: Face less allowance. <strong>Long-term</strong>: PV at <strong>Market rate (<code>i</code>)</strong>.</li>
+<li><code>PV = Face×PVIF(n,i) + Int×PVIFA(n,i)</code> (Zero-int: <code>Face×PVIF</code>).</li>
+<li><code>Stated = Market</code> → Par; <code>&lt;</code> → Discount; <code>&gt;</code> → Premium.</li>
+<li><code>Cash Rec = Face×Stated</code>; <code>Int Rev = Beg. CA×Market</code>; <code>Amort = |Int Rev − Cash Rec|</code>.</li>
+<li>Discount: CA↑, Int Rev↑, Amort↑. Premium: CA↓, Int Rev↓, Amort↑.</li>
+<li><strong>Net Method (IFRS)</strong>: Issue <code>Dr NR(PV) / Cr Cash</code>. Disc <code>Dr Cash, NR / Cr Int Rev</code>. Prem <code>Dr Cash / Cr NR, Int Rev</code> (Gross uses Disc/Prem on NR; same CA).</li>
+<li><strong>Property Exchange</strong>: No/unreasonable rate or face ≠ cash price → NR at <strong>FV of property</strong>; <code>Gain/Loss = FV − BV</code>.</li>
 </ul>
-<h2 style="color:#2563eb"><span class="code" style="background:#2563eb">1G</span>Kieso extras (test bank)</h2>
+<h2 style="color:#2563eb"><span class="code" style="background:#2563eb">1F</span>Derecognition (IFRS 9) &amp; Ratios</h2>
 <ul>
-<li>Structure: <strong>Monitoring Board</strong> (link to public authorities, approves Trustees) → <strong>IFRS Foundation Trustees</strong> (fund, appoint, oversee) → <strong>IASB</strong> (IFRS) · <strong>IFRS Interpretations Committee</strong> (timely guidance; IASB-ratified) · <strong>IFRS Advisory Council</strong> (advice on agenda)</li>
-<li>IASB pronouncements: IFRS (incl. IAS) · Conceptual Framework · Interpretations · <span class="warn">⚠</span> <strong>CF is NOT an IFRS</strong> (IFRS prevails) · <span class="warn">⚠</span> IASB doesn't issue IAS; IOSCO doesn't set standards</li>
-<li><strong>Due process</strong>: agenda → Discussion Paper → Exposure Draft → final IFRS (Basis for Conclusions) → post-implementation review</li>
-<li>Hierarchy (IAS 8): specific IFRS → similar IFRS + CF → other standard-setters (e.g. US GAAP) &amp; practice · IASB has <strong>no enforcement</strong> (regulators enforce)</li>
-<li>Primary users: present &amp; potential <strong>investors, lenders, other creditors</strong> · general-purpose FS · <strong>entity perspective</strong> · capital allocation (how &amp; at what cost money is allocated)</li>
-<li>Expectations gap (public vs accountants) → Sarbanes-Oxley 2002 · ethics: recognise issue → stakeholders → alternatives → choose</li>
+<li><strong>Without Recourse (Sale)</strong>: <code>Dr Cash, Due from Factor, Loss on Sale / Cr AR</code>.</li>
+<li><strong>With Recourse (Secured Borrowing)</strong>: keep AR; <code>Dr Cash, Finance Charge / Cr Recourse Liability</code>.</li>
+<li><code>AR Turnover = Net Credit Sales ÷ Avg Net Trade AR</code>; <code>DSO = 365 ÷ AR Turnover</code>.</li>
 </ul>
-<div class="topic" style="background:#7c3aed">Revenue recognition (IFRS 15)</div>
-<h2 style="color:#7c3aed"><span class="code" style="background:#7c3aed">R1</span>5 steps (C-P-P-A-R)</h2>
-<p>1 Identify <strong>contract</strong> → 2 Identify separate <strong>performance obligations</strong> (distinct promises) → 3 Determine <strong>transaction price</strong> → 4 <strong>Allocate</strong> by relative SSP → 5 Recognize when (or as) each PO <strong>satisfied</strong> (control transferred)</p>
+<div class="topic" style="background:#059669">2. Inventories Valuation (Ch 8)</div>
+<h2 style="color:#059669"><span class="code" style="background:#059669">2A</span>Product vs Period Costs &amp; Discounts</h2>
 <ul>
-<li>✘ NOT steps: cash collected · contract signed · assess A/R collectability</li>
+<li><strong>Product costs</strong> (capitalize → COGS when sold): <em>Mfg</em>: DM, DL, Mfg OH. <em>Merch</em>: Purchase price, import duties/tariffs, <strong>Freight-in</strong>, acquisition handling/packaging/warehousing.</li>
+<li><strong>Period costs</strong> (expense now): Selling, <strong>Freight-out</strong>, store salaries, advertising, G&amp;A (office rent, legal, corp. insurance), finance costs.</li>
+<li><strong>Purchase Discounts (IAS 2: reduce inv cost)</strong>:<ul>
+<li><em>Gross</em>: Buy <code>Dr Purchases / Cr AP</code>; Pay in disc <code>Dr AP / Cr Purch Disc, Cr Cash</code>.</li>
+<li><em>Net</em>: Buy <code>Dr Purchases (net) / Cr AP</code>; Pay late <code>Dr AP, Dr Purch Disc Lost / Cr Cash</code>.</li>
 </ul>
-<h2 style="color:#7c3aed"><span class="code" style="background:#7c3aed">R2</span>Control &amp; timing (W2-3 S43)</h2>
-<ul>
-<li>Indicators: company has <strong>right to payment</strong>, transferred <strong>legal title</strong>, <strong>physical possession</strong>; customer has <strong>significant risks &amp; rewards</strong>, <strong>accepted</strong> asset · <span class="warn">⚠</span> right to payment ≠ cash received</li>
-<li><strong>Over time</strong> if any: customer simultaneously receives &amp; consumes · creates asset customer controls · no alternative use + right to payment to date; else <strong>point in time</strong></li>
-<li>FOB shipping point → at shipment · FOB destination → at delivery · consignment → when consignee sells</li>
+</li>
 </ul>
-<h2 style="color:#7c3aed"><span class="code" style="background:#7c3aed">R3</span>Allocation</h2>
+<h2 style="color:#059669"><span class="code" style="background:#059669">2B</span>Cost Flow &amp; Inventory Errors</h2>
 <ul>
-<li><code>Allocated = TP × SSP_i ÷ ΣSSP</code>; discount spread proportionally · VSOE = US GAAP word → IFRS: <strong>stand-alone selling price (SSP)</strong></li>
-<li>SSP not observable: adjusted market assessment · expected cost + margin · residual (only if SSP highly variable/uncertain)</li>
-<li>Variable consideration: expected value / most likely amount + constraint</li>
+<li><strong>FIFO</strong>: Perpetual = Periodic <strong>always</strong>. <strong>Avg</strong>: Weighted-Avg (Periodic) ≠ Moving-Avg (Perpetual). <strong>LIFO</strong>: <strong>PROHIBITED (IAS 2)</strong>.</li>
+<li><strong>Error A (Only EI understated)</strong>: Yr 1: Inv↓, COGS↑, NI↓, RE↓, WC↓, CR↓. Yr 2: BI↓, COGS↓, NI↑, End RE <strong>Correct (counterbalanced)</strong> <span class="warn">⚠</span> Both yrs' IS misstated!</li>
+<li><strong>Error B (Purchases &amp; EI both understated equally)</strong>: COGS/NI/RE/WC = <strong>0</strong>; Inv↓, AP↓, <strong>CR ↑ (Overstated if CR&gt;1)</strong> <span class="warn">⚠</span> 必考!</li>
 </ul>
-<h2 style="color:#7c3aed"><span class="code" style="background:#7c3aed">R4</span>Slide examples (W1-2A)</h2>
+<h2 style="color:#059669"><span class="code" style="background:#059669">2C</span>LCNRV Rule (IAS 2) &amp; NRV Exceptions</h2>
 <ul>
-<li>iPad $500 = hardware &amp; essential software <strong>$450</strong> (at sale) + upgrades <strong>$50</strong> → <strong>$10/yr × 5</strong></li>
-<li>Package <strong>$50,000</strong>, SSP 70k/20k/10k (Σ100k) → software <strong>35,000</strong> at install · upgrades <strong>10,000 = 2,000/yr × 5</strong> · support <strong>5,000 = 2,500/yr × 2</strong></li>
+<li><code>NRV = Est. Selling Price − Est. Costs to Complete − Est. Costs to Sell</code>.</li>
+<li>Apply <strong>Item-by-item</strong> (lowest, IAS 2 default) &gt; Major groups &gt; Total (prohibited).</li>
+<li><strong>Write-down</strong> (Cost 82k, NRV 70k → 12k):<ul>
+<li><em>COGS Method</em>: <code>Dr COGS 12k / Cr Inv (or Allowance) 12k</code> (hides loss).</li>
+<li><em>Loss Method</em> (preferred): <code>Dr Loss Due to Decline to NRV 12k / Cr Allowance 12k</code> (GP undistorted).</li>
+</ul>
+</li>
+<li><strong>Reversal</strong>: IFRS <strong>requires</strong> reversal on NRV recovery (<code>Dr Allowance / Cr Recovery of Inv Loss</code>), <strong>capped at original cost</strong> <span class="warn">⚠</span> (US GAAP prohibits).</li>
+<li><strong>NRV Exception (&gt;cost)</strong>: Agricultural assets (IAS 41), Broker-trader commodities.</li>
+</ul>
+<h2 style="color:#059669"><span class="code" style="background:#059669">2D</span>Purchase Commitments (Onerous)</h2>
+<ul>
+<li>Non-cancellable fixed-price; Market &lt; Contract:<ul>
+<li>Yr-end: <code>Dr Unrealized Holding Loss—Income / Cr Est. Liab on Purchase Commitments</code>.</li>
+<li>Delivery: <code>Dr Purchases (Market), Dr Est. Liab / Cr Cash (Contract)</code>.</li>
+<li>Recovery before delivery: <code>Dr Est. Liab / Cr Unrealized Holding Gain</code> (cap = prior loss).</li>
+</ul>
+</li>
+</ul>
+<h2 style="color:#059669"><span class="code" style="background:#059669">2E</span>Gross Profit Method (Interim/Fire Only)</h2>
+<ul>
+<li><code>GAS = BI + Purchases + Freight-in − Purch Ret/Allow − Purch Disc</code>.</li>
+<li><code>Est. COGS = Net Sales × (1 − GP% on Sales)</code> OR <code>Net Sales ÷ (1 + Markup% on Cost)</code>. <code>Est. EI = GAS − Est. COGS</code>.</li>
+<li><code>GP% = Markup ÷ (1 + Markup)</code> | <code>Markup = GP% ÷ (1 − GP%)</code>.</li>
+<li>Benchmarks: <code>20% Sales=25% Cost</code> | <code>25% Sales=33⅓% Cost</code> | <code>33⅓% Sales=50% Cost</code>.</li>
+<li><span class="warn">⚠</span> Deduct <strong>Sales Returns</strong>; <strong>IGNORE Sales Discounts</strong>!</li>
+<li><code>Fire Loss = Est. EI − Undamaged (at cost) − Salvage − Goods in Transit (FOB Ship)</code>.</li>
+</ul>
+<h2 style="color:#059669"><span class="code" style="background:#059669">2F</span>Retail Inventory Method (RIM) &amp; Ratios</h2>
+<ul>
+<li><strong>Conventional (LCNRV)</strong>: Ratio <strong>AFTER Net Markups, BEFORE Net Markdowns</strong> → lower ratio &amp; EI.</li>
+<li><strong>Cost Method</strong>: Ratio <strong>AFTER both Net Markups &amp; Net Markdowns</strong> → higher ratio &amp; EI.</li>
 </ul>
 <table>
 <thead>
 <tr>
-<th>Yr</th>
-<th>Revenue</th>
-<th>Unearned (end)</th>
-<th>Current</th>
-<th>Non-current</th>
+<th style="text-align: left;">Special Item</th>
+<th style="text-align: center;">Cost</th>
+<th style="text-align: center;">Retail</th>
+<th style="text-align: center;">Timing</th>
+<th style="text-align: center;">Ratio</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>1</td>
-<td>39,500</td>
-<td>10,500</td>
-<td>4,500</td>
-<td>6,000</td>
+<td style="text-align: left;">Freight-in</td>
+<td style="text-align: center;">+</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">Before</td>
+<td style="text-align: center;">↑</td>
 </tr>
 <tr>
-<td>2</td>
-<td>4,500</td>
-<td>6,000</td>
-<td>2,000</td>
-<td>4,000</td>
+<td style="text-align: left;">Purchase returns</td>
+<td style="text-align: center;">−</td>
+<td style="text-align: center;">−</td>
+<td style="text-align: center;">Before</td>
+<td style="text-align: center;">~0</td>
 </tr>
 <tr>
-<td>3</td>
-<td>2,000</td>
-<td>4,000</td>
-<td>2,000</td>
-<td>2,000</td>
+<td style="text-align: left;">Purch disc/allow</td>
+<td style="text-align: center;">−</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">Before</td>
+<td style="text-align: center;">↓</td>
 </tr>
 <tr>
-<td>4</td>
-<td>2,000</td>
-<td>2,000</td>
-<td>2,000</td>
-<td>0</td>
+<td style="text-align: left;">Transfers-in</td>
+<td style="text-align: center;">+</td>
+<td style="text-align: center;">+</td>
+<td style="text-align: center;">Before</td>
+<td style="text-align: center;">~0</td>
 </tr>
 <tr>
-<td>5</td>
-<td>2,000</td>
-<td>0</td>
-<td>–</td>
-<td>–</td>
+<td style="text-align: left;"><strong>Abnormal shortage</strong></td>
+<td style="text-align: center;"><strong>−</strong></td>
+<td style="text-align: center;"><strong>−</strong></td>
+<td style="text-align: center;"><strong>Before</strong></td>
+<td style="text-align: center;">~0</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Normal shortage</strong></td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;"><strong>−</strong></td>
+<td style="text-align: center;"><strong>After</strong></td>
+<td style="text-align: center;">0</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Employee discounts</strong></td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;"><strong>−</strong></td>
+<td style="text-align: center;"><strong>After</strong></td>
+<td style="text-align: center;">0</td>
+</tr>
+<tr>
+<td style="text-align: left;">Sales discounts</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">Ignore</td>
+<td style="text-align: center;">0</td>
 </tr>
 </tbody>
 </table>
 <ul>
-<li>Starts 1 Jul: Yr 1 = 35,000 + 1,000 + 1,250 = <strong>37,250</strong>; unearned 12,750 (C 4,500 / NC 8,250)</li>
-<li>Current portion = revenue to be recognised in <strong>next 12 months</strong></li>
+<li>Long-cycle inv (&gt;1 yr, whisky) = <strong>Current Asset</strong>. <code>Inv Turn = COGS ÷ Avg Inv</code> | <code>Days = 365 ÷ Inv Turn</code>.</li>
 </ul>
-<pre><code>Sale: Dr Cash 50,000
-        Cr Sales rev–software 35,000
-        Cr Unearned revenue   15,000
-YE:   Dr Unearned revenue 4,500
-        Cr Service revenue 4,500
+<div class="topic" style="background:#dc2626">3. PPE & Impairments (IAS 16/20/23/36)</div>
+<h2 style="color:#dc2626"><span class="code" style="background:#dc2626">3A</span>PPE Initial Cost (IAS 16)</h2>
+<ul>
+<li><strong>Capitalize</strong>: Purchase price + non-refundable taxes/duties − trade/cash discounts + freight, transit insurance, installation, testing, closing/attorney/recording fees, grading/clearing, <strong>net old-bldg demolition</strong> (→ <strong>Land</strong>).</li>
+<li><strong>Land vs Improvements</strong>: Freehold land = <strong>no dep.</strong>; finite-life (fences, parking, driveways) → <strong>Land Improvements</strong> (depreciated).</li>
+<li><strong>Self-constructed</strong>: DM + DL + <strong>pro-rata OH</strong> + IAS 23 interest. Expense abnormal waste, training, post-ready insurance, ordinary repairs.</li>
+<li><strong>Lump-sum</strong>: Allocate by <strong>relative fair values</strong>.</li>
+</ul>
+<h2 style="color:#dc2626"><span class="code" style="background:#dc2626">3B</span>IAS 23 Borrowing Costs</h2>
+<ul>
+<li><strong>Qualifying asset</strong>: Substantial time to get ready. <strong>Start</strong> (ALL 3): expenditures + activities + borrowing costs incurred. <strong>Stop</strong>: substantially complete.</li>
+<li><strong>Specific</strong>: <code>Actual specific interest − Temp. inv. income</code> (<span class="warn">⚠</span> 唔乘 WAAE!).</li>
+<li><strong>General</strong>: <code>WAAE × Cap Rate</code> (≤ actual general int). <code>Cap Rate = General Int ÷ General Principal</code>.</li>
+<li><strong>Mixed</strong>: Allocate expenditures <strong>chronologically to specific first</strong>; only <strong>remainder</strong> enters General WAAE!</li>
+</ul>
+<pre><code class="language-text">Dr Buildings (Cap.)   Spec + Gen Cap.
+Dr Interest Expense   Actual Gen − Gen Cap.
+   Cr Cash               Actual Spec + Gen
+Dr Cash               Temp. Inv. Income
+   Cr Buildings (Cap.)   Temp. Inv. Income
 </code></pre>
+<h2 style="color:#dc2626"><span class="code" style="background:#dc2626">3C</span>Deferred, Shares, Exchanges, Grants</h2>
 <ul>
-<li>Contract liability = unearned revenue · contract asset = conditional right · principal → gross, agent → net</li>
-<li>Cash→accrual: Rev = cash collected + (end − beg A/R) + (beg − end unearned)</li>
+<li><strong>Deferred</strong>: PPE at <strong>PV</strong>; effective-interest (<code>Int = Beg. CA × Market Rate</code>).</li>
+<li><strong>Shares</strong>: PPE at <strong>share market price</strong> (<code>Cr Share Capital</code> par, <code>Cr Share Premium</code>).</li>
+<li><strong>Non-monetary exchange</strong>:<ul>
+<li><strong>Commercial substance</strong>: New = <code>FV given + Cash paid (− rec.)</code>; <strong>recognize all Gain/Loss</strong> (<code>FV − CA</code>).</li>
+<li><strong>No commercial substance</strong>: New = <code>CA given + Cash paid (− rec.)</code>; <strong>NO Gain/Loss</strong>.</li>
 </ul>
-<div class="topic" style="background:#dc2626">Ch 3 Income Statement</div>
-<h2 style="color:#dc2626"><span class="code" style="background:#dc2626">3A</span>Uses, limits, QoE (S3–8)</h2>
-<ul>
-<li>Uses: evaluate past performance · predict future (trend) · assess risk/uncertainty of future cash flows</li>
-<li>Limits: only reliably measurable money items · policies, estimates, judgement → can be managed ("reporting is an ART")</li>
-<li>Earnings-mgmt motives: method choice · meet analyst forecasts · cover risks · <strong>smooth earnings</strong> · tax (✘ "improve comparability")</li>
-<li><strong>Quality of income = OCF ÷ EBITDA</strong> (↑ better) · <strong>Accruals = (NI − FCF) ÷ avg total assets</strong> (↑ worse)</li>
-<li>EQ xlsx: FCF = OCF − capex · A: 90k/100k = <strong>0.90</strong>, (80k − 75k)/117.5k = <strong>4.26%</strong> · B: 30k/50k = <strong>0.60</strong>, (30k − 23k)/70k = <strong>10%</strong> → B lower QoE (working-capital build-up: weak collection, obsolete stock, tighter supplier credit)</li>
-<li>QoE analysis: sustainability; strip non-recurring / non-cash / non-operating; M&amp;A due diligence (buyer, seller, lenders)</li>
+</li>
+<li><strong>Govt Grants (IAS 20)</strong>: (1) <code>Cr Deferred Grant Rev</code> (amortize → higher Assets/Liab) OR (2) <code>Cr Asset</code> (lower dep.). <span class="warn">⚠</span> <strong>Identical Net Income</strong>!</li>
 </ul>
-<h2 style="color:#dc2626"><span class="code" style="background:#dc2626">3B</span>Elements &amp; closing (S9–14)</h2>
+<h2 style="color:#dc2626"><span class="code" style="background:#dc2626">3D</span>Depreciation, Estimates &amp; Depletion</h2>
 <ul>
-<li><strong>Income</strong>: ↑A or ↓L → ↑equity, not owner contributions (Dr Cash/A/R or Dr Unearned / Cr Revenue) = revenues (sales, fees, interest, rent) + gains (sale of LT assets, unrealised on trading securities)</li>
-<li><strong>Expenses</strong>: ↓A or ↑L → ↓equity, not distributions = expenses (COGS, depreciation, interest, rent, wages, tax) + losses (restructuring, disposals, unrealised)</li>
-<li>Closing: Dr Rev/Cr Income summary · Dr IS/Cr Exp · NI: Dr IS/Cr RE (loss: Dr RE/Cr IS) · Dr RE/Cr Dividends (not via IS)</li>
+<li><strong>SL</strong>: <code>(Cost − RV) ÷ Life</code> | <strong>Activity</strong>: <code>[(Cost − RV) ÷ Total Units] × Used</code>.</li>
+<li><strong>DDB</strong>: <code>Beg. BV × (2 ÷ Life)</code> (<span class="warn">⚠</span> 唔減 RV，但唔可跌穿 RV!).</li>
+<li><strong>Component Dep. (IAS 16)</strong>: Separate dep. for significant parts w/ different lives.</li>
+<li><strong>Estimate Change</strong>: <strong>Prospective</strong>: <code>(CA − New RV) ÷ New Remaining Life</code>.</li>
+<li><strong>Depletion</strong>: <code>Rate = (Cost − RV) ÷ Est. Units</code>. <code>Dr Inventory / Cr Acc. Depletion</code> (<span class="warn">⚠</span> 賣出先入 COGS!).</li>
 </ul>
-<h2 style="color:#dc2626"><span class="code" style="background:#dc2626">3C</span>Multi-step format (S15–18, 23–25)</h2>
-<table>
-<thead>
-<tr>
-<th>Step</th>
-<th>Subtotal</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Sales − sales discounts − returns &amp; allowances</td>
-<td><strong>Net sales</strong></td>
-</tr>
-<tr>
-<td>− COGS</td>
-<td><strong>Gross profit</strong></td>
-</tr>
-<tr>
-<td>− Selling − Admin ± Other income &amp; expense (disposal gains/losses, impairment, restructuring, rent/dividend/interest revenue)</td>
-<td><strong>Income from operations</strong></td>
-</tr>
-<tr>
-<td>− Finance costs (separate line)</td>
-<td><strong>Income before income tax</strong></td>
-</tr>
-<tr>
-<td>− Income tax</td>
-<td><strong>Income from continuing operations</strong></td>
-</tr>
-<tr>
-<td>± Discontinued operations (net of tax)</td>
-<td><strong>Net income</strong> → owners of parent / NCI → <strong>EPS</strong> (on face)</td>
-</tr>
-</tbody>
-</table>
+<h2 style="color:#dc2626"><span class="code" style="background:#dc2626">3E</span>IAS 36 Impairment &amp; Reversal</h2>
 <ul>
-<li>No disc ops → no "continuing ops" line · IFRS: <strong>no extraordinary items</strong> (earthquake loss = continuing, pre-tax, disclosed)</li>
-<li>Boc Hong eg: NS 2,972,413 → GP 989,872 → op inc 357,483 → IBT 231,423 → NI 164,489 (owners 120,000 / NCI 44,489); EPS uses 120,000</li>
+<li><code>Recoverable = max(FVLCD, VIU)</code>. If <code>CA &gt; Recoverable</code>: <code>Dr Loss on Impairment / Cr Acc. Dep</code>.</li>
+<li><strong>Held for Sale (IFRS 5)</strong>: Lower of CA or FVLCD; <strong>NO depreciation</strong>!</li>
+<li><strong>Reversal (NEVER Goodwill)</strong>: <code>Dr Acc. Dep / Cr Recovery of Impairment Loss</code>. <strong>Ceiling</strong>: new CA <strong>≤ historical depreciated CA</strong> without impairment!</li>
+<li><strong>CGU Loss</strong>: Goodwill first → pro-rata to others (not below max of FVLCD, VIU, 0).</li>
 </ul>
-<h2 style="color:#dc2626"><span class="code" style="background:#dc2626">3D</span>Nature vs function (S19–21)</h2>
+<h2 style="color:#dc2626"><span class="code" style="background:#dc2626">3F</span>IAS 16 Revaluation &amp; Disposal</h2>
 <ul>
-<li><strong>Nature</strong>: salaries, supplies, depreciation, advertising… (simple, no allocation) · <strong>Function</strong>: cost of sales/services, selling, admin (more relevant; allocation judgement) → <strong>must disclose depreciation &amp; amortisation + employee benefits</strong></li>
-<li>Telaris: rev 400,000; cost of services 155,000 (salaries for services 145k + supplies 10k); selling 23,000 (advertising 20k + entertainment 3k); admin 17,000 (utilities 5k + building depreciation 12k); <strong>NI 205,000 either way</strong></li>
-<li>Disclose separately (S22): write-downs to NRV/recoverable amount (+ reversals) · restructuring · disposals of PPE/investments · litigation · reversals of provisions · finance costs on face (Network Rail: borrowing costs 2,383 − capitalised 183 = 2,200)</li>
+<li><strong>Class-by-class</strong>: Revalue <strong>all assets</strong> in chosen class.</li>
+<li><strong>Up</strong>: <code>Cr Revaluation Surplus (OCI)</code> (reverses prior P&amp;L loss first).</li>
+<li><strong>Down</strong>: Offset existing <strong>OCI</strong> first → excess to <strong>P&amp;L</strong> (<span class="warn">⚠</span> AOCI 永遠唔可以負數!).</li>
+<li><strong>Elimination JE</strong>: <code>Dr Acc. Dep / Cr or Dr Asset (to FV) / Cr OCI</code>. Surplus → RE directly (no P&amp;L recycling).</li>
+<li><strong>Disposal</strong>: Update dep. → derecognize Cost &amp; Acc. Dep → <code>Gain/Loss = Proceeds − CA</code>.</li>
 </ul>
-<h2 style="color:#dc2626"><span class="code" style="background:#dc2626">3E</span>Discontinued ops &amp; intraperiod tax (S26–31)</h2>
+<div class="pagebreak"></div>
+
+<div class="topic" style="background:#7c3aed">4. Intangible Assets (IAS 38 / IFRS 3)</div>
+<h2 style="color:#7c3aed"><span class="code" style="background:#7c3aed">4A</span>IAS 38 Definition &amp; R&amp;D Criteria</h2>
 <ul>
-<li><strong>Component</strong> (clearly distinguished operationally &amp; for reporting) <strong>disposed of or held for sale</strong> AND major line / geographical area, OR single co-ordinated plan, OR subsidiary acquired only to resell · ✘ part of a line, phasing out a product, relocation</li>
-<li>After continuing ops, <strong>net of tax</strong>: (1) income/loss from operations of component (2) gain/loss on disposal · <strong>per-share amounts</strong></li>
-<li><strong>"Let the tax follow the income"</strong>: IBT 250,000, tax 30% = 75,000 → cont. ops 175,000; disc gain 100,000 − 30,000 = 70,000 → <strong>NI 245,000</strong>; disc loss 100,000 − 30,000 saving = (70,000) → <strong>NI 105,000</strong></li>
-<li>Poquito: cont. ops 276,000 (R$2.76) + disc op income 54,000 (0.54) − disposal loss 90,000 (0.90) → NI 240,000 (<strong>R$2.40</strong>); 100,000 shares</li>
+<li><strong>Intangible</strong>: identifiable, non-monetary asset without physical substance (non-current).</li>
+<li><strong>Purchased</strong>: purchase price + legal/registration fees + direct ready-for-use costs.</li>
+<li><strong>Business combo (IFRS 3)</strong>: record acquiree's identifiable intangibles at <strong>FV</strong> even if $0 on acquiree's books (e.g., customer relationships).</li>
+<li><strong>Internally generated</strong>:<ul>
+<li><strong>Research</strong>: ALWAYS expense as incurred.</li>
+<li><strong>Development</strong>: capitalize ONLY from date <strong>ALL 6 criteria</strong> met: (1) Technical feasibility, (2) Intention to complete, (3) Ability to use/sell, (4) Probable future economic benefits, (5) Adequate resources, (6) Reliable cost measurement.</li>
 </ul>
-<h2 style="color:#dc2626"><span class="code" style="background:#dc2626">3F</span>EPS (S25, EPS xlsx)</h2>
-<ul>
-<li><code>Basic EPS = (NI − pref dividends) ÷ WASO</code> (NI attributable to parent) · cumulative pref → deduct this year's whether declared or not; non-cumulative → only if declared</li>
-<li>WASO: new shares from issue date; buy-backs removed from date · share dividends/splits <strong>retroactive</strong> (× factor for shares before)</li>
-<li>xlsx: 10,000 (1 Jan) +3,000 (1 Sep) +24,000 (1 Dec) → 10,000 + 3,000×4/12 + 24,000×1/12 = <strong>13,000</strong>; with 1,000 bought back 1 Mar: − 1,000×10/12 → <strong>12,166.67</strong></li>
-<li>Eg cumulative pref 50,000 undeclared, NI 700,000, 200,000 sh + 100,000 on 1 Jul → (700k − 50k)/250k = <strong>$2.60</strong></li>
+</li>
+<li><span class="warn">⚠</span> <strong>NEVER capitalize</strong>: prior expensed research (no retroactive cap), internal goodwill, brands, customer lists, advertising, training, start-up costs.</li>
 </ul>
-<h2 style="color:#dc2626"><span class="code" style="background:#dc2626">3G</span>RE, CI, SCE (S32–41)</h2>
+<h2 style="color:#7c3aed"><span class="code" style="background:#7c3aed">4B</span>Amortization &amp; Intangible Types</h2>
 <ul>
-<li><code>RE 1 Jan as reported ± prior period adj (net of tax) ± cumulative effect of principle change = RE 1 Jan as adjusted + NI − dividends (cash + share) = RE 31 Dec</code></li>
-<li>Choi: 1,050,000 + 50,000 = 1,100,000 + NI 360,000 − cash div 100,000 − share div 200,000 = <strong>1,160,000</strong> (picture: NI <strong>under</strong>stated) <span class="warn">⚠</span> slide text says 2024 ending inventory <strong>over</strong>stated → NI overstated → −50,000 → 1,000,000 → <strong>1,060,000</strong>; follow the question's wording</li>
-<li>Restricted (appropriated) RE: not distributable — dividends in arrears; loan covenant</li>
-<li><strong>CI = NI + OCI</strong>; OCI: non-trading equity securities (FVOCI), foreign currency translation, pension remeasurement, revaluation surplus · ✘ dividends, share issues, prior period adj · trading securities → NI</li>
-<li>One-statement (no extra statement; NI buried) vs two-statement · Gill: NI 110,000 + OCI 30,000 = <strong>CI 140,000</strong></li>
-<li>SCE (required): columns share capital, share premium, RE, accumulated OCI, total · Gill: RE 50k + 110k − 10k = 150k; AOCI 60k + 30k = 90k; total 410k → <strong>540k</strong></li>
-</ul>
-<h2 style="color:#dc2626"><span class="code" style="background:#dc2626">3H</span>Changes &amp; errors (S45–47)</h2>
-<table>
-<thead>
-<tr>
-<th></th>
-<th>Principle</th>
-<th>Estimate</th>
-<th>Error</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Eg</td>
-<td>FIFO → WA; % completion → completed contract</td>
-<td>useful life, residual value, bad debts, obsolescence, <strong>depreciation method</strong></td>
-<td>maths, misapplying principles, oversight/misuse of facts</td>
-</tr>
-<tr>
-<td>How</td>
-<td><strong>Retrospective</strong>; cumulative effect (net of tax) → opening RE; restate</td>
-<td><strong>Prospective</strong> (current + future); no restatement</td>
-<td><strong>Prior period adjustment</strong> to opening RE (net of tax); restate</td>
-</tr>
-</tbody>
-</table>
-<ul>
-<li>Revised depreciation = (carrying amount − new residual) ÷ remaining life · eg 510k, RV 10k, 10 yrs; after 7 yrs life → 15, RV 5k: (160,000 − 5,000) ÷ 8 = <strong>19,375</strong></li>
-<li>Unacceptable → acceptable method = error correction · Error JE eg: Dr RE 90,000, Dr Tax refundable 30,000 / Cr Acc. dep 120,000</li>
-</ul>
-<h2 style="color:#dc2626"><span class="code" style="background:#dc2626">3I</span>Inventory errors (xlsx)</h2>
-<p><code>COGS = opening inv + purchases − ending inv</code> → ending inv same direction as NI; opening inv opposite</p>
-<table>
-<thead>
-<tr>
-<th>Error</th>
-<th>COGS yr1</th>
-<th>NI yr1</th>
-<th>NI yr2</th>
-<th>RE end yr1 / yr2</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>End inv understated</td>
-<td>↑</td>
-<td>↓</td>
-<td>↑</td>
-<td>↓ / correct</td>
-</tr>
-<tr>
-<td>End inv overstated</td>
-<td>↓</td>
-<td>↑</td>
-<td>↓</td>
-<td>↑ / correct</td>
-</tr>
-<tr>
-<td>Purchases &amp; end inv both understated</td>
-<td>no effect</td>
-<td>no effect</td>
-<td>depends if purchase recorded yr2</td>
-<td>—</td>
-</tr>
-</tbody>
-</table>
-<ul>
-<li>xlsx: end inv understated 10,000 → NI 10,000 vs 20,000 (yr1), 20,000 vs 10,000 (yr2); 2-yr total 30,000 both → <strong>counterbalancing</strong></li>
-</ul>
-<div class="topic" style="background:#d97706">IFRS 18 Presentation & Disclosure</div>
-<h2 style="color:#d97706"><span class="code" style="background:#d97706">4A</span>Basics (KPMG Ch 1)</h2>
-<ul>
-<li>Replaces <strong>IAS 1</strong>; issued Apr 2024; periods <strong>beginning on or after 1 Jan 2027</strong> (early adoption allowed); <strong>retrospective</strong> (restate comparatives + line-by-line reconciliation in first year)</li>
-<li>Unchanged: recognition &amp; measurement → <strong>net profit, TCI, EPS unchanged</strong>; only presentation (operating profit changes) <span class="warn">⚠</span> "NOT a change": revenue recognition, measurement, net profit, EPS</li>
-<li>Aims: easier to understand · comparability across entities · transparency on how income is generated</li>
-</ul>
-<h2 style="color:#d97706"><span class="code" style="background:#d97706">4B</span>5 categories + subtotals (KPMG 2.1, 2.3)</h2>
-<table>
-<thead>
-<tr>
-<th>Category</th>
-<th>Items (general corporate) → subtotal</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><strong>Operating</strong> (residual)</td>
-<td>revenue, COGS, selling, admin, R&amp;D, other, unusual items → <strong>OPERATING PROFIT OR LOSS</strong> (new, required)</td>
-</tr>
-<tr>
-<td><strong>Investing</strong></td>
-<td>share of associates/JVs (always), interest on cash &amp; deposits, dividends, FV gains/losses on investments, investment property income/disposal → <strong>PROFIT BEFORE FINANCING &amp; INCOME TAXES</strong> (new)</td>
-</tr>
-<tr>
-<td><strong>Financing</strong></td>
-<td>all income/expense on loans &amp; bonds; <strong>interest only</strong> on leases, pensions, provisions, trade payables → profit before tax</td>
-</tr>
-<tr>
-<td><strong>Income taxes</strong></td>
-<td>income tax expense → profit from continuing operations</td>
-</tr>
-<tr>
-<td><strong>Discontinued ops</strong></td>
-<td>IFRS 5 amount → <strong>PROFIT OR LOSS</strong></td>
-</tr>
-</tbody>
-</table>
-<ul>
-<li>Operating can't exclude unusual items (restructuring, impairment, litigation) · PPE disposal gain/loss → <strong>operating</strong> (<span class="warn">⚠</span> SCF proceeds = investing)</li>
-<li>FX → follows the item (trade receivables → operating; foreign borrowings → financing) · speculative derivative → operating · service cost of pensions → operating</li>
-<li>Specified main business activities (bank: financing customers; investment property co / insurer: investing in assets) → those items move to <strong>operating</strong>; change in assessment → prospective</li>
-<li>"Finance costs" line no longer required · gross profit only if function/mixed · OPDAI only if nature/mixed · EBITDA not defined (→ MPM)</li>
-<li>Re-present IAS 1 → IFRS 18: from old operating profit remove investing items (associates, interest on cash, dividends, investment property gains), add back financing-type interest charged in it (pension, lease, unwinding), bring in operating items shown below it (FX on trade receivables); PBT unchanged</li>
-</ul>
-<h2 style="color:#d97706"><span class="code" style="background:#d97706">4C</span>Opex, SCF, SFP, EPS (KPMG 2.2, Ch 5)</h2>
-<ul>
-<li>Opex analysed <strong>on the face</strong>: nature / function / <strong>mixed</strong> (most useful structured summary) · any function line → show cost of sales + <strong>single note on 5 nature expenses</strong>: depreciation, amortisation, employee benefits, impairment, inventory write-downs (per line item)</li>
-<li>Change function → nature = change in policy → retrospective</li>
-<li>SCF: indirect method starts from <strong>operating profit</strong> · general corporate: <strong>paid → financing; received → investing</strong> (interest &amp; dividends)</li>
-<li>SFP: <strong>goodwill separate line</strong> · extra EPS (e.g. operating profit per share) only in notes; numerator = required/listed subtotal or MPM; same WASO</li>
-<li><strong>MPMs</strong> (e.g. adjusted profit) in one <strong>audited</strong> note with reconciliation · aggregation by shared characteristics; avoid "other"</li>
-<li>Why investors benefit: comparable operating profit · core vs investing vs financing · audited MPMs · comparable OCF</li>
-</ul>
-<div class="topic" style="background:#059669">Ch 4 SFP & Cash Flows</div>
-<h2 style="color:#059669"><span class="code" style="background:#059669">5A</span>SFP uses &amp; limits (W3-4 S3–5)</h2>
-<ul>
-<li>Uses: A = L + SE at a date · rates of return (ROE, ROI) · obligations · capital structure · <strong>liquidity</strong> (current ratio) · <strong>solvency</strong> (debt-to-equity) · <strong>financial flexibility</strong> · predict future cash flows (not profitability)</li>
-<li>Limits: mostly <strong>historical cost</strong> · judgements &amp; estimates (uncollectibles, method choice) · value unrecorded (internally generated goodwill—Siemens; non-cancellable purchase obligations—Apple)</li>
-</ul>
-<h2 style="color:#059669"><span class="code" style="background:#059669">5B</span>Classification (S6–21)</h2>
-<ul>
-<li>Asset: resource <strong>controlled</strong>, past event, future benefits · Liability: present obligation, past event, outflow · Equity = A − L (residual)</li>
-<li><strong>Current asset</strong>: convert to cash, sell or consume within <strong>1 yr or operating cycle, whichever longer</strong> · CL: settle within operating cycle or 1 yr</li>
-<li>CA: inventories · trade receivables (net of allowance; non-trade; pledged) · prepayments &amp; other receivables (lease deposits, recoverable VAT, design fees) · held-for-trading (<strong>FVTPL</strong>: Dr Investment / Cr Gain) · cash &amp; cash equivalents (cash, bank, deposits ≤ 3 months)</li>
-<li>NCA: LT investments (securities, associates, pension funds) · PPE · intangibles (no physical substance, not financial instruments; artist IPs; finite → amortise, indefinite → annual impairment test) · other (advances to employees, <strong>DTA</strong>, deposits, NC receivables, held for sale, <strong>restricted cash</strong>)</li>
-<li>Equity: share capital · share premium (excess over par) · RE · accumulated OCI · treasury shares (−) · NCI</li>
-<li>CL: trade payables · collections in advance (unearned) · current portion of LT debt · accrued · tax payable · NCL: bonds, LT loans, lease liabilities, provisions, <strong>DTL</strong></li>
-<li><strong>Report form</strong> (vertical) vs <strong>account form</strong> (side by side); IFRS often NCA first, equity before liabilities</li>
-<li>CA valuation: inventory lower of cost &amp; NRV · prepaid at cost · receivables at estimated collectible · ST investments FV · land for future development → LT investment (operating land → PPE) · asset needs control, not legal title</li>
-<li>NCL types (S19): financing (bonds) · operations (pensions, DTL) · depend on future events (warranties) · contingency: probable + estimable → provision; possible → note; remote → nothing · disclosure techniques: parenthetical, notes, cross-reference &amp; contra items</li>
-<li><span class="warn">⚠</span> DTA/DTL always <strong>non-current</strong> (IAS 12; the slide doc's "IFRS 12" is a typo)</li>
-</ul>
-<h2 style="color:#059669"><span class="code" style="background:#059669">5C</span>Deferred tax (DTA doc)</h2>
-<ul>
-<li>Taxable temporary difference (income now, taxed later) → <strong>DTL</strong> · deductible difference / unused tax losses → <strong>DTA</strong> (if future taxable profit probable) · permanent difference → none</li>
-<li>NOL: loss 100,000 (2022), profit 150,000 (2023), 30% → 2022 Dr DTA 30,000 / Cr Tax exp 30,000; 2023 tax exp 45,000 = paid 15,000 + DTA used 30,000</li>
-<li>DTL: interest 3,000 accrued 2022, taxed 2023 at 20% → Dr Deferred tax exp 600 / Cr DTL 600; reverse in 2023</li>
-</ul>
-<h2 style="color:#059669"><span class="code" style="background:#059669">5D</span>Statement of cash flows (S22–31)</h2>
-<ul>
-<li>Purpose: cash receipts &amp; payments → where from, used for, change in cash ("Cash is KING")</li>
+<li><strong>Finite</strong>: start when <em>available for use</em>; <strong>shorter of legal or useful life</strong>; <code>RV = 0</code> unless 3rd-party buyback/active market; life revision = prospective.</li>
+<li><strong>Indefinite</strong>: NO amortization; annual impairment test.</li>
 </ul>
 <table>
 <thead>
 <tr>
-<th></th>
-<th>Inflows</th>
-<th>Outflows</th>
+<th style="text-align: left;">Type</th>
+<th style="text-align: left;">Examples</th>
+<th style="text-align: left;">Accounting</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Operating</td>
-<td>customers</td>
-<td>suppliers, employees, taxes</td>
+<td style="text-align: left;">Market</td>
+<td style="text-align: left;">Trademarks, domains</td>
+<td style="text-align: left;">Indefinite → no amort; annual test</td>
 </tr>
 <tr>
-<td>Investing</td>
-<td>sell PPE/securities, <strong>collect loans made</strong></td>
-<td>buy PPE/securities, <strong>make loans</strong></td>
+<td style="text-align: left;">Customer</td>
+<td style="text-align: left;">Purchased lists</td>
+<td style="text-align: left;">Finite → amortize over useful life</td>
 </tr>
 <tr>
-<td>Financing</td>
-<td>issue shares, borrow</td>
-<td>repay debt, <strong>dividends paid</strong>, buy back own shares</td>
+<td style="text-align: left;">Artistic</td>
+<td style="text-align: left;">Copyrights (life+70/50yr)</td>
+<td style="text-align: left;">Finite → amortize (&lt; legal)</td>
+</tr>
+<tr>
+<td style="text-align: left;">Contract</td>
+<td style="text-align: left;">Franchises, licenses</td>
+<td style="text-align: left;">Finite; minimal-cost perpetual → no amort</td>
+</tr>
+<tr>
+<td style="text-align: left;">Tech</td>
+<td style="text-align: left;">Patents (20yr), software</td>
+<td style="text-align: left;">Cap successful defense; exp unsuccessful</td>
 </tr>
 </tbody>
 </table>
+<h2 style="color:#7c3aed"><span class="code" style="background:#7c3aed">4C</span>Goodwill &amp; Bargain Purchase (IFRS 3)</h2>
 <ul>
-<li>Interest &amp; dividends: IAS 7 choice now (paid: op/fin; received: op/inv); homework: dividends paid = financing · <strong>IFRS 18: paid → financing, received → investing</strong></li>
-<li>Inputs: comparative SFPs, current IS, selected data · <strong>4 steps</strong>: operating → investing &amp; financing → net change → reconcile opening/closing cash</li>
-<li>ΔCash = ΔL + ΔSE − ΔNCA · <strong>Indirect</strong>: NI + depreciation/amortisation/impairment + losses − gains − ↑A/R, inventory, prepaid + ↑A/P, accrued, unearned (± ΔDTL/DTA) · ✘ dividends payable, ST borrowings (financing)</li>
-<li><strong>Direct</strong>: customers = sales − ↑A/R · suppliers = COGS + ↑inventory − ↑A/P · opex = opex − depreciation + ↑prepaid − ↑accrued · interest/tax = expense − ↑payable</li>
-<li>Telemarketing: NI 39,000 − ↑A/R 41,000 + ↑A/P 12,000 = <strong>CFO 10,000</strong> · land (15,000) · shares 50,000 − dividends 14,000 = 36,000 · net +31,000 = cash 31,000 · direct: 172,000 − 41,000 = 131,000 received; paid opex 108,000 + tax 13,000</li>
-<li><strong>Non-cash</strong> (disclose only): shares for assets · bonds → shares · debt for assets · asset exchanges (part-cash deal: only the cash part in SCF)</li>
-<li>Analysis: main source operating? (strong = pays bills without borrowing) / debt / equity / disposals; main uses</li>
+<li>Business combinations ONLY; NEVER internal goodwill.</li>
+<li><code>FV Identifiable Net Assets = FV Assets (incl. unrecorded intangibles) − FV Liab − DTL</code>.</li>
+<li><code>DTL = (FV − Tax base) × Tax rate</code> (e.g., HK 16.5% on non-deductible customer list: <code>$12M × 16.5% = $1.98M</code>).</li>
+<li><strong>Goodwill</strong>: <code>Consideration &gt; FV Net Assets</code> → <code>Dr Assets (FV), Dr Goodwill / Cr Liab, Cr DTL, Cr Cash</code>. Indefinite, no amort, annual CGU test.</li>
+<li><strong>Bargain Purchase</strong>: <code>Consideration &lt; FV Net Assets</code> → <code>Cr Gain on Acquisition</code> (Other rev &amp; gains, continuing ops).</li>
 </ul>
-<h2 style="color:#059669"><span class="code" style="background:#059669">5E</span>Ratios (S33–36)</h2>
+<h2 style="color:#7c3aed"><span class="code" style="background:#7c3aed">4D</span>Impairment &amp; BrightLife Case</h2>
+<ul>
+<li><code>Recoverable = max(FVLCD, VIU)</code>. <strong>Limited-life</strong>: indicator test; reversal permitted (cap = unimpaired historical CA). <strong>Indefinite (non-GW)</strong>: annual test; reversal permitted (cap = orig cost). <strong>Goodwill</strong>: annual CGU test; <strong>NEVER reversed</strong> <span class="warn">⚠</span>!</li>
+<li><strong>BrightLife</strong>: Cap dev ($600k) boosts Y1 profit (<code>+$600k − amort</code>), same lifetime profit &amp; cash flow. Shifting research → dev = earnings management red flag (IFRS breach, future amort drag, impairment risk).</li>
+</ul>
+<div class="topic" style="background:#d97706">5. Liabilities & Provisions (IAS 37 / IAS 1)</div>
+<h2 style="color:#d97706"><span class="code" style="background:#d97706">5A</span>IAS 37 Provisions — Core Rules</h2>
+<ul>
+<li><strong>Provision</strong>: liability of uncertain timing/amount (CL or NCL).</li>
+<li><strong>3 Criteria</strong> (ALL): (1) <strong>Present obligation</strong> (legal/constructive) from past event; (2) <strong>Probable (&gt;50%)</strong> outflow; (3) <strong>Reliable estimate</strong>.</li>
+<li><strong>Constructive</strong>: past practice, published policy, or specific announcement creating <strong>valid expectation</strong>.</li>
+<li><strong>Best estimate</strong>: Single (lawsuit) = <strong>most likely outcome</strong>; large population (warranties) = <strong>expected value</strong> <code>Σ(Prob × Cost)</code>. Discount at <strong>pre-tax rate</strong> if material.</li>
+<li><strong>General risks</strong> (war/strike): NO provision, NO note. High-risk area (typhoons) w/ exposure: <strong>note only</strong>.</li>
+</ul>
+<h2 style="color:#d97706"><span class="code" style="background:#d97706">5B</span>Lawsuits, Warranties &amp; Premiums</h2>
+<ul>
+<li><strong>Lawsuits</strong>: Cause MUST be on/before SFP date. Accrue <strong>best estimate</strong> (NOT claim). Probable + unestimable = note only.</li>
+<li><strong>Assurance Warranty (IAS 37)</strong>: Quality guarantee. Expense total est. at sale: <code>Dr Warranty Exp / Cr Cash/Inv</code> + <code>Dr Warranty Exp / Cr Warranty Liab</code>. Next yr: <code>Dr Warranty Liab / Cr Cash/Inv</code>.</li>
+<li><strong>Service Warranty (IFRS 15)</strong>: Paid extended. <code>Dr Cash / Cr Sales Rev, Unearned Warranty Rev</code>. Recognize <strong>SL</strong> over extended period (<span class="warn">⚠</span> starts ONLY after assurance ends!); expense repairs as incurred.</li>
+<li><strong>Premiums</strong>: <code>Dr Inv of Premiums / Cr Cash</code>. Redeem <code>Dr Cash, Premium Exp (net) / Cr Inv of Premiums</code>. Yr-end <code>Dr Premium Exp / Cr Premium Liab</code> (<code>Est − Redeemed</code>).</li>
+<li><strong>IFRS 15 Customer Rebate</strong>: <span class="warn">⚠</span> <code>Dr Revenue / Cr Payable to Customer</code> (reduces revenue, NOT Selling Exp).</li>
+</ul>
+<h2 style="color:#d97706"><span class="code" style="background:#d97706">5C</span>Environmental (ARO), Onerous &amp; Restructuring</h2>
+<ul>
+<li><strong>Environmental / ARO</strong>:<ol>
+<li>Init: <code>Dr Plant Asset (PV) / Cr Env Liab (PV)</code></li>
+<li>Dep: <code>Dr Dep Exp (PV ÷ n) / Cr Accum Dep</code></li>
+<li>Unwind: <code>Dr Interest Exp (Beg Liab × r) / Cr Env Liab</code> (compounds to FV)</li>
+<li>Settle: <code>Dr Env Liab (FV) / Cr Cash</code> + Gain/Loss plug. (<code>Total Dep + Int = FV</code>).</li>
+</ol>
+</li>
+<li><strong>Onerous Contract</strong>: Measure at <strong>least net cost</strong> = <code>min(Direct Fulfillment Cost − Rev, Exit Penalty)</code>. <span class="warn">⚠</span> Impair dedicated assets FIRST!</li>
+<li><strong>Restructuring</strong>: Needs (1) <strong>detailed formal plan</strong> AND (2) <strong>announcement/start BEFORE yr-end</strong> (<span class="warn">⚠</span> board approval alone = $0). <strong>Incl</strong>: severance, lease/contract termination, onerous contracts. <strong>Excl</strong>: retraining/relocating, moving assets, new systems, marketing, future op losses.</li>
+</ul>
+<h2 style="color:#d97706"><span class="code" style="background:#d97706">5D</span>Contingencies (IAS 37) &amp; Current Liab (IAS 1)</h2>
 <table>
 <thead>
 <tr>
-<th>Ratio</th>
-<th>Formula</th>
+<th style="text-align: left;">Outcome</th>
+<th style="text-align: left;">Prob</th>
+<th style="text-align: left;">Loss / Liability</th>
+<th style="text-align: left;">Gain / Asset</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Current</td>
-<td>CA ÷ CL</td>
+<td style="text-align: left;">Virtually certain</td>
+<td style="text-align: left;">≥90%</td>
+<td style="text-align: left;"><strong>Record Provision</strong></td>
+<td style="text-align: left;"><strong>Record Asset</strong></td>
 </tr>
 <tr>
-<td>Quick (acid-test)</td>
-<td>(cash + ST investments + net A/R) ÷ CL</td>
+<td style="text-align: left;">Probable</td>
+<td style="text-align: left;">51–89%</td>
+<td style="text-align: left;"><strong>Record Provision</strong></td>
+<td style="text-align: left;"><strong>Disclose only</strong></td>
 </tr>
 <tr>
-<td>Current cash debt coverage</td>
-<td>CFO ÷ average CL</td>
+<td style="text-align: left;">Possible</td>
+<td style="text-align: left;">5–50%</td>
+<td style="text-align: left;"><strong>Disclose only</strong></td>
+<td style="text-align: left;">No disclosure</td>
 </tr>
 <tr>
-<td>A/R turnover</td>
-<td>net sales ÷ average net A/R</td>
-</tr>
-<tr>
-<td>Inventory turnover</td>
-<td>COGS ÷ average inventory</td>
-</tr>
-<tr>
-<td>Asset turnover</td>
-<td>net sales ÷ average total assets</td>
-</tr>
-<tr>
-<td>Profit margin on sales</td>
-<td>NI ÷ net sales</td>
-</tr>
-<tr>
-<td>Return on assets</td>
-<td>NI ÷ average total assets</td>
-</tr>
-<tr>
-<td>Return on share capital—ordinary</td>
-<td>(NI − pref div) ÷ average ordinary equity</td>
-</tr>
-<tr>
-<td>EPS</td>
-<td>(NI − pref div) ÷ WASO</td>
-</tr>
-<tr>
-<td>P/E</td>
-<td>market price ÷ EPS</td>
-</tr>
-<tr>
-<td>Payout</td>
-<td>cash dividends ÷ NI</td>
-</tr>
-<tr>
-<td>Debt to assets</td>
-<td>total liabilities ÷ total assets</td>
-</tr>
-<tr>
-<td>Times interest earned</td>
-<td>(NI + interest + tax) ÷ interest</td>
-</tr>
-<tr>
-<td>Cash debt coverage</td>
-<td>CFO ÷ average total liabilities</td>
-</tr>
-<tr>
-<td>Book value per share</td>
-<td>ordinary equity ÷ outstanding shares</td>
-</tr>
-<tr>
-<td><strong>Free cash flow</strong></td>
-<td>CFO − capex − cash dividends</td>
-</tr>
-<tr>
-<td>Debt-to-equity · working capital</td>
-<td>TL ÷ TE · CA − CL</td>
+<td style="text-align: left;">Remote</td>
+<td style="text-align: left;">&lt;5%</td>
+<td style="text-align: left;">No disclosure</td>
+<td style="text-align: left;">No disclosure</td>
 </tr>
 </tbody>
 </table>
 <ul>
-<li>Liquidity · activity (use of assets) · profitability · coverage (protection of LT creditors) · use <strong>averages</strong> for turnover/return/cash coverage; quick excludes inventory &amp; prepaid</li>
+<li><strong>Refinancing (IAS 1)</strong>: ST debt = <strong>CL</strong> unless right to defer ≥12m exists <strong>AT SFP date</strong> (<span class="warn">⚠</span> post-yr-end agreement = still CL).</li>
+<li><strong>NOT a liability</strong>: Share dividends distributable; undeclared cumulative pref. div in arrears (note only).</li>
+<li><strong>VAT</strong>: <code>Sales Rev = Total Cash ÷ (1 + rate)</code>; VAT = CL.</li>
 </ul>
-<h2 style="color:#059669"><span class="code" style="background:#059669">5F</span>Section B skeletons</h2>
-<pre><code>XYZ Ltd — Statement of Financial Position
-at 31 December 2025 (IFRS order)
-Non-current assets: PPE, intangibles,
-  LT investments, DTA
-Current assets: inventories, trade
-  receivables, prepayments, FVTPL
-  investments, cash &amp; cash equivalents
-TOTAL ASSETS
-Equity: share capital, share premium,
-  RE, accumulated OCI, (treasury), NCI
-Non-current liabilities: bonds, lease
-  liabilities, provisions, DTL
-Current liabilities: trade payables,
-  unearned revenue, current portion of
-  LT debt, accrued, tax payable
-TOTAL EQUITY AND LIABILITIES
-</code></pre>
-<pre><code>XYZ Ltd — Statement of Cash Flows
-for the year ended 31 December 2025
-Operating: NI + depreciation + loss
-  − gain − ↑CA + ↑CL   = Net cash from op.
-Investing: − PPE bought + sale proceeds
-  − investments bought = Net cash from inv.
-Financing: + shares/loans − repayments
-  − dividends paid     = Net cash from fin.
-Net increase in cash + opening = closing
-Note: significant non-cash activities
-</code></pre>
-<div class="topic" style="background:#db2777">POP MART (9992.HK)</div>
-<h2 style="color:#db2777"><span class="code" style="background:#db2777">P1</span>Presentation</h2>
+<div class="topic" style="background:#db2777">6. Equities (Ch 14, IFRS)</div>
+<h2 style="color:#db2777"><span class="code" style="background:#db2777">6A</span>Equity Components &amp; Share Issuance</h2>
 <ul>
-<li>P&amp;L by <strong>function</strong> (cost of sales, distribution &amp; selling, G&amp;A) + "expenses by nature" note · <strong>one-statement</strong> CI · OCI = currency translation (may / will not be reclassified)</li>
-<li>SCF <strong>indirect</strong> (from profit before tax) · interest received → operating · lease interest &amp; dividends paid → financing · term deposits &gt; 3 months ≠ cash equivalents (investing)</li>
-<li>DTA always <strong>non-current</strong> · contract liabilities 393,119 = unearned revenue · dividends charged to <strong>share premium</strong> (Cayman) · intangibles 208,665 ≪ IP value (internally generated not recognised) · no bank borrowings</li>
+<li><strong>4 Proportional Rights</strong>: Profits/losses, Voting, Liquidation, <strong>Preemptive right</strong>.</li>
+<li><strong>6 Components</strong>: Share Capital, Share Premium, Retained Earnings, AOCI, Treasury Shares (contra-equity), NCI. <code>Outstanding = Issued − Treasury</code>.</li>
+<li><strong>Par/No-Par</strong>: <code>Dr Cash / Cr Share Cap (par), Cr Share Prem</code> (True no-par: all to Share Cap).</li>
+<li><strong>Share Issue Costs (IAS 32)</strong>: Deduct from <code>Share Prem</code> (<span class="warn">⚠</span> NEVER P&amp;L).</li>
+<li><strong>Lump-Sum</strong>: <em>Proportional</em> (all FVs known): <code>Proceeds × (Class FV ÷ Total FV)</code>. <em>Incremental</em> (1 FV known): known FV first, remainder to unknown.</li>
+<li><strong>Non-Cash Priority</strong>: (1) FV of property/service → (2) FV of shares → (3) DCF valuation.</li>
+<li><strong>Preference Shares</strong>: <em>Cumulative</em> omitted = <strong>Dividends in Arrears</strong> (note only; pay arrears+current before ordinary). <em>Mandatorily Redeemable (IAS 32)</em> = <strong>Financial Liability</strong> (div = Int Exp).</li>
 </ul>
-<h2 style="color:#db2777"><span class="code" style="background:#db2777">P2</span>2025 (2024), RMB'000</h2>
+<h2 style="color:#db2777"><span class="code" style="background:#db2777">6B</span>Treasury Shares (Cost Method) &amp; Retirement</h2>
+<ul>
+<li><strong>Contra-equity</strong> (<span class="warn">⚠</span> NOT asset; no voting/div). <strong>NEVER hit P&amp;L!</strong></li>
+<li><strong>Buyback</strong>: <code>Dr Treasury Shares (cost) / Cr Cash</code> (Assets↓, Equity↓).</li>
+<li><strong>Reissue &gt; cost</strong>: <code>Dr Cash / Cr Treasury Shares (cost), Cr Share Prem—Treasury</code>.</li>
+<li><strong>Reissue &lt; cost</strong>: <code>Dr Cash, Dr Share Prem—Treasury (to $0), Dr RE (rem.) / Cr Treasury Shares</code> <span class="warn">⚠</span> NEVER debit <code>Share Prem—Ord</code> or P&amp;L! Both &gt;/&lt; cost <strong>INCREASE Assets &amp; Equity</strong>.</li>
+<li><strong>Retirement</strong> (Equity 0): <em>Par</em>: <code>Dr Share Cap (par), Dr Share Prem—Ord (orig), Dr RE (excess) / Cr Treasury</code>. <em>No-Par</em>: <code>Dr Share Cap (orig), Dr RE (excess) / Cr Treasury</code>.</li>
+</ul>
+<h2 style="color:#db2777"><span class="code" style="background:#db2777">6C</span>Dividends &amp; Share Splits (IFRS)</h2>
+<ul>
+<li><strong>All dividends reduce Total Equity EXCEPT Share Dividends</strong>. No div on Treasury Shares.</li>
+<li><strong>Cash</strong>: Decl <code>Dr RE / Cr Div Payable</code> (CL↑, WC↓, Eq↓). Pay <code>Dr Div Payable / Cr Cash</code> (Assets↓, CL↓; WC &amp; Eq 0).</li>
+<li><strong>Property</strong>: Decl (1) <code>Dr Asset / Cr Gain—Income (P&amp;L)</code> to FV; (2) <code>Dr RE / Cr Prop Div Payable (FV)</code>. Dist <code>Dr Prop Div Payable / Cr Asset</code>.</li>
+<li><strong>Liquidating</strong>: <code>Dr RE (earnings), Dr Share Prem—Ord (return of cap) / Cr Div Payable</code>.</li>
+<li><strong>Share Div (IFRS)</strong>: At <strong>PAR VALUE</strong> (<span class="warn">⚠</span> NOT FV!): Decl <code>Dr RE / Cr Ord Share Div Distributable (Equity!)</code>; Dist <code>Dr Ord Share Div Distributable / Cr Share Cap</code>.</li>
+<li><strong>Share Split</strong>: <strong>No JE</strong>. Shares↑, Par/sh↓, Total Par &amp; RE unchanged.</li>
+</ul>
+<div class="topic" style="background:#0891b2">7. Financial Ratios & Impact Matrix</div>
+<h2 style="color:#0891b2"><span class="code" style="background:#0891b2">7A</span>All 17 Core Ratios (W3-4 S33-36) + Extensions</h2>
+<ul>
+<li><strong>Flow ÷ Stock → Average</strong> (<code>(Beg+End)/2</code>). <strong>Stock ÷ Stock → Ending</strong>.</li>
+</ul>
 <table>
 <thead>
 <tr>
-<th>Item</th>
-<th>2025</th>
-<th>2024</th>
+<th style="text-align: left;">Ratio</th>
+<th style="text-align: left;">Formula</th>
+<th style="text-align: left;">Trap / Extension</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Revenue</td>
-<td>37,120,052</td>
-<td>13,037,749</td>
+<td style="text-align: left;"><strong>1. Current</strong></td>
+<td style="text-align: left;"><code>CA ÷ CL</code></td>
+<td style="text-align: left;"><code>WC = CA − CL</code></td>
 </tr>
 <tr>
-<td>Gross profit (margin)</td>
-<td>26,764,916 (72.1%)</td>
-<td>8,707,765 (66.8%)</td>
+<td style="text-align: left;"><strong>2. Quick</strong></td>
+<td style="text-align: left;"><code>(Cash + ST Inv + Net AR) ÷ CL</code></td>
+<td style="text-align: left;"><span class="warn">⚠</span> Excl. Inv &amp; Prepaids</td>
 </tr>
 <tr>
-<td>Operating profit (margin)</td>
-<td>16,890,474 (45.5%)</td>
-<td>4,154,272 (31.9%)</td>
+<td style="text-align: left;"><strong>3. Curr Cash Debt</strong></td>
+<td style="text-align: left;"><code>OCF ÷ Avg CL</code></td>
+<td style="text-align: left;">Cash ST liquidity</td>
 </tr>
 <tr>
-<td>Profit for year / to owners</td>
-<td>13,012,042 / 12,775,689</td>
-<td>3,308,345 / 3,125,473</td>
+<td style="text-align: left;"><strong>4. AR Turnover</strong></td>
+<td style="text-align: left;"><code>Net Credit Sales ÷ Avg Net AR</code></td>
+<td style="text-align: left;"><code>DSO = 365 ÷ Turn</code></td>
 </tr>
 <tr>
-<td>EPS basic / diluted (RMB)</td>
-<td>9.61 / 9.58</td>
-<td>2.36 / 2.35</td>
+<td style="text-align: left;"><strong>5. Inv Turnover</strong></td>
+<td style="text-align: left;"><code>COGS ÷ Avg Inv</code></td>
+<td style="text-align: left;"><span class="warn">⚠</span> <strong>COGS</strong>; <code>Days = 365 ÷ Turn</code></td>
 </tr>
 <tr>
-<td>CA / CL</td>
-<td>24,914,643 / 7,168,161</td>
-<td>12,236,081 / 3,370,028</td>
+<td style="text-align: left;"><strong>6. Asset Turn</strong></td>
+<td style="text-align: left;"><code>Net Sales ÷ Avg Total Assets</code></td>
+<td style="text-align: left;"><code>ROA = PM × Asset Turn</code></td>
 </tr>
 <tr>
-<td>Total assets / liabilities</td>
-<td>32,101,354 / 9,448,987</td>
-<td>14,870,672 / 3,986,033</td>
+<td style="text-align: left;"><strong>7. Profit Margin</strong></td>
+<td style="text-align: left;"><code>NI ÷ Net Sales</code></td>
+<td style="text-align: left;">NI per $1 sales</td>
 </tr>
 <tr>
-<td>OCF / capex / dividends</td>
-<td>10,865,152 / 1,171,537 / 1,083,288</td>
-<td>4,954,220 / 516,690 / 378,015</td>
+<td style="text-align: left;"><strong>8. ROA</strong></td>
+<td style="text-align: left;"><code>NI ÷ Avg Total Assets</code></td>
+<td style="text-align: left;">Overall asset return</td>
 </tr>
 <tr>
-<td>EBITDA (op profit + D&amp;A)</td>
-<td>18,008,439</td>
-<td>5,017,095</td>
+<td style="text-align: left;"><strong>9. ROE</strong></td>
+<td style="text-align: left;"><code>(NI − Pref Div) ÷ Avg Ord Eq</code></td>
+<td style="text-align: left;"><span class="warn">⚠</span> Deduct Pref Div &amp; Eq</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>10. EPS</strong></td>
+<td style="text-align: left;"><code>(NI − Pref Div) ÷ Wtd-Avg Ord</code></td>
+<td style="text-align: left;">Per ordinary share</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>11. P/E</strong></td>
+<td style="text-align: left;"><code>Market Price ÷ EPS</code></td>
+<td style="text-align: left;">Growth multiple</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>12. Payout</strong></td>
+<td style="text-align: left;"><code>Cash Div ÷ NI</code> <em>(Ord: <code>÷ (NI−Pref)</code>)</em></td>
+<td style="text-align: left;"><span class="warn">⚠</span> <strong>Cash</strong> div only</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>13. Debt/Assets</strong></td>
+<td style="text-align: left;"><code>Total Liab ÷ Total Assets</code></td>
+<td style="text-align: left;"><code>D/E = Liab ÷ Eq</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>14. TIE</strong></td>
+<td style="text-align: left;"><code>(NI + Int Exp + Tax Exp) ÷ Int</code></td>
+<td style="text-align: left;"><span class="warn">⚠</span> Add <strong>Int + Tax</strong> (EBIT)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>15. Cash Debt</strong></td>
+<td style="text-align: left;"><code>OCF ÷ Avg Total Liab</code></td>
+<td style="text-align: left;">Cash LT solvency</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>16. BVPS</strong></td>
+<td style="text-align: left;"><code>Ord Equity ÷ End Out Ord Sh</code></td>
+<td style="text-align: left;"><span class="warn">⚠</span> <strong>Ending</strong>; <code>Out=Iss−Treas</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>17. FCF</strong></td>
+<td style="text-align: left;"><code>OCF − CapEx − Cash Div</code></td>
+<td style="text-align: left;">Discretionary cash ($)</td>
+</tr>
+</tbody>
+</table>
+<h2 style="color:#0891b2"><span class="code" style="background:#0891b2">7B</span>Math Shortcut &amp; Transaction Impact Matrix</h2>
+<ul>
+<li><strong>Same <code>±X</code> to Num &amp; Denom</strong>: Ratio <code>&gt;1</code>: <code>−X</code> → ↑, <code>+X</code> → ↓. Ratio <code>&lt;1</code>: <code>+X</code> → ↑, <code>−X</code> → ↓. (Assume CR&gt;1, QR&gt;1, NI&gt;0):</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Event</th>
+<th style="text-align: center;">CR</th>
+<th style="text-align: center;">QR</th>
+<th style="text-align: center;">D/A</th>
+<th style="text-align: center;">ROA/ROE</th>
+<th style="text-align: center;">BVPS</th>
+<th style="text-align: left;">Turnover</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Write-off AR (Allow)</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: left;">AR: — <span class="warn">⚠</span></td>
+</tr>
+<tr>
+<td style="text-align: left;">Bad debt expense</td>
+<td style="text-align: center;">↓</td>
+<td style="text-align: center;">↓</td>
+<td style="text-align: center;">↑</td>
+<td style="text-align: center;">↓</td>
+<td style="text-align: center;">↓</td>
+<td style="text-align: left;">AR: ↑</td>
+</tr>
+<tr>
+<td style="text-align: left;">LCNRV write-down</td>
+<td style="text-align: center;">↓</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">↑</td>
+<td style="text-align: center;">↓</td>
+<td style="text-align: center;">↓</td>
+<td style="text-align: left;">Inv: ↑ <span class="warn">⚠</span> QR—</td>
+</tr>
+<tr>
+<td style="text-align: left;">Buy Inv on account</td>
+<td style="text-align: center;">↓</td>
+<td style="text-align: center;">↓</td>
+<td style="text-align: center;">↑</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: left;">Inv: ↓</td>
+</tr>
+<tr>
+<td style="text-align: left;">Capitalize vs Exp</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">↓</td>
+<td style="text-align: center;">↑(Y1)</td>
+<td style="text-align: center;">↑</td>
+<td style="text-align: left;">Asset: ↓</td>
+</tr>
+<tr>
+<td style="text-align: left;">PPE/GW Impairment</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">↑</td>
+<td style="text-align: center;">↓</td>
+<td style="text-align: center;">↓</td>
+<td style="text-align: left;">Asset: ↑</td>
+</tr>
+<tr>
+<td style="text-align: left;">PPE Up Reval (OCI)</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">↓</td>
+<td style="text-align: center;">↓</td>
+<td style="text-align: center;">↑</td>
+<td style="text-align: left;">Asset: ↓</td>
+</tr>
+<tr>
+<td style="text-align: left;">Pay AP with cash</td>
+<td style="text-align: center;">↑</td>
+<td style="text-align: center;">↑</td>
+<td style="text-align: center;">↓</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: left;">Asset: ↑</td>
+</tr>
+<tr>
+<td style="text-align: left;">Issue LT Bonds</td>
+<td style="text-align: center;">↑</td>
+<td style="text-align: center;">↑</td>
+<td style="text-align: center;">↑</td>
+<td style="text-align: center;">↓ROA</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: left;">Asset: ↓</td>
+</tr>
+<tr>
+<td style="text-align: left;">Declare Cash Div</td>
+<td style="text-align: center;">↓</td>
+<td style="text-align: center;">↓</td>
+<td style="text-align: center;">↑</td>
+<td style="text-align: center;">↑ROE</td>
+<td style="text-align: center;">↓</td>
+<td style="text-align: left;">Pay: CR↑, D/A↓</td>
+</tr>
+<tr>
+<td style="text-align: left;">Share Dividend</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">↓</td>
+<td style="text-align: left;">Eq—; Shares↑</td>
+</tr>
+<tr>
+<td style="text-align: left;">Share Buyback</td>
+<td style="text-align: center;">↓</td>
+<td style="text-align: center;">↓</td>
+<td style="text-align: center;">↑</td>
+<td style="text-align: center;">↑</td>
+<td style="text-align: center;">↑if P&lt;BV</td>
+<td style="text-align: left;">↓if P&gt;BV</td>
+</tr>
+</tbody>
+</table>
+<h2 style="color:#0891b2"><span class="code" style="background:#0891b2">7C</span>Week 12 Canvas Cases (Section B Critiques)</h2>
+<ul>
+<li><strong>DragonTech (ROE 24.2% vs ROA 8.8%)</strong>: Boosted by <strong>leverage</strong> (D/E 2.0×, TIE 3.8×) + <strong>$300M buyback</strong> → higher risk ≠ better ops.</li>
+<li><strong>Harbor (Payout 30%→70%)</strong>: Red flags = CapEx↓ ($280M→$50M) + LT Debt↑ ($500M→$900M). Check OCF, FCF, expansion, debt maturity.</li>
+<li><strong>Pearl (BVPS $2→$3, Mkt $3.60→$3.10)</strong>: Buyback boosted BVPS while wealth fell. <strong>4 Limits</strong>: Historical cost, missing intangibles, buyback distortion, ignores future CFs.</li>
+</ul>
+<h2 style="color:#0891b2"><span class="code" style="background:#0891b2">7D</span>Section B Phrases &amp; IFRS Kill-List</h2>
+<ul>
+<li><strong>RAC Answer Structure</strong>: (1) <strong>Rule</strong> (cite IAS/IFRS + exact criteria), (2) <strong>Apply</strong> (quote $ &amp; %), (3) <strong>Conclude</strong> (Agree/Disagree + earnings quality impact).</li>
+<li><strong>IFRS vs US GAAP Exam Traps</strong>:<ul>
+<li><strong>LIFO</strong>: PROHIBITED (IAS 2).</li>
+<li><strong>LCNRV Reversal</strong>: REQUIRED up to orig cost (IAS 2).</li>
+<li><strong>PPE Revaluation</strong>: Permitted by class; OCI up, P&amp;L down (IAS 16).</li>
+<li><strong>Impairment</strong>: 1-step <code>CA vs max(FVLCD, VIU)</code>; reversal permitted EXCEPT <strong>Goodwill NEVER reversed</strong> (IAS 36).</li>
+<li><strong>Development Costs</strong>: Capitalize if <strong>ALL 6 criteria</strong> met (IAS 38); Research ALWAYS expense.</li>
+<li><strong>Provisions</strong>: <code>Probable</code> = <strong>&gt;50%</strong> (IAS 37); single = most likely, population = expected value.</li>
+<li><strong>Share Dividends</strong>: At <strong>PAR VALUE</strong> (not FV).</li>
+<li><strong>Bank Overdrafts</strong>: Current Liability unless repayable on demand + integral cash management.</li>
+<li><strong>Refinancing (IAS 1)</strong>: Right to defer ≥12m must exist <strong>AT SFP date</strong>.</li>
+</ul>
+</li>
+</ul>
+<h2 style="color:#0891b2"><span class="code" style="background:#0891b2">7E</span>Quick PVIF / PVIFA Reference</h2>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">n</th>
+<th style="text-align: left;">5% PVIF/A</th>
+<th style="text-align: left;">6% PVIF/A</th>
+<th style="text-align: left;">8% PVIF/A</th>
+<th style="text-align: left;">10% PVIF/A</th>
+<th style="text-align: left;">12% PVIF/A</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">1</td>
+<td style="text-align: left;">.9524/.9524</td>
+<td style="text-align: left;">.9434/.9434</td>
+<td style="text-align: left;">.9259/.9259</td>
+<td style="text-align: left;">.9091/.9091</td>
+<td style="text-align: left;">.8929/.8929</td>
+</tr>
+<tr>
+<td style="text-align: center;">2</td>
+<td style="text-align: left;">.9070/1.8594</td>
+<td style="text-align: left;">.8900/1.8334</td>
+<td style="text-align: left;">.8573/1.7833</td>
+<td style="text-align: left;">.8264/1.7355</td>
+<td style="text-align: left;">.7972/1.6901</td>
+</tr>
+<tr>
+<td style="text-align: center;">3</td>
+<td style="text-align: left;">.8638/2.7232</td>
+<td style="text-align: left;">.8396/2.6730</td>
+<td style="text-align: left;">.7938/2.5771</td>
+<td style="text-align: left;">.7513/2.4869</td>
+<td style="text-align: left;">.7118/2.4018</td>
+</tr>
+<tr>
+<td style="text-align: center;">4</td>
+<td style="text-align: left;">.8227/3.5460</td>
+<td style="text-align: left;">.7921/3.4651</td>
+<td style="text-align: left;">.7350/3.3121</td>
+<td style="text-align: left;">.6830/3.1699</td>
+<td style="text-align: left;">.6355/3.0373</td>
+</tr>
+<tr>
+<td style="text-align: center;">5</td>
+<td style="text-align: left;">.7835/4.3295</td>
+<td style="text-align: left;">.7473/4.2124</td>
+<td style="text-align: left;">.6806/3.9927</td>
+<td style="text-align: left;">.6209/3.7908</td>
+<td style="text-align: left;">.5674/3.6048</td>
 </tr>
 </tbody>
 </table>
 <ul>
-<li>Current 3.48 (3.63) · quick 2.53 (3.00) · D/E 0.42 (0.37) · D/A 29.4% (26.8%) · ROA 55.4% (26.6%) · ROE 77.5% (33.9%)</li>
-<li>FCF 8,610,327 (4,059,515) · <strong>QoE 0.60 (0.99)</strong> · <strong>accruals 18.7% (−6.0%)</strong> → earnings quality ↓ (inventory +3.9bn, tax paid 4.1bn)</li>
-<li><span class="warn">⚠</span> EQ xlsx version: FCF = OCF + investing CF (no dividend deduction) → follow the question's definition</li>
-</ul>
-<div class="topic" style="background:#475467">Exam answer bank</div>
-<h2 style="color:#475467"><span class="code" style="background:#475467">X1</span>Section B phrases (Point → Explain → Apply)</h2>
-<ul>
-<li><strong>IFRS adoption (GFL case)</strong>: "Subsidiaries use different local GAAPs (inventory at historical vs current cost; revenue on shipment vs delivery; different depreciation), so consolidated figures are inconsistent and not comparable; investors cannot rely on them, perceived risk and the <strong>cost of capital</strong> rise. Adopting IFRS group-wide aligns revenue recognition, inventory valuation and depreciation, enhancing <strong>transparency and comparability</strong>, building investor confidence and easing cross-border listing/financing."</li>
-<li><strong>Revenue timing</strong>: "Revenue is recognised when (or as) a performance obligation is satisfied by transferring <strong>control</strong> of the good/service to the customer — not when cash is received or the contract is signed."</li>
-<li><strong>Unearned revenue</strong>: "A liability (contract liability): consideration received but a present obligation to transfer goods/services remains; it becomes revenue when the obligation is satisfied."</li>
-<li><strong>Discontinued ops</strong>: "Reported separately after income from continuing operations, <strong>net of tax</strong>, with per-share amounts, so users can predict future earnings from continuing operations."</li>
-<li><strong>Changes</strong>: "Principle → retrospective, cumulative effect to opening RE (comparability); estimate → prospective, current &amp; future periods; error → prior period adjustment to opening RE, net of tax, comparatives restated."</li>
-<li><strong>QoE</strong>: "Lower quality of income ratio / higher accruals ratio → more of earnings from accruals rather than cash → lower earnings quality; investigate receivables collection, inventory build-up, supplier credit terms."</li>
-<li><strong>SFP limits</strong>: "Mostly historical cost, not current value; relies on judgements and estimates; omits items of value (internally generated goodwill, brands, IPs)."</li>
-<li><strong>Why SCF</strong>: "Shows cash receipts and payments — sources, uses and the change in cash; assesses liquidity, financial flexibility and ability to pay debts and dividends; net income ≠ cash."</li>
-<li><strong>IFRS 18 benefits</strong>: "Defined categories + required subtotals (operating profit; profit before financing and income taxes) make operating profit comparable; separate core results from investing returns and financing costs; MPMs disclosed in one audited note; interest/dividend cash flows classified consistently."</li>
-<li><strong>Qualitative characteristics</strong>: name it → define it → apply to the facts (e.g. "omitting the lawsuit breaches completeness → not a faithful representation").</li>
-</ul>
-<h2 style="color:#475467"><span class="code" style="background:#475467">X2</span>MC traps</h2>
-<ul>
-<li>Right to payment ≠ cash received · allocate by relative <strong>SSP</strong> (not list price, not residual)</li>
-<li><strong>Net of tax</strong>: discontinued ops, prior period adjustments, OCI, cumulative effect · not unusual items (pre-tax, continuing)</li>
-<li>Dividends: not expense, not OCI, not in CI; close straight to RE; SCF financing</li>
-<li>Cumulative preference dividends deducted even if undeclared · non-cumulative only if declared</li>
-<li>Share split / share dividend → retroactive; issue / buy-back → time-weighted</li>
-<li>Ending inventory overstated → NI overstated; next year reverses; RE correct after 2 yrs</li>
-<li>Useful life, residual value, depreciation method = <strong>estimate</strong> (prospective)</li>
-<li>Collect a loan you made = investing; repay a loan you took = financing; a gain is not a cash flow (proceeds → investing)</li>
-<li>Term deposits &gt; 3 months &amp; restricted cash ≠ cash equivalents · DTA/DTL non-current</li>
-<li>Quick ratio excludes inventory &amp; prepaid · TIE adds back interest + tax · averages for turnover &amp; returns</li>
-<li>IFRS 18: periods <strong>beginning</strong> on/after 1 Jan 2027 · net profit &amp; EPS unchanged · share of associates/JVs → investing · PPE disposal gain → operating · lease interest → financing</li>
+<li><code>PVIF = 1÷(1+i)^n</code> · <code>PVIFA = [1−PVIF]÷i</code> · Semiannual: <code>i÷2, n×2</code>.</li>
 </ul></div></body></html>

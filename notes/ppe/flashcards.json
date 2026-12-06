@@ -1,0 +1,352 @@
+[
+  {
+    "id": "ppe-f001",
+    "front": "What are the 4 defining characteristics of Property, Plant, and Equipment (PPE)?",
+    "back": "1) Durable and illiquid; 2) Used in operations (not held for resale); 3) Long-term and usually depreciable (except freehold land); 4) Possess physical substance.",
+    "tags": ["definition", "list"],
+    "star": 2
+  },
+  {
+    "id": "ppe-f002",
+    "front": "Which component of PPE is NOT depreciated under IAS 16?",
+    "back": "Freehold land (land with an indefinite useful life) is not depreciated. Buildings, plant, equipment, and finite-life land improvements are depreciated.",
+    "tags": ["classification"],
+    "star": 3
+  },
+  {
+    "id": "ppe-f003",
+    "front": "Initial cost of PPE under IAS 16: how are non-refundable taxes and trade discounts treated?",
+    "back": "Non-refundable purchase taxes and import duties are ADDED to PPE cost; trade discounts and rebates are DEDUCTED from PPE cost. Refundable VAT/GST is excluded.",
+    "tags": ["classification", "trap"],
+    "star": 3
+  },
+  {
+    "id": "ppe-f004",
+    "front": "How is the cost of demolishing an old building on newly acquired land (net of scrap proceeds) accounted for?",
+    "back": "Capitalized to the cost of Land (not Building, and not expensed), because clearing the site is necessary to prepare the land for its intended use.",
+    "tags": ["classification", "trap"],
+    "star": 3
+  },
+  {
+    "id": "ppe-f005",
+    "front": "How should limited-life land improvements (e.g., fences, parking lots, driveways, lighting) be classified?",
+    "back": "Record in a separate 'Land Improvements' account and depreciate over their limited useful lives—do NOT include in Land.",
+    "tags": ["classification", "trap"],
+    "star": 3
+  },
+  {
+    "id": "ppe-f006",
+    "front": "Which costs are included in the cost of a self-constructed asset under IAS 16?",
+    "back": "Direct materials, direct labor, a pro-rata share of manufacturing overhead allocated to construction, and qualifying IAS 23 borrowing costs. Abnormal waste and internal profit are excluded.",
+    "tags": ["classification", "concept"],
+    "star": 2
+  },
+  {
+    "id": "ppe-f007",
+    "front": "How are staff training costs and post-installation insurance on new equipment treated?",
+    "back": "Expensed as incurred. Only costs necessary to bring the asset to the location and condition for its intended use (e.g., transit insurance, installation, testing) are capitalized.",
+    "tags": ["classification", "trap"],
+    "star": 3
+  },
+  {
+    "id": "ppe-f008",
+    "front": "What is a 'qualifying asset' under IAS 23 Borrowing Costs?",
+    "back": "An asset that necessarily takes a substantial period of time to get ready for its intended use or sale (e.g., self-constructed buildings or discrete assets constructed for sale/lease).",
+    "tags": ["definition"],
+    "star": 3
+  },
+  {
+    "id": "ppe-f009",
+    "front": "Under IAS 23, what THREE conditions must ALL be met for borrowing cost capitalization to begin?",
+    "back": "1) Expenditures for the asset are being incurred; 2) Activities necessary to prepare the asset for its intended use or sale are in progress; 3) Borrowing costs are being incurred.",
+    "tags": ["list", "concept"],
+    "star": 3
+  },
+  {
+    "id": "ppe-f010",
+    "front": "When does borrowing cost capitalization END (and when is it SUSPENDED) under IAS 23?",
+    "back": "Capitalization ends when the asset is substantially complete and ready for its intended use or sale (even if not yet occupied). It is suspended during extended periods of interrupted active development.",
+    "tags": ["concept", "trap"],
+    "star": 3
+  },
+  {
+    "id": "ppe-f011",
+    "front": "Under IAS 23, what is the formula for capitalized borrowing costs on a SPECIFIC borrowing?",
+    "back": "Actual borrowing costs incurred on the specific loan MINUS any temporary investment income earned on idle funds from that specific borrowing. Do NOT multiply by WAAE.",
+    "tags": ["formula", "trap"],
+    "star": 3
+  },
+  {
+    "id": "ppe-f012",
+    "front": "Under IAS 23, what is the formula for capitalized borrowing costs on GENERAL borrowings?",
+    "back": "Weighted-Average Accumulated Expenditures (WAAE) funded by general debt × Capitalization Rate, capped at actual general borrowing costs incurred during the period.",
+    "tags": ["formula"],
+    "star": 3
+  },
+  {
+    "id": "ppe-f013",
+    "front": "How is the Capitalization Rate computed for general borrowings under IAS 23?",
+    "back": "Capitalization Rate = Total Actual Interest on General Borrowings ÷ Total Principal of General Borrowings (weighted-average borrowing rate of all general debt outstanding).",
+    "tags": ["formula"],
+    "star": 3
+  },
+  {
+    "id": "ppe-f014",
+    "front": "Under IAS 23, how are expenditures allocated when BOTH specific and general borrowings finance a project?",
+    "back": "Allocate expenditures chronologically to the specific borrowing first until the specific borrowing principal is fully used; allocate only the remaining expenditures to general borrowings to compute general WAAE.",
+    "tags": ["concept", "trap"],
+    "star": 3
+  },
+  {
+    "id": "ppe-f015",
+    "front": "How is temporary investment income on idle SPECIFIC borrowing funds recorded under IAS 23?",
+    "back": "Dr Cash / Cr Buildings (Capitalized Borrowing Cost). It directly reduces the capitalized borrowing cost of the qualifying asset rather than being reported as P&L investment income.",
+    "tags": ["journal-entry", "trap"],
+    "star": 3
+  },
+  {
+    "id": "ppe-f016",
+    "front": "In IAS 23, what is the ceiling constraint on total capitalized borrowing costs?",
+    "back": "Capitalized borrowing costs cannot exceed actual borrowing costs incurred during the period (Lower of actual interest incurred or avoidable interest).",
+    "tags": ["concept"],
+    "star": 3
+  },
+  {
+    "id": "ppe-f017",
+    "front": "How are cash discounts for prompt payment treated when acquiring PPE?",
+    "back": "Discounts taken are treated as a reduction in the purchase price (cost) of the asset, not as miscellaneous or interest income.",
+    "tags": ["classification"],
+    "star": 2
+  },
+  {
+    "id": "ppe-f018",
+    "front": "How is PPE measured when purchased using a long-term zero-interest-bearing note (deferred-payment contract)?",
+    "back": "Measured at the Present Value (PV) of the future cash payments discounted at the prevailing market interest rate. Subsequent interest is recognized using the effective-interest method.",
+    "tags": ["concept", "formula"],
+    "star": 3
+  },
+  {
+    "id": "ppe-f019",
+    "front": "Journal entry at purchase and Year 1 end for a $100,000 5-year zero-interest note ($20,000/yr, 10% market rate, PV = $75,816):",
+    "back": "Purchase: Dr Equipment 75,816 / Cr Notes Payable 75,816. Year 1: Dr Interest Expense 7,582 (10% × 75,816), Dr Notes Payable 12,418 / Cr Cash 20,000.",
+    "tags": ["journal-entry", "example"],
+    "star": 3
+  },
+  {
+    "id": "ppe-f020",
+    "front": "How is PPE valued when acquired by issuing ordinary shares?",
+    "back": "Valued at the market price (fair value) of the shares issued (if actively traded), which measures the current cash equivalent price. Credit Share Capital at par and Share Premium for the excess.",
+    "tags": ["concept", "journal-entry"],
+    "star": 2
+  },
+  {
+    "id": "ppe-f021",
+    "front": "How is the total purchase price allocated in a lump-sum (basket) purchase of multiple PPE items?",
+    "back": "Allocate the total lump-sum price to each asset based on its relative fair value: Total Price × (Fair Value of Asset i ÷ Sum of All Fair Values).",
+    "tags": ["formula"],
+    "star": 2
+  },
+  {
+    "id": "ppe-f022",
+    "front": "When does a non-monetary asset exchange have 'commercial substance' under IAS 16?",
+    "back": "When the entity's future cash flows (risk, timing, or amount) are expected to change significantly as a result of the exchange.",
+    "tags": ["definition"],
+    "star": 3
+  },
+  {
+    "id": "ppe-f023",
+    "front": "Non-monetary exchange WITH commercial substance: how are new asset cost and gain/loss determined?",
+    "back": "New asset = Fair Value of asset given up + Cash paid (or − Cash received). Recognize ALL gains and losses immediately in P&L (FV given up − Carrying amount given up).",
+    "tags": ["formula", "concept"],
+    "star": 3
+  },
+  {
+    "id": "ppe-f024",
+    "front": "Non-monetary exchange LACKING commercial substance: how are new asset cost and gain/loss determined?",
+    "back": "New asset = Carrying Amount of asset given up + Cash paid (or − Cash received). NO gain or loss is recognized.",
+    "tags": ["formula", "trap"],
+    "star": 3
+  },
+  {
+    "id": "ppe-f025",
+    "front": "Under IAS 20, must government grants be accounted for using the Capital Approach or the Income Approach?",
+    "back": "The Income Approach. Grants must be recognized in profit or loss on a systematic basis matching the related costs they are intended to compensate (never credited directly to equity).",
+    "tags": ["concept"],
+    "star": 3
+  },
+  {
+    "id": "ppe-f026",
+    "front": "What are the TWO permitted methods for asset-related government grants under IAS 20?",
+    "back": "1) Credit Deferred Grant Revenue (liability) and amortize to Grant Revenue over useful life; 2) Deduct the grant from the asset's carrying amount (lower depreciation expense). Both yield identical Net Income.",
+    "tags": ["list", "concept"],
+    "star": 3
+  },
+  {
+    "id": "ppe-f027",
+    "front": "How do the two IAS 20 grant methods differ in their effect on the Statement of Financial Position and ratios?",
+    "back": "Deferred Grant Revenue results in higher Total Assets and higher Total Liabilities (and lower Asset Turnover), while Deducting from Asset Cost results in lower Assets and lower Liabilities. Net Income is identical.",
+    "tags": ["trap", "classification"],
+    "star": 3
+  },
+  {
+    "id": "ppe-f028",
+    "front": "How should subsequent costs for improvements/replacements vs ordinary repairs be accounted for?",
+    "back": "Improvements/replacements: capitalize new cost and derecognize the carrying amount of the replaced part. Ordinary repairs & maintenance: expense as incurred.",
+    "tags": ["classification"],
+    "star": 2
+  },
+  {
+    "id": "ppe-f029",
+    "front": "What is the accounting definition of Depreciation (and is it a valuation process)?",
+    "back": "The systematic and rational allocation of a tangible asset's cost to expense over the periods expected to benefit from its use. It is a cost allocation process, NOT a valuation process.",
+    "tags": ["definition", "trap"],
+    "star": 3
+  },
+  {
+    "id": "ppe-f030",
+    "front": "Match the cost allocation term to the asset type: PPE, Intangibles, Mineral Resources.",
+    "back": "Fixed assets (PPE) → Depreciation; Intangible assets → Amortization; Mineral resources → Depletion.",
+    "tags": ["list"],
+    "star": 2
+  },
+  {
+    "id": "ppe-f031",
+    "front": "What is the formula for Straight-Line and Units-of-Production (Activity) depreciation?",
+    "back": "Straight-line = (Cost − Residual Value) ÷ Useful Life. Activity = [(Cost − Residual Value) ÷ Total Estimated Units] × Units Used in Period.",
+    "tags": ["formula"],
+    "star": 2
+  },
+  {
+    "id": "ppe-f032",
+    "front": "What is the formula and key trap for Double-Declining Balance (DDB) depreciation?",
+    "back": "DDB = Beginning Book Value × (2 ÷ Useful Life). Trap: Do NOT subtract residual value from the base, but NEVER depreciate book value below residual value.",
+    "tags": ["formula", "trap"],
+    "star": 3
+  },
+  {
+    "id": "ppe-f033",
+    "front": "What is Component Depreciation under IAS 16?",
+    "back": "IAS 16 requires each part of a PPE item with a cost significant in relation to the total cost to be depreciated separately over its own useful life (e.g., aircraft airframe, engine, interior).",
+    "tags": ["definition", "concept"],
+    "star": 3
+  },
+  {
+    "id": "ppe-f034",
+    "front": "How is a change in useful life, residual value, or depreciation method accounted for under IAS 8/16?",
+    "back": "Prospectively as a change in accounting estimate (current and future periods only; no retrospective restatement). Revised SL dep = (Carrying Amount − New Residual Value) ÷ Revised Remaining Life.",
+    "tags": ["formula", "concept"],
+    "star": 3
+  },
+  {
+    "id": "ppe-f035",
+    "front": "Under IAS 36, how is Recoverable Amount defined and when is an asset impaired?",
+    "back": "Recoverable Amount = Higher of (Fair Value Less Costs of Disposal [FVLCD], Value-in-Use [VIU]). An asset is impaired if Carrying Amount > Recoverable Amount; Impairment Loss = CA − Recoverable Amount.",
+    "tags": ["formula", "definition"],
+    "star": 3
+  },
+  {
+    "id": "ppe-f036",
+    "front": "What is Value-in-Use (VIU) under IAS 36?",
+    "back": "The present value of the estimated future net cash flows expected to be derived from the continuing use of an asset and from its ultimate disposal.",
+    "tags": ["definition"],
+    "star": 2
+  },
+  {
+    "id": "ppe-f037",
+    "front": "What is the journal entry to record an impairment loss on equipment and a subsequent reversal?",
+    "back": "Impairment: Dr Loss on Impairment / Cr Accumulated Depreciation—Equipment. Reversal: Dr Accumulated Depreciation—Equipment / Cr Recovery of Impairment Loss.",
+    "tags": ["journal-entry"],
+    "star": 3
+  },
+  {
+    "id": "ppe-f038",
+    "front": "How does accounting for Assets Held for Sale (IFRS 5) differ from Assets Held for Use (IAS 36)?",
+    "back": "Held for Sale: measured at Lower of Carrying Amount or FVLCD, and NO depreciation is taken. Held for Use: written down to Recoverable Amount (max of FVLCD, VIU) and depreciated on the new cost basis.",
+    "tags": ["classification", "trap"],
+    "star": 3
+  },
+  {
+    "id": "ppe-f039",
+    "front": "What is the CEILING rule for reversing an impairment loss on PPE under IAS 36?",
+    "back": "The reversed carrying amount cannot exceed the carrying amount that would have been determined (net of depreciation) had NO impairment loss been recognized in prior years. Goodwill impairment can NEVER be reversed.",
+    "tags": ["concept", "trap"],
+    "star": 3
+  },
+  {
+    "id": "ppe-f040",
+    "front": "How is an impairment loss allocated to a Cash-Generating Unit (CGU) under IAS 36?",
+    "back": "First reduce any Goodwill allocated to the CGU to zero; then allocate remaining loss pro-rata to other assets in the CGU based on carrying amount (no asset reduced below max of FVLCD, VIU, or zero).",
+    "tags": ["concept", "list"],
+    "star": 2
+  },
+  {
+    "id": "ppe-f041",
+    "front": "How are biological assets (e.g., timberlands) vs mineral resources accounted for?",
+    "back": "Biological assets use the Fair Value approach (IAS 41). Mineral resources (oil, gas, mining) are allocated via Depletion using the units-of-production method.",
+    "tags": ["classification"],
+    "star": 2
+  },
+  {
+    "id": "ppe-f042",
+    "front": "What is the Depletion formula and journal entry when mineral units are extracted?",
+    "back": "Depletion Rate = (Total Cost − Residual Value) ÷ Total Estimated Units. JE: Dr Inventory (e.g., Inventory—Silver) / Cr Accumulated Depletion. It enters COGS only when sold!",
+    "tags": ["formula", "journal-entry", "trap"],
+    "star": 3
+  },
+  {
+    "id": "ppe-f043",
+    "front": "Under the IAS 16 Revaluation Model, what is the 'class-by-class' rule?",
+    "back": "An entity may choose the revaluation model for one class of PPE (e.g., buildings) and cost model for another (e.g., equipment), but MUST revalue ALL assets within the selected class and keep values up to date.",
+    "tags": ["concept"],
+    "star": 3
+  },
+  {
+    "id": "ppe-f044",
+    "front": "Under IAS 16 Revaluation Model, where is an upward revaluation (FV > CA) recognized?",
+    "back": "Credited to Unrealized Gain on Revaluation (Revaluation Surplus) in OCI (Accumulated OCI in Equity)—unless it reverses a previous revaluation decrease recognized in P&L for the same asset (recognize in P&L first).",
+    "tags": ["concept", "classification"],
+    "star": 3
+  },
+  {
+    "id": "ppe-f045",
+    "front": "Under IAS 16 Revaluation Model, where is a downward revaluation (FV < CA) recognized?",
+    "back": "First offset any existing Revaluation Surplus (AOCI) for that specific asset until AOCI reaches zero; any remaining excess is recognized as a Loss in Profit or Loss. AOCI can NEVER be negative.",
+    "tags": ["concept", "trap"],
+    "star": 3
+  },
+  {
+    "id": "ppe-f046",
+    "front": "Elimination Method JE: Equipment (Cost $500k, Acc. Dep $100k, CA $400k) is revalued up to Fair Value $460k.",
+    "back": "Dr Accumulated Depreciation—Equipment 100,000 / Cr Equipment 40,000 / Cr Unrealized Gain on Revaluation (OCI) 60,000. Result: Equipment $460k, Acc. Dep $0, AOCI $60k.",
+    "tags": ["journal-entry", "example"],
+    "star": 3
+  },
+  {
+    "id": "ppe-f047",
+    "front": "Can Revaluation Surplus (AOCI) ever be recycled to Profit or Loss upon disposal of the revalued PPE?",
+    "back": "NO. Under IAS 16, Revaluation Surplus is never recycled through P&L; it may only be transferred directly to Retained Earnings (either annually for excess depreciation or in full upon disposal).",
+    "tags": ["trap", "concept"],
+    "star": 3
+  },
+  {
+    "id": "ppe-f048",
+    "front": "What are the 3 steps to record the disposal (sale) of a PPE item mid-year?",
+    "back": "1) Update depreciation to the disposal date; 2) Derecognize asset Cost (Cr) and total Accumulated Depreciation (Dr); 3) Record Cash received (Dr) and recognize Gain/Loss on Disposal in P&L (Proceeds − CA).",
+    "tags": ["list", "journal-entry"],
+    "star": 2
+  },
+  {
+    "id": "ppe-f049",
+    "front": "What is the formula for Asset Turnover and what does it measure?",
+    "back": "Asset Turnover = Net Sales ÷ Average Total Assets. It measures how efficiently a company uses its assets to generate sales (higher = more efficient).",
+    "tags": ["formula"],
+    "star": 2
+  },
+  {
+    "id": "ppe-f050",
+    "front": "How is Return on Assets (ROA) decomposed using Profit Margin and Asset Turnover?",
+    "back": "ROA = Net Income ÷ Average Total Assets = (Net Income ÷ Net Sales) × (Net Sales ÷ Average Total Assets) = Profit Margin on Sales × Asset Turnover.",
+    "tags": ["formula"],
+    "star": 2
+  }
+]

@@ -1,0 +1,482 @@
+[
+  {
+    "id": "ratios-q001",
+    "stem": "Under the Kieso framework (Week 3–4), which of the following ratios is classified as a Coverage ratio rather than a Profitability or Liquidity ratio?",
+    "options": [
+      "Current cash debt coverage",
+      "Book value per share",
+      "Payout ratio",
+      "Asset turnover"
+    ],
+    "answer": 1,
+    "explanation": "根據 Week 3–4 PPT #34–36 分類，Book value per share（以及 Debt to assets、Times interest earned、Cash debt coverage、Free cash flow）屬於 Coverage ratios（第 IV 類）。A 屬於 Liquidity，C 屬於 Profitability，D 屬於 Activity。",
+    "difficulty": 2,
+    "source": "W3-4 S34-36",
+    "tags": ["classification", "ratios"]
+  },
+  {
+    "id": "ratios-q002",
+    "stem": "Which of the following ratios should be computed using ENDING statement of financial position balances rather than AVERAGE balances in its denominator?",
+    "options": [
+      "Return on assets (ROA)",
+      "Inventory turnover",
+      "Cash debt coverage",
+      "Debt to assets ratio"
+    ],
+    "answer": 3,
+    "explanation": "根據 Flow vs. Stock 黃金法則，Debt to assets ratio = Total liabilities ÷ Total assets，分子分母都來自 Statement of Financial Position（Stock ÷ Stock），必須用 Ending balances。A、B、C 嘅分子都係期間流量（Net income、COGS、Operating cash flow），所以分母必須用 Average balances。",
+    "difficulty": 2,
+    "source": "W3-4 S34-36",
+    "tags": ["concept", "ratios"]
+  },
+  {
+    "id": "ratios-q003",
+    "stem": "Apex Ltd. reports the following year-end balances (in HK$'000): Cash $120; Short-term investments $80; Gross accounts receivable $240; Allowance for doubtful accounts $20; Inventory $300; Prepaid expenses $40; Total current liabilities $200. What is Apex's Quick (acid-test) ratio?",
+    "options": [
+      "2.10 times",
+      "2.20 times",
+      "3.60 times",
+      "3.80 times"
+    ],
+    "answer": 0,
+    "explanation": "Quick (acid-test) ratio = (Cash + Short-term investments + Net AR) ÷ Current liabilities = (120 + 80 + (240 − 20)) ÷ 200 = 420 ÷ 200 = 2.10 times。2.20 係忘記減 Allowance ($20)；3.60 係包埋 Inventory ($300)；3.80 係用晒全部 Current Assets（計咗 Current Ratio）。",
+    "difficulty": 2,
+    "source": "W3-4 S34",
+    "tags": ["liquidity", "calculation"]
+  },
+  {
+    "id": "ratios-q004",
+    "stem": "Harbour Corp. had 2026 net credit sales of $1,800,000 and cash sales of $400,000. Net accounts receivable were $180,000 at the beginning of 2026 and $220,000 at the end of 2026. What are Harbour's accounts receivable turnover and average collection period (using 365 days)?",
+    "options": [
+      "8.18 times and 44.6 days",
+      "9.00 times and 40.6 days",
+      "10.00 times and 36.5 days",
+      "11.00 times and 33.2 days"
+    ],
+    "answer": 1,
+    "explanation": "Average net AR = (180,000 + 220,000) ÷ 2 = $200,000。Accounts receivable turnover = Net credit sales ÷ Average net AR = 1,800,000 ÷ 200,000 = 9.00 times。Average collection period = 365 ÷ 9.00 = 40.6 days。A 錯誤用咗 Ending AR ($220,000)；D 錯誤包埋 Cash sales ($2,200,000 ÷ 200,000)。",
+    "difficulty": 2,
+    "source": "W3-4 S34, Ch 6",
+    "tags": ["activity", "calculation"]
+  },
+  {
+    "id": "ratios-q005",
+    "stem": "Starlight Retail reports 2026 net sales of $2,400,000, cost of goods sold of $1,500,000, beginning inventory of $220,000, and ending inventory of $280,000. What are Starlight's inventory turnover and average days to sell inventory (using 365 days)?",
+    "options": [
+      "5.36 times and 68.1 days",
+      "9.60 times and 38.0 days",
+      "6.00 times and 60.8 days",
+      "8.57 times and 42.6 days"
+    ],
+    "answer": 2,
+    "explanation": "Average inventory = (220,000 + 280,000) ÷ 2 = $250,000。Inventory turnover = COGS ÷ Average inventory = 1,500,000 ÷ 250,000 = 6.00 times；Average days to sell = 365 ÷ 6.00 = 60.8 days。A 錯用 Ending inventory；B 同 D 錯用 Net sales 做分子。",
+    "difficulty": 1,
+    "source": "W3-4 S34, Ch 8",
+    "tags": ["activity", "calculation"]
+  },
+  {
+    "id": "ratios-q006",
+    "stem": "A company has a profit margin on sales of 8.0% and an asset turnover of 1.50 times. Based on the DuPont relationship, what is the company's return on assets (ROA)?",
+    "options": [
+      "5.33%",
+      "9.50%",
+      "18.75%",
+      "12.00%"
+    ],
+    "answer": 3,
+    "explanation": "根據 DuPont 分解：ROA = Profit margin on sales × Asset turnover = 8.0% × 1.50 = 12.00%。A 同 C 係錯誤相除，B 係錯誤相加。",
+    "difficulty": 1,
+    "source": "W3-4 S34-35",
+    "tags": ["profitability", "calculation"]
+  },
+  {
+    "id": "ratios-q007",
+    "stem": "Victory Holdings reported 2026 net income of $680,000 and declared preference dividends of $80,000. Total shareholders' equity was $3,400,000 at the beginning of 2026 and $3,800,000 at year-end. Preference share capital remained $600,000 throughout the year. What is Victory's return on ordinary share equity (ROE) for 2026?",
+    "options": [
+      "20.00%",
+      "18.89%",
+      "16.67%",
+      "18.75%"
+    ],
+    "answer": 0,
+    "explanation": "Numerator = Net income − Preference dividends = 680,000 − 80,000 = $600,000。Beginning ordinary equity = 3,400,000 − 600,000 = $2,800,000；Ending ordinary equity = 3,800,000 − 600,000 = $3,200,000；Average ordinary equity = $3,000,000。ROE = 600,000 ÷ 3,000,000 = 20.00%。B 錯在未減 Preference dividends 同 Preference equity；C 錯在分母用咗 Total equity ($3,600,000)；D 錯在用 Ending ordinary equity ($3,200,000)。",
+    "difficulty": 3,
+    "source": "W3-4 S35, W12 S41-42",
+    "tags": ["profitability", "calculation"]
+  },
+  {
+    "id": "ratios-q008",
+    "stem": "Jade Corporation had 2026 net income of $500,000. During 2026, it declared and paid $50,000 of preference cash dividends, $135,000 of ordinary cash dividends, and distributed a 10% ordinary share dividend with a par value of $90,000. Following IFRS presentation (Week 12), what is Jade's ordinary dividend payout ratio?",
+    "options": [
+      "27.0%",
+      "30.0%",
+      "37.0%",
+      "50.0%"
+    ],
+    "answer": 1,
+    "explanation": "根據 W12 S43，當有 Preference shares 時，Payout ratio = Cash dividends paid to ordinary shareholders ÷ (Net income − Preference dividends) = 135,000 ÷ (500,000 − 50,000) = 135,000 ÷ 450,000 = 30.0%。Share dividend ($90,000) 唔係現金股息，絕對唔計入 Payout ratio！A 忘記由分母減 Preference dividends (135/500)；C 用咗總現金股息除總盈利 (185/500)；D 錯包埋 Share dividend (225/450)。",
+    "difficulty": 3,
+    "source": "W12 S43",
+    "tags": ["profitability", "calculation"]
+  },
+  {
+    "id": "ratios-q009",
+    "stem": "Pacific Energy reports 2026 net income of $420,000, interest expense of $80,000, and income tax expense of $140,000. What is Pacific Energy's times interest earned (TIE) ratio?",
+    "options": [
+      "5.25 times",
+      "6.25 times",
+      "8.00 times",
+      "7.00 times"
+    ],
+    "answer": 2,
+    "explanation": "Times interest earned = (Net income + Interest expense + Income tax expense) ÷ Interest expense = (420,000 + 80,000 + 140,000) ÷ 80,000 = 640,000 ÷ 80,000 = 8.00 times。A 只用 NI ($420k)；B 漏加 Income tax expense ($500k)；D 漏加 Interest expense ($560k)。",
+    "difficulty": 2,
+    "source": "W3-4 S36",
+    "tags": ["coverage", "calculation"]
+  },
+  {
+    "id": "ratios-q010",
+    "stem": "At 31 December 2026, Meridian Ltd. reports total shareholders' equity of $2,600,000, which includes $400,000 of non-cumulative preference share capital. Meridian has 250,000 ordinary shares issued, of which 30,000 are held as treasury shares. What is Meridian's book value per share (BVPS)?",
+    "options": [
+      "$8.80",
+      "$10.40",
+      "$11.82",
+      "$10.00"
+    ],
+    "answer": 3,
+    "explanation": "Ordinary shareholders' equity = 2,600,000 − 400,000 = $2,200,000。Outstanding ordinary shares = Issued − Treasury = 250,000 − 30,000 = 220,000 shares。BVPS = 2,200,000 ÷ 220,000 = $10.00。A 忘記減 Treasury shares (2.2M ÷ 250k)；B 兩樣都冇減 (2.6M ÷ 250k)；C 忘記減 Preference equity (2.6M ÷ 220k)。",
+    "difficulty": 3,
+    "source": "W3-4 S36, W12 S44",
+    "tags": ["coverage", "calculation"]
+  },
+  {
+    "id": "ratios-q011",
+    "stem": "Orion Manufacturing reports 2026 net cash provided by operating activities of $950,000, capital expenditures of $420,000, cash dividends paid of $180,000, share dividends distributed of $100,000, and depreciation expense of $150,000. What is Orion's free cash flow (FCF)?",
+    "options": [
+      "$350,000",
+      "$250,000",
+      "$500,000",
+      "$530,000"
+    ],
+    "answer": 0,
+    "explanation": "Free cash flow = Net cash provided by operating activities − Capital expenditures − Cash dividends = 950,000 − 420,000 − 180,000 = $350,000。Share dividends ($100k) 唔涉及現金流出；Depreciation ($150k) 已經計入 Operating cash flow，唔需要再加返或扣除。",
+    "difficulty": 2,
+    "source": "W3-4 S36",
+    "tags": ["coverage", "calculation"]
+  },
+  {
+    "id": "ratios-q012",
+    "stem": "Kowloon Logistics reports 2026 net cash provided by operating activities of $600,000. Current liabilities were $350,000 (beginning) and $450,000 (ending). Total liabilities were $1,100,000 (beginning) and $1,300,000 (ending). What are the current cash debt coverage and cash debt coverage ratios, respectively?",
+    "options": [
+      "1.33 times and 0.46 times",
+      "1.50 times and 0.50 times",
+      "1.71 times and 0.55 times",
+      "0.50 times and 1.50 times"
+    ],
+    "answer": 1,
+    "explanation": "Current cash debt coverage = OCF ÷ Average CL = 600,000 ÷ [(350,000 + 450,000) ÷ 2] = 600,000 ÷ 400,000 = 1.50 times。Cash debt coverage = OCF ÷ Average total liabilities = 600,000 ÷ [(1,100,000 + 1,300,000) ÷ 2] = 600,000 ÷ 1,200,000 = 0.50 times。A 用咗期末數，C 用咗期初數，D 調轉咗兩個比率。",
+    "difficulty": 2,
+    "source": "W3-4 S34, S36",
+    "tags": ["liquidity", "coverage", "calculation"]
+  },
+  {
+    "id": "ratios-q013",
+    "stem": "A company using the allowance method writes off a $15,000 uncollectible customer account (Dr. Allowance for doubtful accounts, Cr. Accounts receivable). What is the immediate effect of this write-off on the company's Current Ratio and Accounts Receivable Turnover?",
+    "options": [
+      "Current Ratio decreases; AR Turnover increases",
+      "Current Ratio decreases; AR Turnover has no effect",
+      "Current Ratio has no effect; AR Turnover has no effect",
+      "Current Ratio has no effect; AR Turnover increases"
+    ],
+    "answer": 2,
+    "explanation": "在 Allowance method 下，Write-off 同時減少 Gross AR 同 contra-asset Allowance $15,000，所以 Net Accounts Receivable、Total Current Assets、Quick Assets 同 Net Income 全部完全唔變！因此 Current Ratio 同 AR Turnover 均係 No effect。呢個係 ACCT3030 頭號經典陷阱題。",
+    "difficulty": 3,
+    "source": "W5-6, W3-4 S34",
+    "tags": ["transaction-impact", "trap"]
+  },
+  {
+    "id": "ratios-q014",
+    "stem": "When a company records its year-end adjusting entry for estimated bad debts (Dr. Bad debt expense, Cr. Allowance for doubtful accounts), how are its Quick Ratio and Accounts Receivable Turnover affected?",
+    "options": [
+      "Quick Ratio has no effect; AR Turnover decreases",
+      "Quick Ratio decreases; AR Turnover decreases",
+      "Quick Ratio has no effect; AR Turnover increases",
+      "Quick Ratio decreases; AR Turnover increases"
+    ],
+    "answer": 3,
+    "explanation": "計提 Bad debt expense 會增加 Allowance，令 Net AR 下降 → Quick Assets 下降 → Quick Ratio 下降。同時，Net AR 分母變細而 Net credit sales 唔變 → AR Turnover 上升。",
+    "difficulty": 3,
+    "source": "W5-6, W3-4 S34",
+    "tags": ["transaction-impact", "trap"]
+  },
+  {
+    "id": "ratios-q015",
+    "stem": "A company collects $50,000 cash from a credit customer to settle an existing accounts receivable balance. Assuming the Current Ratio is 2.0 before collection, what is the effect on the Current Ratio and Quick Ratio?",
+    "options": [
+      "No effect on Current Ratio; no effect on Quick Ratio",
+      "Current Ratio increases; Quick Ratio increases",
+      "Current Ratio decreases; Quick Ratio increases",
+      "Current Ratio has no effect; Quick Ratio increases"
+    ],
+    "answer": 0,
+    "explanation": "收客現金（Dr. Cash, Cr. AR）令 Cash 增加 $50,000、AR 減少 $50,000。Cash 同 Net AR 兩者都同時屬於 Current Assets 同 Quick Assets，所以總額完全唔變，Current Ratio 同 Quick Ratio 均無影響。",
+    "difficulty": 2,
+    "source": "W5-6, W3-4 S34",
+    "tags": ["transaction-impact", "liquidity"]
+  },
+  {
+    "id": "ratios-q016",
+    "stem": "Under IAS 2, a company writes down its ending inventory by $80,000 from cost to net realizable value (LCNRV). What is the effect of this write-down on the Current Ratio, Quick Ratio, and Inventory Turnover?",
+    "options": [
+      "Current Ratio decreases; Quick Ratio decreases; Inventory Turnover increases",
+      "Current Ratio decreases; Quick Ratio has no effect; Inventory Turnover increases",
+      "Current Ratio decreases; Quick Ratio has no effect; Inventory Turnover decreases",
+      "Current Ratio has no effect; Quick Ratio has no effect; Inventory Turnover increases"
+    ],
+    "answer": 1,
+    "explanation": "LCNRV write-down 令 Inventory 減少（Current Assets 下降 → Current Ratio 跌），但 Inventory 本身唔喺 Quick Assets 入面，所以 Quick Ratio **No effect**！同時 write-down 令 Inventory 分母變細（且計入 COGS 令分子變大），所以 Inventory Turnover 上升。",
+    "difficulty": 3,
+    "source": "W6-7, W3-4 S34",
+    "tags": ["transaction-impact", "trap"]
+  },
+  {
+    "id": "ratios-q017",
+    "stem": "Before year-end, Zenith Co. has a Current Ratio of 1.50 and a Quick Ratio of 0.80. Just before 31 December, Zenith pays off $40,000 of Accounts Payable using cash. What happens to Zenith's Current Ratio and Quick Ratio?",
+    "options": [
+      "Both Current Ratio and Quick Ratio increase",
+      "Both Current Ratio and Quick Ratio decrease",
+      "Current Ratio increases; Quick Ratio decreases",
+      "Current Ratio decreases; Quick Ratio increases"
+    ],
+    "answer": 2,
+    "explanation": "用現金還 AP 令分子分母同減 $40,000。根據數學速判法則：原 Current Ratio = 1.50 > 1，同減同額後會**上升**（例：300/200 → 260/160 = 1.625）；原 Quick Ratio = 0.80 < 1，同減同額後會**下降**（例：160/200 → 120/160 = 0.75）！",
+    "difficulty": 3,
+    "source": "W3-4 S34, W11",
+    "tags": ["transaction-impact", "trap"]
+  },
+  {
+    "id": "ratios-q018",
+    "stem": "A company with a Current Ratio of 2.2 purchases $100,000 of merchandise inventory on credit (Dr. Inventory, Cr. Accounts payable). What is the immediate effect on its Current Ratio and Quick Ratio?",
+    "options": [
+      "Current Ratio increases; Quick Ratio decreases",
+      "Current Ratio has no effect; Quick Ratio decreases",
+      "Current Ratio increases; Quick Ratio has no effect",
+      "Both Current Ratio and Quick Ratio decrease"
+    ],
+    "answer": 3,
+    "explanation": "賖賬買存貨令 Current Assets 同 Current Liabilities 同增 $100,000；因為原 CR = 2.2 > 1，同加同額會令 Current Ratio **下降**。對於 Quick Ratio，分子（Cash + ST Inv + Net AR）唔包 Inventory 所以唔變，而分母 CL 上升，因此 Quick Ratio 亦必然**下降**。",
+    "difficulty": 2,
+    "source": "W3-4 S34, W6-7",
+    "tags": ["transaction-impact", "liquidity"]
+  },
+  {
+    "id": "ratios-q019",
+    "stem": "Company A properly capitalizes $500,000 of qualifying borrowing costs into a new factory building under IAS 23, whereas Company B expenses an identical $500,000 immediately. Compared to Company B in Year 1, Company A will report:",
+    "options": [
+      "Higher ROA, lower Debt-to-Assets ratio, and lower Asset Turnover",
+      "Higher ROA, higher Debt-to-Assets ratio, and higher Asset Turnover",
+      "Lower ROA, lower Debt-to-Assets ratio, and lower Asset Turnover",
+      "Higher Current Ratio, higher ROA, and lower Debt-to-Assets ratio"
+    ],
+    "answer": 0,
+    "explanation": "Capitalize 令 Year 1 Expense 較低 → Net Income 較高 → ROA 較高；Total Assets 較高（Non-current asset 升）→ Debt-to-Assets 較低，且 Asset Turnover (Sales ÷ Avg Total Assets) 較低。因為係 Non-current asset，對 Current Ratio 並無影響（排除 D）。",
+    "difficulty": 3,
+    "source": "W8-9, W3-4 S34-36",
+    "tags": ["transaction-impact", "concept"]
+  },
+  {
+    "id": "ratios-q020",
+    "stem": "Under IAS 16, Emerald Co. revalues its land upward by $1,000,000 at year-end, crediting Revaluation Surplus in Other Comprehensive Income (OCI). Assuming Emerald had no prior revaluation losses on this land, what is the immediate effect on Debt-to-Assets, ROA, and Book Value Per Share (BVPS)?",
+    "options": [
+      "Debt-to-Assets decreases; ROA increases; BVPS increases",
+      "Debt-to-Assets decreases; ROA decreases; BVPS increases",
+      "Debt-to-Assets increases; ROA decreases; BVPS has no effect",
+      "Debt-to-Assets decreases; ROA has no effect; BVPS increases"
+    ],
+    "answer": 1,
+    "explanation": "PPE 向上重估令 Total Assets 同 Equity (Revaluation Surplus in OCI) 同增 $1,000,000，所以 Debt-to-Assets 下降、BVPS 上升。最關鍵陷阱：Revaluation gain 入 OCI 而**唔入 Net Income**，所以 ROA 嘅分子唔變但分母（Average Total Assets）變大 → ROA **下降**！",
+    "difficulty": 3,
+    "source": "W8-9, W3-4 S35-36",
+    "tags": ["transaction-impact", "trap"]
+  },
+  {
+    "id": "ratios-q021",
+    "stem": "When a company recognizes a $2,000,000 impairment loss on goodwill under IAS 36, which of the following ratio effects occurs immediately?",
+    "options": [
+      "Current Ratio decreases and Debt-to-Assets increases",
+      "Quick Ratio decreases and ROA decreases",
+      "Current Ratio has no effect, Debt-to-Assets increases, and Asset Turnover increases",
+      "Current Ratio has no effect, Debt-to-Assets decreases, and BVPS decreases"
+    ],
+    "answer": 2,
+    "explanation": "Goodwill 係 Non-current intangible asset，減值唔影響 Current Assets 或 Quick Assets，所以 Current Ratio 同 Quick Ratio 均 No effect。Total Assets 跌（Liabilities 唔變）令 Debt-to-Assets 上升，且 Asset Turnover (Sales ÷ Avg Total Assets) 上升。",
+    "difficulty": 2,
+    "source": "W8-9, W10, W3-4 S34-36",
+    "tags": ["transaction-impact", "concept"]
+  },
+  {
+    "id": "ratios-q022",
+    "stem": "A company issues $5,000,000 of 10-year bonds at par for cash. Prior to the issuance, its Debt-to-Assets ratio was 0.40 and Current Ratio was 1.80. What is the immediate effect of the bond issuance?",
+    "options": [
+      "Current Ratio decreases; Debt-to-Assets increases",
+      "Current Ratio has no effect; Debt-to-Assets increases",
+      "Current Ratio increases; Debt-to-Assets decreases",
+      "Current Ratio increases; Debt-to-Assets increases"
+    ],
+    "answer": 3,
+    "explanation": "發行長期債券收現金（Dr. Cash, Cr. Bonds Payable）令 Cash（Current Asset）增加 $5M，但 Non-current liability 增加而 Current Liabilities 唔變 → Current Ratio **上升**。同時 Total Liabilities 同 Total Assets 同增 $5M；因為原 D/A = 0.40 < 1，同加同額會令 Debt-to-Assets **上升**。",
+    "difficulty": 2,
+    "source": "W11, W3-4 S34, S36",
+    "tags": ["transaction-impact", "coverage"]
+  },
+  {
+    "id": "ratios-q023",
+    "stem": "On 15 December 2026, a company's Board of Directors declares a cash dividend of $200,000 payable on 15 January 2027. What is the effect on the DATE OF DECLARATION on Current Ratio, Debt-to-Assets, and BVPS?",
+    "options": [
+      "Current Ratio decreases; Debt-to-Assets increases; BVPS decreases",
+      "Current Ratio has no effect; Debt-to-Assets has no effect; BVPS decreases",
+      "Current Ratio decreases; Debt-to-Assets has no effect; BVPS has no effect",
+      "Current Ratio increases; Debt-to-Assets increases; BVPS decreases"
+    ],
+    "answer": 0,
+    "explanation": "宣派現金股息當日（Date of declaration）分錄係 Dr. Retained Earnings, Cr. Dividends Payable。Current Liabilities 立即上升（Assets 唔變）→ Current Ratio 下降、Debt-to-Assets 上升；Ordinary Equity 下降（Shares 唔變）→ BVPS 下降。",
+    "difficulty": 2,
+    "source": "W12 S24, W3-4 S34-36",
+    "tags": ["transaction-impact", "equity"]
+  },
+  {
+    "id": "ratios-q024",
+    "stem": "Continuing from the previous scenario, when the company pays the previously declared $200,000 cash dividend on 15 January 2027 (assuming Current Ratio is 1.60 just before payment), what is the effect on the DATE OF PAYMENT?",
+    "options": [
+      "Current Ratio decreases; BVPS decreases",
+      "Current Ratio increases; Debt-to-Assets decreases; BVPS has no effect",
+      "Current Ratio has no effect; Debt-to-Assets decreases; BVPS has no effect",
+      "Current Ratio increases; Debt-to-Assets increases; BVPS decreases"
+    ],
+    "answer": 1,
+    "explanation": "派息當日分錄係 Dr. Dividends Payable, Cr. Cash。分子分母同減 $200k，因原 CR = 1.60 > 1，Current Ratio 會**上升**；Total Liabilities 同 Total Assets 同減 $200k（因 D/A < 1），Debt-to-Assets 會**下降**；Equity 早已喺宣派日扣除，派息日對 Equity 無影響，故 BVPS **No effect**。",
+    "difficulty": 3,
+    "source": "W12 S24, W3-4 S34-36",
+    "tags": ["transaction-impact", "trap"]
+  },
+  {
+    "id": "ratios-q025",
+    "stem": "A company declares and distributes a 20% ordinary share dividend. What is the effect of this share dividend on Total Shareholders' Equity, Debt-to-Assets ratio, and Book Value Per Share (BVPS)?",
+    "options": [
+      "Total Equity decreases; Debt-to-Assets increases; BVPS decreases",
+      "Total Equity has no effect; Debt-to-Assets has no effect; BVPS has no effect",
+      "Total Equity has no effect; Debt-to-Assets has no effect; BVPS decreases",
+      "Total Equity increases; Debt-to-Assets decreases; BVPS decreases"
+    ],
+    "answer": 2,
+    "explanation": "Share dividend（Dr. Retained Earnings, Cr. Share Capital—Ordinary）純屬 Equity 內部重分類，Assets、Liabilities 同 Total Equity 全部唔變，所以 Debt-to-Assets 無影響。但因為 Outstanding ordinary shares 增加咗 20%，每股分攤嘅賬面值（BVPS）必然**下降**。",
+    "difficulty": 2,
+    "source": "W12 S30, S44",
+    "tags": ["transaction-impact", "equity"]
+  },
+  {
+    "id": "ratios-q026",
+    "stem": "Prior to a share repurchase, Horizon Ltd. has ordinary shareholders' equity of $1,200,000 and 100,000 ordinary shares outstanding (BVPS = $12.00). Horizon then repurchases 20,000 of its own ordinary shares for cash at $15.00 per share. What is Horizon's new BVPS immediately after the buyback?",
+    "options": [
+      "$15.00 (increased)",
+      "$12.00 (unchanged)",
+      "$12.50 (increased)",
+      "$11.25 (decreased)"
+    ],
+    "answer": 3,
+    "explanation": "回購付出 $15 × 20,000 = $300,000（Dr. Treasury Shares, Cr. Cash）。新 Ordinary Equity = 1,200,000 − 300,000 = $900,000；新 Outstanding Shares = 100,000 − 20,000 = 80,000 股。新 BVPS = 900,000 ÷ 80,000 = $11.25（下降！）。規律：當回購價（$15）高於原 BVPS（$12），BVPS 會下跌；只有回購價低於原 BVPS 時，BVPS 先會上升。",
+    "difficulty": 3,
+    "source": "W12 S44, ROE/BVPS sol",
+    "tags": ["calculation", "transaction-impact", "trap"]
+  },
+  {
+    "id": "ratios-q027",
+    "stem": "In the DragonTech Holdings minicase, DragonTech reported an ROE of 24.2% compared to SafeWater Ltd.'s ROE of 18.0%, while DragonTech's ROA was only 8.8%. Why is DragonTech's higher ROE NOT necessarily evidence of superior operating performance?",
+    "options": [
+      "DragonTech's ROE was magnified by heavy debt financing (financial leverage) and share repurchases that shrank its equity base, increasing financial risk",
+      "ROE cannot be compared across companies that issue preference shares",
+      "A company's ROE should mathematically always be lower than its ROA",
+      "Share repurchases increase net income directly on the income statement"
+    ],
+    "answer": 0,
+    "explanation": "根據 DragonTech 案例，公司借入 HK$800M 銀行貸款（Debt/Equity 達 2.0x、TIE 僅 3.8x）及回購 HK$300M 股份令 Ordinary Equity 分母縮小，藉財務槓桿推高 ROE 至 24.2%，但財務風險遠高於 SafeWater（D/E 0.3x、TIE 15x），可持續性較低。D 錯因為回購唔影響 Net Income。",
+    "difficulty": 2,
+    "source": "ROE/BVPS sol",
+    "tags": ["concept", "profitability"]
+  },
+  {
+    "id": "ratios-q028",
+    "stem": "In the Harbor Holdings minicase, the company's dividend payout ratio jumped from 30% in 2025 to 70% in 2026 (industry average: 40%). At the same time, capital expenditures fell from HK$280M to HK$50M and long-term debt rose from HK$500M to HK$900M. Which analytical concern is MOST justified?",
+    "options": [
+      "The company violated IFRS by paying dividends while holding long-term debt",
+      "The higher payout may reflect a lack of profitable growth opportunities or debt-funded dividends that may not be sustainable",
+      "A payout ratio above the industry average automatically lowers the company's Return on Assets",
+      "The drop in capital expenditures guarantees that free cash flow will turn negative"
+    ],
+    "answer": 1,
+    "explanation": "Harbor Holdings 案例指出，CapEx 大跌（280M → 50M）暗示公司可能缺乏高回報投資項目（步入成熟期），而長期負債大升（500M → 900M）顯示公司可能係借錢派息，質疑派息嘅可持續性。D 錯因為 CapEx 減少反而令當期 FCF 增加。",
+    "difficulty": 2,
+    "source": "ROE/BVPS sol",
+    "tags": ["concept", "profitability"]
+  },
+  {
+    "id": "ratios-q029",
+    "stem": "Which of the following is NOT one of the key limitations of Book Value Per Share (BVPS) highlighted in the Pearl Innovation Holdings minicase?",
+    "options": [
+      "Historical cost accounting may severely understate the economic value of older assets such as factory land",
+      "Internally generated intangible assets such as brands and customer relationships are omitted from the statement of financial position",
+      "BVPS is computed using weighted-average ordinary shares rather than ending shares outstanding",
+      "BVPS is backward-looking and ignores expected future earnings, cash flows, and growth prospects"
+    ],
+    "answer": 2,
+    "explanation": "Pearl Innovation 案例嘅四大局限係：(1) Historical cost accounting、(2) Unrecognized internally generated intangibles、(3) Share buyback distortion、(4) Ignores future prospects。C 係錯誤陳述——BVPS 正正係用 **Ending** shares outstanding（Stock ÷ Stock），只有 EPS 先用 Weighted-average shares！",
+    "difficulty": 3,
+    "source": "ROE/BVPS sol, W3-4 S36",
+    "tags": ["concept", "trap"]
+  },
+  {
+    "id": "ratios-q030",
+    "stem": "When does financial leverage ('trading on the equity') work FAVORABLY for ordinary shareholders, causing ROE to exceed ROA?",
+    "options": [
+      "Whenever a company has any long-term debt on its statement of financial position",
+      "Whenever the company's dividend payout ratio exceeds 50%",
+      "Whenever the company's quick ratio is greater than 1.0",
+      "Whenever the return earned on borrowed funds exceeds the after-tax cost (interest rate) of borrowing"
+    ],
+    "answer": 3,
+    "explanation": "財務槓桿（Trading on the equity）係雙刃劍：只有當資產賺取嘅回報率高於借貸嘅稅後利率成本時，槓桿先會產生正效應令 ROE > ROA。如果借貸成本高於資產回報率，借債反而會拖低 ROE（負槓桿）。",
+    "difficulty": 3,
+    "source": "ROE/BVPS sol, W12",
+    "tags": ["concept", "profitability"]
+  },
+  {
+    "id": "ratios-q031",
+    "stem": "Under IAS 37, a company recognizes a new $300,000 current provision for a probable lawsuit settlement (Dr. Lawsuit loss, Cr. Provision for lawsuit). What is the immediate effect on Current Ratio, Debt-to-Assets, and Times Interest Earned (TIE)?",
+    "options": [
+      "Current Ratio decreases; Debt-to-Assets increases; TIE decreases",
+      "Current Ratio decreases; Debt-to-Assets increases; TIE has no effect",
+      "Current Ratio has no effect; Debt-to-Assets increases; TIE decreases",
+      "Current Ratio decreases; Debt-to-Assets decreases; TIE decreases"
+    ],
+    "answer": 0,
+    "explanation": "確認流動負債 Provision 會令 Current Liabilities 同 Total Liabilities 上升 $300,000（Current Ratio 跌、Debt-to-Assets 升），同時 Lawsuit loss 令 EBIT 同 Net Income 下降 $300,000（Interest expense 唔變）→ TIE = EBIT ÷ Interest expense 亦會**下降**！",
+    "difficulty": 3,
+    "source": "W11, W3-4 S34, S36",
+    "tags": ["transaction-impact", "coverage"]
+  },
+  {
+    "id": "ratios-q032",
+    "stem": "A company has a high Current Ratio (3.2 times) but a very low Quick Ratio (0.6 times) and a steadily declining Inventory Turnover. Which diagnosis is MOST consistent with these ratios?",
+    "options": [
+      "The company holds excessive idle cash and collects receivables too quickly",
+      "A large portion of current assets is tied up in slow-moving or potentially obsolete inventory, creating immediate liquidity risk",
+      "The company has too much long-term debt relative to total assets",
+      "The company is aggressively writing off uncollectible accounts receivable"
+    ],
+    "answer": 1,
+    "explanation": "Current Ratio（3.2x）同 Quick Ratio（0.6x）之間嘅巨大差距來自 Inventory（及 Prepaids）；再配合 Inventory Turnover 持續下跌，顯示大量流動資金積壓喺滯銷或可能過時嘅存貨，實際即時變現能力極差（潛在 LCNRV 減值風險）。",
+    "difficulty": 2,
+    "source": "W3-4 S34, W6-7",
+    "tags": ["concept", "liquidity", "activity"]
+  }
+]

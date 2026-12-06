@@ -23,14 +23,15 @@
 - Funk & Dickson (2011)：預期考試可以用 crib card 嘅學生會**倚賴佢、學少咗**（dependency）。
 - 結論：cheat sheet 只係用嚟**查公式、格式、清單同數字**；概念要靠閃卡同 MC 記入腦。模擬考時用 cheat sheet 練習，熟習每樣嘢喺邊——考試時查得快先有用。
 
-## 今次 30 小時嘅應用
+## 今次 Final Exam 衝刺時間表應用
 
-1. **Pretest**（10–15 分鐘）：知道弱點 + priming。
-2. **Round 1（今晚）**：讀筆記（第一次可以正常讀，每節完即撳 😵 / 🤔 / 😎）→ 即刻做該 topic 新閃卡 → 10 題 MC。
+1. **Pretest**（15 分鐘）：18 題跨 7 個模組，知道弱點 + priming。
+2. **Round 1（今晚 6 Dec）**：攻克上半場 Topics 1–3（Cash & Receivables → Inventories → PPE & Impairments）。每讀完一節即撳 😵 / 🤔 / 😎 → 即刻做該 topic 新閃卡 → 10–15 題 MC。
 3. **瞓前 20 分鐘**：到期閃卡 + 😵 節數用 Recall mode → 瞓 ≥ 7 小時。
-4. **Round 2（聽朝）**：到期閃卡（spacing）→ Mixed MC 20 題 × 2（interleaving）→ Section B 逐步揭開（worked examples）。
-5. **Round 3**：90 分鐘模擬考（用 cheat sheet）→ 檢討 → Weak spots。
-6. **考前 1 小時**：只做到期閃卡 + 掃一次 cheat sheet，唔再學新嘢。
+4. **Round 2（聽日 7 Dec 上午）**：攻克下半場 Topics 4–6 + Ratios（Intangibles → Liabilities → Equities → Financial Ratios），同樣「讀一節 → 標記 → 新閃卡 → MC」。
+5. **Round 3（聽日 7 Dec 下午）**：做到期閃卡（spacing）→ Mixed MC 25 題 × 2（interleaving）→ Section B 逐步揭開（worked examples，重點操 Kelvin 嘅 Canvas 個案）。
+6. **Round 4（聽日 7 Dec 傍晚／晚上）**：**120 分鐘完整模擬考**（50 MC + 4 短答題，配雙面 A4 cheat sheet）→ 檢討 → Weak spots → 瞓覺。
+7. **考前 1 小時（8 Dec）**：只做到期閃卡 + 掃一次 cheat sheet 熟悉位置，唔再學新嘢。
 
 ## 閃卡點用先最有效
 

@@ -1,0 +1,317 @@
+[
+  {
+    "id": "liab-f001",
+    "front": "What is the IAS 37 definition of a provision?",
+    "back": "A liability of uncertain timing or amount. It can be reported as either a current or non-current liability depending on expected settlement timing.",
+    "tags": ["definition"],
+    "star": 3
+  },
+  {
+    "id": "liab-f002",
+    "front": "List the 3 criteria required under IAS 37 to recognize a provision.",
+    "back": "1) Present obligation (legal or constructive) from a past event; 2) Probable (>50%) outflow of economic resources to settle; 3) Reliable estimate of the obligation can be made.",
+    "tags": ["list"],
+    "star": 3
+  },
+  {
+    "id": "liab-f003",
+    "front": "What does 'probable' mean under IFRS (IAS 37)?",
+    "back": "More likely than not — meaning greater than a 50% (>50%) chance of occurring.",
+    "tags": ["definition"],
+    "star": 3
+  },
+  {
+    "id": "liab-f004",
+    "front": "What is a constructive obligation?",
+    "back": "An obligation deriving from a company's actions (established pattern of past practice, published policies, or sufficiently specific current statement) that creates a valid expectation in other parties that it will discharge those responsibilities.",
+    "tags": ["definition"],
+    "star": 3
+  },
+  {
+    "id": "liab-f005",
+    "front": "How is a provision measured under IAS 37?",
+    "back": "At the best estimate of the expenditure required to settle the present obligation at the statement of financial position date.",
+    "tags": ["concept"],
+    "star": 3
+  },
+  {
+    "id": "liab-f006",
+    "front": "Best estimate measurement: single obligation vs. large population of items?",
+    "back": "Single obligation (e.g., a lawsuit): use the most likely outcome. Large population of items (e.g., product warranties): use expected value (probability-weighted average).",
+    "tags": ["concept"],
+    "star": 3
+  },
+  {
+    "id": "liab-f007",
+    "front": "How should general risk contingencies (e.g., war, strike, recession) be accounted for?",
+    "back": "Do NOT record as a provision and do NOT disclose in notes. Exception: notes disclosure is necessary if the company operates in a high-risk area (e.g., typhoons) with significant exposure.",
+    "tags": ["trap"],
+    "star": 2
+  },
+  {
+    "id": "liab-f008",
+    "front": "List the 6 common types of provisions covered in Week 11.",
+    "back": "1) Lawsuits (litigation); 2) Warranties; 3) Consideration payable (premiums/coupons); 4) Environmental (decommissioning); 5) Onerous contracts; 6) Restructuring.",
+    "tags": ["list"],
+    "star": 2
+  },
+  {
+    "id": "liab-f009",
+    "front": "Litigation provision: when must the cause for action occur to accrue a liability?",
+    "back": "On or before the date of the financial statements (past obligating event). If the incident occurs after the reporting date, do not accrue a provision.",
+    "tags": ["trap"],
+    "star": 3
+  },
+  {
+    "id": "liab-f010",
+    "front": "A customer sues for HK$8m; lawyers estimate a >50% chance of losing and a best estimate settlement of HK$5m. What amount is accrued?",
+    "back": "HK$5 million (Dr Litigation Expense 5m / Cr Provision for Litigation 5m). Measure at best estimate of settlement, not automatically the amount claimed.",
+    "tags": ["example"],
+    "star": 3
+  },
+  {
+    "id": "liab-f011",
+    "front": "Litigation: if an unfavorable outcome is probable (>50%) but NOT subject to a reliable estimate, what is the accounting treatment?",
+    "back": "Do NOT record a liability; disclose as a contingent liability in the notes to the financial statements.",
+    "tags": ["trap"],
+    "star": 3
+  },
+  {
+    "id": "liab-f012",
+    "front": "What is an assurance-type warranty and how is it accounted for?",
+    "back": "A quality guarantee that a good/service is free from defects at the point of sale. Accounted for under IAS 37: expense estimated warranty costs in the period of sale and record a Warranty Liability (provision).",
+    "tags": ["definition"],
+    "star": 3
+  },
+  {
+    "id": "liab-f013",
+    "front": "Journal entries for an assurance-type warranty: (a) actual repairs in year of sale, (b) year-end accrual, (c) repairs in next year.",
+    "back": "(a) Dr Warranty Expense / Cr Cash, Inventory, Accrued Payroll; (b) Dr Warranty Expense / Cr Warranty Liability (for remaining expected claims); (c) Dr Warranty Liability / Cr Cash, Inventory, Accrued Payroll.",
+    "tags": ["journal-entry"],
+    "star": 3
+  },
+  {
+    "id": "liab-f014",
+    "front": "What is a service-type warranty and how is it accounted for?",
+    "back": "An extended warranty sold for an additional price. Accounted for under IFRS 15: defer proceeds in Unearned Warranty Revenue and recognize Warranty Revenue straight-line over the extended warranty period; expense repair costs as incurred.",
+    "tags": ["definition"],
+    "star": 3
+  },
+  {
+    "id": "liab-f015",
+    "front": "Journal entries for a service-type warranty: (a) at sale, (b) recognizing revenue during extended period.",
+    "back": "(a) Dr Cash / Cr Sales Revenue (product) & Cr Unearned Warranty Revenue (extended warranty); (b) Dr Unearned Warranty Revenue / Cr Warranty Revenue (straight-line over service-type period).",
+    "tags": ["journal-entry"],
+    "star": 3
+  },
+  {
+    "id": "liab-f016",
+    "front": "Trap: When does revenue recognition begin for a 3-year extended service-type warranty that follows a 3-year assurance warranty (Hamlin Auto)?",
+    "back": "Only in Years 4–6 (after the 3-year assurance warranty expires). Zero Warranty Revenue is recognized in Years 1–3; Unearned Warranty Revenue remains deferred until Year 4.",
+    "tags": ["trap"],
+    "star": 3
+  },
+  {
+    "id": "liab-f017",
+    "front": "Expected value warranty calculation: 10,000 ovens sold; 5% need HK$400 minor repairs, 2% need HK$1,500 major repairs. What is the provision?",
+    "back": "(10,000 × 5% × HK$400) + (10,000 × 2% × HK$1,500) = HK$200,000 + HK$300,000 = HK$500,000 (Harbour Appliances minicase).",
+    "tags": ["example"],
+    "star": 3
+  },
+  {
+    "id": "liab-f018",
+    "front": "How are premiums and coupons accounted for under Kieso Ch 12 (Fluffy Cake Mix)?",
+    "back": "Charge the estimated net cost of premiums/coupons to Premium Expense (selling expense) in the period of the sale that benefits from the plan, and record a Premium Liability (current liability) for unredeemed offers.",
+    "tags": ["concept"],
+    "star": 3
+  },
+  {
+    "id": "liab-f019",
+    "front": "Journal entry for actual redemption of premiums when customers pay cash + box tops (e.g., £1 cash for a £2 bowl)?",
+    "back": "Dr Cash (£1 × bowls) & Dr Premium Expense (£1 net cost × bowls) / Cr Inventory of Premiums (£2 cost × bowls).",
+    "tags": ["journal-entry"],
+    "star": 3
+  },
+  {
+    "id": "liab-f020",
+    "front": "Formula for year-end Premium Liability adjustment.",
+    "back": "Ending Premium Liability = (Total Estimated Redemptions × Net Cost per Premium) − Premium Expense Already Recorded on Actual Redemptions to Date.",
+    "tags": ["formula"],
+    "star": 3
+  },
+  {
+    "id": "liab-f021",
+    "front": "Under IFRS 15, how is a volume promotional payment to a retailer accounted for if the retailer provides NO distinct good or service in return?",
+    "back": "Accounted for as a reduction of transaction price and revenue (Dr Revenue / Cr Payable to Customer), NOT as a selling expense or IAS 37 provision (Minicase 3).",
+    "tags": ["trap"],
+    "star": 3
+  },
+  {
+    "id": "liab-f022",
+    "front": "When is consideration payable to a customer (IFRS 15) recognized as a reduction of revenue?",
+    "back": "At the LATER of: (1) recognizing revenue for the transfer of related goods/services, and (2) paying or promising to pay the consideration.",
+    "tags": ["concept"],
+    "star": 2
+  },
+  {
+    "id": "liab-f023",
+    "front": "When must a company recognize an Environmental / Decommissioning Liability (ARO)?",
+    "back": "When it has an existing legal (or constructive) obligation associated with the retirement/restoration of a long-lived asset and can reasonably estimate the amount.",
+    "tags": ["concept"],
+    "star": 3
+  },
+  {
+    "id": "liab-f024",
+    "front": "Initial journal entry to record an Environmental / Decommissioning Liability (ARO).",
+    "back": "Dr Plant Asset / Drilling Platform (at PV of future restoration cost) / Cr Environmental Liability (same PV amount). Capitalized into the asset's carrying amount, NOT expensed immediately.",
+    "tags": ["journal-entry"],
+    "star": 3
+  },
+  {
+    "id": "liab-f025",
+    "front": "What two annual expenses are recorded each year during the useful life of an asset with an Environmental Liability?",
+    "back": "1) Depreciation Expense on the capitalized PV cost (Dr Depreciation Expense / Cr Accumulated Depreciation); 2) Interest Expense for unwinding the discount (Dr Interest Expense / Cr Environmental Liability).",
+    "tags": ["journal-entry"],
+    "star": 3
+  },
+  {
+    "id": "liab-f026",
+    "front": "How is annual Interest Expense (unwinding of discount) calculated for an Environmental Liability?",
+    "back": "Interest Expense = Beginning Carrying Amount of Environmental Liability × Pre-tax Discount Rate. Each year's interest increases the liability until it reaches the full future restoration cost at maturity.",
+    "tags": ["formula"],
+    "star": 3
+  },
+  {
+    "id": "liab-f027",
+    "front": "Journal entry when an Environmental Liability ($1,000,000 carrying amount) is settled for $995,000 cash (Wildcat Oil).",
+    "back": "Dr Environmental Liability 1,000,000 / Cr Gain on Settlement of Environmental Liability 5,000 & Cr Cash 995,000.",
+    "tags": ["journal-entry"],
+    "star": 3
+  },
+  {
+    "id": "liab-f028",
+    "front": "Over the full life of an ARO (e.g., $1,000,000 future cost, PV $620,920), what is the sum of total Depreciation Expense + total Interest Expense?",
+    "back": "Exactly $1,000,000 ($620,920 total depreciation + $379,080 total interest accretion = $1,000,000).",
+    "tags": ["concept"],
+    "star": 2
+  },
+  {
+    "id": "liab-f029",
+    "front": "What is an onerous contract under IAS 37?",
+    "back": "A contract in which the unavoidable costs of meeting the obligations under the contract exceed the economic benefits expected to be received under it.",
+    "tags": ["definition"],
+    "star": 3
+  },
+  {
+    "id": "liab-f030",
+    "front": "How is an onerous contract provision measured?",
+    "back": "At the least net cost of exiting the contract = LOWER of: (1) net cost of fulfilling the contract (direct fulfillment costs − expected revenue), or (2) compensation/penalties for failing to fulfill.",
+    "tags": ["formula"],
+    "star": 3
+  },
+  {
+    "id": "liab-f031",
+    "front": "What costs are included in 'cost of fulfilling a contract' under IAS 37 (onerous contracts)?",
+    "back": "Both incremental costs (e.g., direct materials, direct labour) AND an allocation of other costs that relate directly to fulfilling contracts (e.g., directly related production overheads).",
+    "tags": ["concept"],
+    "star": 2
+  },
+  {
+    "id": "liab-f032",
+    "front": "Before recognizing a separate onerous contract provision, what must a company do first?",
+    "back": "Recognize any impairment loss that has occurred on assets used in fulfilling the contract.",
+    "tags": ["trap"],
+    "star": 2
+  },
+  {
+    "id": "liab-f033",
+    "front": "What are the 2 requirements to recognize a Restructuring Provision at year-end?",
+    "back": "1) A detailed formal plan for the restructuring; AND 2) Raised a valid expectation in those affected by starting implementation or announcing the plan's main features BEFORE year-end.",
+    "tags": ["list"],
+    "star": 3
+  },
+  {
+    "id": "liab-f034",
+    "front": "Does board approval of a detailed restructuring plan on Dec 28 alone justify a provision at Dec 31?",
+    "back": "NO. Board approval alone does NOT create a constructive obligation. Without external announcement or commencement of implementation before year-end, no provision is recognized.",
+    "tags": ["trap"],
+    "star": 3
+  },
+  {
+    "id": "liab-f035",
+    "front": "Which costs ARE included in a Restructuring Provision?",
+    "back": "Only direct, incremental expenditures necessarily entailed by the restructuring and not associated with ongoing activities: employee termination (severance) costs, contract/lease termination penalties, and onerous contract provisions.",
+    "tags": ["list"],
+    "star": 3
+  },
+  {
+    "id": "liab-f036",
+    "front": "Which costs MUST BE EXCLUDED from a Restructuring Provision?",
+    "back": "Retraining or relocating staff, marketing/admin costs, investment in new systems, moving assets/operations, lower facility utilization, company overhead allocations, and expected future operating losses (unless onerous contract).",
+    "tags": ["trap"],
+    "star": 3
+  },
+  {
+    "id": "liab-f037",
+    "front": "What 3 key disclosures are required for Provisions in the notes to the financial statements?",
+    "back": "1) Reconciliation of beginning to ending balance for each major class; 2) Description of nature and expected timing of outflows; 3) Uncertainties about outflows and any expected reimbursements.",
+    "tags": ["list"],
+    "star": 2
+  },
+  {
+    "id": "liab-f038",
+    "front": "Why are Contingent Liabilities NOT recognized on the Statement of Financial Position?",
+    "back": "Because they are either: (1) a possible obligation (not yet confirmed), (2) a present obligation where outflow is not probable (≤50%), or (3) a present obligation that cannot be reliably estimated.",
+    "tags": ["list"],
+    "star": 3
+  },
+  {
+    "id": "liab-f039",
+    "front": "Contingent Liability accounting guidelines across the 4 probability bands?",
+    "back": "Virtually certain (≥90%): Record provision. Probable (51–89%): Record provision. Possible but not probable (5–50%): Disclose in notes. Remote (<5%): No disclosure required.",
+    "tags": ["classification"],
+    "star": 3
+  },
+  {
+    "id": "liab-f040",
+    "front": "Contingent Asset accounting guidelines across the 4 probability bands?",
+    "back": "Virtually certain (≥90%): Report as asset (no longer contingent). Probable (51–90%): Disclose in notes (avoid misleading indications). Possible (5–50%): No disclosure. Remote (<5%): No disclosure.",
+    "tags": ["classification"],
+    "star": 3
+  },
+  {
+    "id": "liab-f041",
+    "front": "Explain the asymmetry between Contingent Liabilities and Contingent Assets when probability is 65% (Probable).",
+    "back": "If a loss is 65% probable (and estimable), RECOGNIZE a provision on the SFP. If a gain/inflow is 65% probable, only DISCLOSE as a contingent asset in notes (do NOT recognize until virtually certain, ≥90%).",
+    "tags": ["trap"],
+    "star": 3
+  },
+  {
+    "id": "liab-f042",
+    "front": "IAS 1 Short-Term Refinancing Rule: when can a short-term obligation expected to be refinanced be classified as Non-current?",
+    "back": "ONLY if the entity has an existing right at the reporting date (SFP date) to defer settlement for at least 12 months. Refinancing agreements completed AFTER year-end do NOT reclassify it under IFRS.",
+    "tags": ["trap"],
+    "star": 3
+  },
+  {
+    "id": "liab-f043",
+    "front": "Which dividend items are NOT liabilities on the Statement of Financial Position?",
+    "back": "1) Share dividends distributable (equity reallocation, no asset outflow); 2) Cumulative preference dividends in arrears (not yet declared — disclose in notes only). Cash dividends become a current liability on the declaration date.",
+    "tags": ["classification"],
+    "star": 2
+  },
+  {
+    "id": "liab-f044",
+    "front": "How is VAT / Sales Tax collected from customers recorded?",
+    "back": "Recorded as a current liability (VAT / Sales Tax Payable), NOT as Sales Revenue. Sales Revenue = Total Cash Collected ÷ (1 + Tax Rate).",
+    "tags": ["formula"],
+    "star": 2
+  },
+  {
+    "id": "liab-f045",
+    "front": "How does recognizing a current litigation provision affect Current Ratio, Debt-to-Assets, and Times Interest Earned?",
+    "back": "Current Ratio DECREASES (higher current liabilities); Debt-to-Assets INCREASES (higher total liabilities); Times Interest Earned DECREASES (litigation expense lowers EBIT).",
+    "tags": ["concept"],
+    "star": 2
+  }
+]

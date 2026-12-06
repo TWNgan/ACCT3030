@@ -1,0 +1,317 @@
+[
+  {
+    "id": "intangibles-f001",
+    "front": "What are the 3 defining characteristics of an intangible asset under IAS 38?",
+    "back": "(1) Identifiable (separable or arises from contractual/legal rights), (2) lacks physical substance, and (3) non-monetary asset. Normally classified as a non-current asset.",
+    "tags": ["definition"],
+    "star": 3
+  },
+  {
+    "id": "intangibles-f002",
+    "front": "Why are cash, accounts receivable, and investments NOT intangible assets?",
+    "back": "Because they are monetary assets (cash or rights to receive fixed/determinable amounts of cash), whereas intangible assets must be non-monetary.",
+    "tags": ["trap", "classification"],
+    "star": 3
+  },
+  {
+    "id": "intangibles-f003",
+    "front": "What makes an intangible asset 'identifiable' under IAS 38?",
+    "back": "It is either separable (can be separated and sold, transferred, licensed, or rented) OR arises from contractual or other legal rights.",
+    "tags": ["definition"],
+    "star": 3
+  },
+  {
+    "id": "intangibles-f004",
+    "front": "What is the key example of an UNIDENTIFIABLE intangible asset?",
+    "back": "Purchased goodwill, which arises only in a business combination and cannot be separated from the business and sold individually.",
+    "tags": ["definition", "classification"],
+    "star": 3
+  },
+  {
+    "id": "intangibles-f005",
+    "front": "Name the 6 common categories of intangible assets.",
+    "back": "(1) Market-related, (2) Customer-related, (3) Artistic-related, (4) Contract-related, (5) Technology-related, and (6) Goodwill.",
+    "tags": ["list", "classification"],
+    "star": 2
+  },
+  {
+    "id": "intangibles-f006",
+    "front": "How is a separately purchased intangible asset initially measured?",
+    "back": "At cost, including purchase price plus all direct expenditures to make it ready for its intended use (e.g., legal fees, registration fees, and other incidental expenses).",
+    "tags": ["concept"],
+    "star": 3
+  },
+  {
+    "id": "intangibles-f007",
+    "front": "Under IAS 38, how must research phase expenditures be accounted for?",
+    "back": "Always expensed as incurred, because during the research phase there is too much uncertainty about whether the project will generate probable future economic benefits.",
+    "tags": ["concept"],
+    "star": 3
+  },
+  {
+    "id": "intangibles-f008",
+    "front": "Can research costs expensed in an earlier period be capitalized later once the project meets all 6 development criteria?",
+    "back": "No. Previously expensed research (or early development) costs can NEVER be retroactively capitalized as part of an intangible asset.",
+    "tags": ["trap"],
+    "star": 3
+  },
+  {
+    "id": "intangibles-f009",
+    "front": "List ALL 6 IAS 38 criteria required to capitalize development costs.",
+    "back": "(1) Technical feasibility, (2) Intention to complete and use/sell, (3) Ability to use/sell, (4) Probable future economic benefits, (5) Adequate technical, financial & other resources available, (6) Reliable measurement of development costs.",
+    "tags": ["list"],
+    "star": 3
+  },
+  {
+    "id": "intangibles-f010",
+    "front": "How can a company evidence 'probable future economic benefits' (Criterion 4 of IAS 38 development)?",
+    "back": "(1) Existence of a market, (2) Market demand for output, (3) Feasibility studies showing positive NPV or ROI, (4) Binding orders/contracts, or (5) Internal usefulness (improves efficiency or reduces costs).",
+    "tags": ["list", "concept"],
+    "star": 3
+  },
+  {
+    "id": "intangibles-f011",
+    "front": "Which internally generated items are explicitly PROHIBITED from being recognized as intangible assets under IAS 38?",
+    "back": "Internally generated goodwill, brands, mastheads, publishing titles, customer lists, research expenditures, advertising/promotional costs, training costs, and start-up costs.",
+    "tags": ["trap", "list"],
+    "star": 3
+  },
+  {
+    "id": "intangibles-f012",
+    "front": "When does amortization of a finite-life internally developed intangible asset begin?",
+    "back": "When the asset is available for use (i.e., completed and in the condition necessary for it to operate in the manner intended by management), not when development begins.",
+    "tags": ["concept", "trap"],
+    "star": 3
+  },
+  {
+    "id": "intangibles-f013",
+    "front": "What is the formula for the amortizable base of a limited-life intangible asset, and what is the default residual value under IAS 38?",
+    "back": "Amortizable base = Cost - Residual value. Residual value is assumed to be ZERO unless a third party is committed to buy it at the end of its useful life or an active market exists.",
+    "tags": ["formula", "concept"],
+    "star": 3
+  },
+  {
+    "id": "intangibles-f014",
+    "front": "What journal entry records amortization of a finite-life intangible asset under IAS 38?",
+    "back": "Dr. Amortization Expense / Cr. Accumulated Amortization (IAS 38 requires tracking Accumulated Amortization separately to promote comparability and transparency).",
+    "tags": ["journal-entry"],
+    "star": 3
+  },
+  {
+    "id": "intangibles-f015",
+    "front": "How should an intangible asset with an INDEFINITE useful life be accounted for after initial recognition?",
+    "back": "Do NOT amortize it. Test it for impairment at least annually (and whenever indicators exist), and review annually whether its life remains indefinite.",
+    "tags": ["concept"],
+    "star": 3
+  },
+  {
+    "id": "intangibles-f016",
+    "front": "Does 'indefinite useful life' mean 'infinite useful life'?",
+    "back": "No. Indefinite means there is no foreseeable limit to the period over which the asset is expected to generate net cash inflows.",
+    "tags": ["definition", "trap"],
+    "star": 2
+  },
+  {
+    "id": "intangibles-f017",
+    "front": "How is a purchased trademark usually classified and accounted for?",
+    "back": "Market-related intangible with an indefinite useful life (since it can be renewed indefinitely as long as used). Capitalize purchase price; do NOT amortize; test annually for impairment.",
+    "tags": ["classification", "concept"],
+    "star": 3
+  },
+  {
+    "id": "intangibles-f018",
+    "front": "How is a purchased customer list accounted for versus an internally generated customer list?",
+    "back": "Purchased customer list: capitalize acquisition cost and amortize over its finite useful life. Internally generated customer list: NEVER capitalize; expense all costs as incurred.",
+    "tags": ["classification", "trap"],
+    "star": 3
+  },
+  {
+    "id": "intangibles-f019",
+    "front": "What is the legal life of a copyright, and over what period is a purchased copyright amortized?",
+    "back": "Legal life is creator's life + 70 years (US/UK/Australia) or life + 50 years (Hong Kong). Amortize over its estimated useful life if shorter than the remaining legal life.",
+    "tags": ["concept"],
+    "star": 2
+  },
+  {
+    "id": "intangibles-f020",
+    "front": "How is a broadcasting license with an 8-year term that can be renewed indefinitely at minimal cost accounted for?",
+    "back": "Treated as an indefinite-life intangible asset (expected to generate cash flows indefinitely). Capitalize cost, do NOT amortize over 8 years, and test annually for impairment.",
+    "tags": ["example", "trap"],
+    "star": 3
+  },
+  {
+    "id": "intangibles-f021",
+    "front": "What is the legal life of a patent, and over what period should it be amortized?",
+    "back": "Legal life is 20 years. Amortize over the SHORTER of its remaining legal life or its estimated useful life.",
+    "tags": ["concept"],
+    "star": 3
+  },
+  {
+    "id": "intangibles-f022",
+    "front": "How are legal fees to defend a patent accounted for (successful vs. unsuccessful defense)?",
+    "back": "Successful defense: capitalize to Patents and amortize over remaining useful life. Unsuccessful defense: expense legal fees immediately AND write off the remaining carrying amount of the patent.",
+    "tags": ["concept", "trap"],
+    "star": 3
+  },
+  {
+    "id": "intangibles-f023",
+    "front": "How is a revision in the estimated useful life of a patent accounted for?",
+    "back": "Prospectively as a change in accounting estimate: divide the remaining carrying amount by the revised remaining useful life. Do NOT restate prior periods.",
+    "tags": ["concept", "formula"],
+    "star": 3
+  },
+  {
+    "id": "intangibles-f024",
+    "front": "When can goodwill be recorded on a company's Statement of Financial Position?",
+    "back": "ONLY when an entire business is purchased in a business combination (IFRS 3). Internally created goodwill must NEVER be capitalized.",
+    "tags": ["concept"],
+    "star": 3
+  },
+  {
+    "id": "intangibles-f025",
+    "front": "What is the formula for Purchased Goodwill under IFRS 3?",
+    "back": "Goodwill = Consideration transferred (Purchase price) - Fair value of identifiable net assets acquired (FV of identifiable assets - FV of liabilities assumed, including any DTL from FV uplifts).",
+    "tags": ["formula"],
+    "star": 3
+  },
+  {
+    "id": "intangibles-f026",
+    "front": "In a business combination, should goodwill be calculated using the acquiree's BOOK value or FAIR value of net assets?",
+    "back": "FAIR value of identifiable net assets, NEVER book value. Using book value ignores fair value uplifts on land/PPE/inventory and previously unrecorded identifiable intangibles.",
+    "tags": ["trap"],
+    "star": 3
+  },
+  {
+    "id": "intangibles-f027",
+    "front": "In a business combination, how should an acquiree's previously unrecorded internally generated intangible (e.g., customer relationships or patent) be treated?",
+    "back": "Recognize it separately from goodwill at its acquisition-date fair value (IFRS 3), even though its carrying amount on the acquiree's own books was $0 under IAS 38.",
+    "tags": ["concept", "trap"],
+    "star": 3
+  },
+  {
+    "id": "intangibles-f028",
+    "front": "In a business combination, how does recognizing a previously unrecorded intangible with a nil tax base affect Goodwill?",
+    "back": "It creates a Deferred Tax Liability (DTL = FV x Tax rate), which reduces the fair value of identifiable net assets acquired and therefore INCREASES Goodwill by the amount of the DTL.",
+    "tags": ["concept", "formula"],
+    "star": 3
+  },
+  {
+    "id": "intangibles-f029",
+    "front": "What is a Bargain Purchase under IFRS 3 and how is it recorded?",
+    "back": "When purchase price is LESS than the fair value of identifiable net assets acquired. The excess is recorded immediately as a Gain on Acquisition in Other revenues and gains (continuing operations).",
+    "tags": ["definition", "journal-entry"],
+    "star": 3
+  },
+  {
+    "id": "intangibles-f030",
+    "front": "Journal entry for a Bargain Purchase (FV assets $900k, Liabilities $100k, Cash paid $500k).",
+    "back": "Dr. Assets 900,000 / Cr. Liabilities 100,000; Cr. Cash 500,000; Cr. Gain on Acquisition 300,000.",
+    "tags": ["journal-entry", "example"],
+    "star": 3
+  },
+  {
+    "id": "intangibles-f031",
+    "front": "How is Recoverable Amount defined under IAS 36?",
+    "back": "Recoverable Amount = Higher of (1) Fair value less costs to sell (FVLCTS) and (2) Value-in-use (present value of expected future cash flows from use and eventual disposal).",
+    "tags": ["definition", "formula"],
+    "star": 3
+  },
+  {
+    "id": "intangibles-f032",
+    "front": "When is an intangible asset impaired, and what is the impairment loss formula?",
+    "back": "Impaired when Carrying Amount > Recoverable Amount. Impairment Loss = Carrying Amount - Recoverable Amount.",
+    "tags": ["formula"],
+    "star": 3
+  },
+  {
+    "id": "intangibles-f033",
+    "front": "Journal entry to record an impairment loss on a limited-life patent.",
+    "back": "Dr. Loss on Impairment / Cr. Patents (or Accumulated Impairment Losses). The new carrying amount (recoverable amount) is then amortized over the remaining useful life.",
+    "tags": ["journal-entry"],
+    "star": 3
+  },
+  {
+    "id": "intangibles-f034",
+    "front": "Are impairment loss reversals permitted for limited-life intangibles under IAS 36? What is the ceiling?",
+    "back": "Yes! Reversal is credited to Recovery of Impairment Loss (Other Income and Expense). Ceiling: the new carrying amount cannot exceed what the carrying amount would have been had NO impairment occurred.",
+    "tags": ["concept", "trap"],
+    "star": 3
+  },
+  {
+    "id": "intangibles-f035",
+    "front": "How is Goodwill tested for impairment under IAS 36?",
+    "back": "Tested at least annually at the Cash-Generating Unit (CGU) level (smallest identifiable group of assets generating independent cash flows). Compare CGU carrying amount (incl. goodwill) to CGU recoverable amount (usually VIU).",
+    "tags": ["concept"],
+    "star": 3
+  },
+  {
+    "id": "intangibles-f036",
+    "front": "When a Cash-Generating Unit (CGU) containing goodwill is impaired, how is the impairment loss allocated?",
+    "back": "First reduce the carrying amount of Goodwill assigned to the CGU; if the impairment loss exceeds goodwill, allocate the remainder pro rata to the other non-current assets of the CGU.",
+    "tags": ["concept"],
+    "star": 3
+  },
+  {
+    "id": "intangibles-f037",
+    "front": "Can a Goodwill impairment loss be reversed if the CGU's recoverable amount increases in a future period?",
+    "back": "NEVER! IAS 36 strictly prohibits reversing goodwill impairment losses (doing so would effectively recognize internally generated goodwill).",
+    "tags": ["trap"],
+    "star": 3
+  },
+  {
+    "id": "intangibles-f038",
+    "front": "Compare impairment reversal rules: Limited-life intangibles vs. Indefinite-life intangibles (non-goodwill) vs. Goodwill.",
+    "back": "Limited-life: permitted (capped at unimpaired historical CA). Indefinite-life non-goodwill (e.g., trademarks): permitted (capped at original cost). Goodwill: NEVER permitted.",
+    "tags": ["classification", "trap"],
+    "star": 3
+  },
+  {
+    "id": "intangibles-f039",
+    "front": "How are Goodwill and other Intangible Assets presented on the Statement of Financial Position?",
+    "back": "Goodwill must be reported as a SEPARATE line item from all other intangible assets (similar to PPE presentation).",
+    "tags": ["classification"],
+    "star": 2
+  },
+  {
+    "id": "intangibles-f040",
+    "front": "How are amortization expense, impairment losses, and impairment reversals presented on the Income Statement?",
+    "back": "Reported separately in net income (amortization and impairment losses usually in operating section; impairment reversals in Other Income and Expense). Notes disclose amortization by asset class.",
+    "tags": ["classification"],
+    "star": 2
+  },
+  {
+    "id": "intangibles-f041",
+    "front": "BrightLife SmartMeal case: how are $300k Jan-Mar research, $600k Apr-Sep development (6 criteria met Apr 1), and $200k Oct advertising accounted for?",
+    "back": "Expense $300k (Research) + Expense $200k (Advertising) = $500k expensed immediately. Capitalize $600k as Intangible Asset (SmartMeal app); start amortizing Oct 1 when ready for use.",
+    "tags": ["example"],
+    "star": 3
+  },
+  {
+    "id": "intangibles-f042",
+    "front": "What is the profit effect of capitalizing development costs vs. expensing them immediately?",
+    "back": "Capitalizing produces HIGHER profit in the current year (by Capitalized cost minus current-year amortization) and LOWER profit in future years (due to amortization). Total lifetime profit and cash flows are identical.",
+    "tags": ["concept"],
+    "star": 3
+  },
+  {
+    "id": "intangibles-f043",
+    "front": "Why should an investor be concerned if management says 'classifying more spending as development boosts this year's profit'?",
+    "back": "Red flag for earnings management: creates no real cash flow/value, violates IAS 38's 6 objective criteria, creates future amortization drag and impairment risk, and signals weak governance/low earnings quality.",
+    "tags": ["concept"],
+    "star": 3
+  },
+  {
+    "id": "intangibles-f044",
+    "front": "How are periodic/annual franchise fees (e.g., 3% of sales) accounted for?",
+    "back": "Expensed as incurred (operating expense), NOT capitalized. Only the initial lump-sum franchise acquisition cost is capitalized.",
+    "tags": ["trap", "concept"],
+    "star": 2
+  },
+  {
+    "id": "intangibles-f045",
+    "front": "Hardbot Group case: Cash paid $72M, pre-tax FV of net assets $66M (incl. $12M customer relationships, tax base $0, tax rate 16.5%). Compute Goodwill.",
+    "back": "DTL = $12M x 16.5% = $1.98M. After-tax FV of identifiable net assets = $66M - $1.98M = $64.02M. Goodwill = $72M - $64.02M = $7.98M.",
+    "tags": ["example", "formula"],
+    "star": 3
+  }
+]

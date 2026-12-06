@@ -1,0 +1,619 @@
+[
+  {
+    "id": "liab-q001",
+    "stem": "Under IAS 37, which of the following is NOT one of the three required criteria to recognize a provision?",
+    "options": [
+      "The company has a present obligation (legal or constructive) as a result of a past event.",
+      "It is probable (more likely than not) that an outflow of resources will be required to settle the obligation.",
+      "A reliable estimate can be made of the amount of the obligation.",
+      "The exact timing and exact dollar amount of the future cash outflow are known with certainty."
+    ],
+    "answer": 3,
+    "explanation": "根據 IAS 37，Provision 正正係指 'liability of uncertain timing or amount'（時間或金額不確定嘅負債），因此唔需要知道確切時間同確切金額，只需能夠可靠估計（reliable estimate）即可。選項 A、B、C 係確認撥備嘅三個必備條件。",
+    "difficulty": 1,
+    "source": "W11 S3-4",
+    "tags": [
+      "provisions",
+      "recognition"
+    ]
+  },
+  {
+    "id": "liab-q002",
+    "stem": "Under IFRS (IAS 37), the term 'probable' in the context of recognizing a provision is defined as:",
+    "options": [
+      "Virtually certain (at least 90% likelihood).",
+      "More likely than not (greater than 50% likelihood).",
+      "Reasonably possible (between 5% and 50% likelihood).",
+      "Greater than 75% likelihood."
+    ],
+    "answer": 1,
+    "explanation": "IFRS（IAS 37）將 'probable' 定義為 'more likely than not'，即發生機會大於 50%（>50%）。A（≥90%）係 virtually certain（資產確認門檻）；C（5–50%）係 possible but not probable（只作附註披露）。",
+    "difficulty": 1,
+    "source": "W11 S9, S41",
+    "tags": [
+      "provisions",
+      "definition"
+    ]
+  },
+  {
+    "id": "liab-q003",
+    "stem": "A retail chain has no legal obligation to accept returns of undamaged goods, but for the past 10 years it has widely advertised and consistently honored a '30-day no-questions-asked refund policy.' Under IAS 37, this policy creates:",
+    "options": [
+      "A constructive obligation that may require a provision.",
+      "A contingent liability that must only be disclosed in the notes.",
+      "No obligation because there is no legally binding contract.",
+      "A general business risk contingency that is neither recorded nor disclosed."
+    ],
+    "answer": 0,
+    "explanation": "透過一貫慣例（established pattern of past practice）及已公佈政策（published policies），公司令顧客產生合理預期（valid expectation），構成 Constructive obligation（推定責任），符合 IAS 37 嘅 present obligation 條件。B、C 忽略咗推定責任；D 屬於戰爭／罷工等一般風險。",
+    "difficulty": 2,
+    "source": "W11 S5",
+    "tags": [
+      "provisions",
+      "constructive-obligation"
+    ]
+  },
+  {
+    "id": "liab-q004",
+    "stem": "Which of the following statements regarding general risk contingencies (such as the possibility of war, strike, or economic recession) is correct under IFRS?",
+    "options": [
+      "Companies must accrue a provision based on historical industry loss averages.",
+      "Companies must disclose all general risk contingencies in the notes to the financial statements.",
+      "Companies record general risk contingencies as an appropriation of retained earnings on the income statement.",
+      "Companies do not record or disclose general risk contingencies, although note disclosure is necessary if the company operates in a high-risk area (e.g., typhoons) with significant exposure."
+    ],
+    "answer": 3,
+    "explanation": "W11 S7 明確指出：公司唔可以為日常營運固有嘅一般風險（war, strike, recession）入賬或於附註披露；但若公司喺高風險地區（如颱風高危區）營運並有重大敞口，則須於附註披露（仍不入賬）。",
+    "difficulty": 2,
+    "source": "W11 S7",
+    "tags": [
+      "provisions",
+      "disclosure"
+    ]
+  },
+  {
+    "id": "liab-q005",
+    "stem": "At December 31, 2025, LedgerWorks Ltd is being sued by a customer for HK$8,000,000 over defective software delivered in October 2025. Legal counsel advises that an unfavorable outcome is probable (65% chance) and estimates the most likely settlement to be HK$5,000,000. What should LedgerWorks report at December 31, 2025?",
+    "options": [
+      "Disclose a contingent liability of HK$8,000,000 only.",
+      "Recognize a provision of HK$8,000,000.",
+      "Recognize a provision of HK$5,000,000.",
+      "Recognize a provision of HK$3,250,000 (65% × HK$5,000,000)."
+    ],
+    "answer": 2,
+    "explanation": "起訴事由發生於結算日前（10 月交付），敗訴屬 probable（65% > 50%），且能可靠估計。對於單一訴訟，IAS 37 採用最佳估計（best estimate / most likely outcome）即 HK$5,000,000 入賬，而唔係自動跟原告索償額 HK$8,000,000，亦唔係將單一結果乘以 65%（Minicase 1）。",
+    "difficulty": 2,
+    "source": "W11 S9, Minicase 1",
+    "tags": [
+      "lawsuits",
+      "measurement"
+    ]
+  },
+  {
+    "id": "liab-q006",
+    "stem": "On January 12, 2026 (before the 2025 financial statements are authorized for issue), a delivery truck owned by Apex Ltd causes a major accident. Lawyers estimate it is 80% probable Apex will pay HK$2,000,000 in damages. How should Apex account for this in its December 31, 2025 financial statements?",
+    "options": [
+      "Do not accrue a provision at December 31, 2025 because the cause for action occurred after the reporting date; disclose as a non-adjusting subsequent event if material.",
+      "Accrue a provision of HK$2,000,000 at December 31, 2025.",
+      "Accrue a provision of HK$1,600,000 (80% × HK$2,000,000) at December 31, 2025.",
+      "Record a contingent liability on the Statement of Financial Position."
+    ],
+    "answer": 0,
+    "explanation": "W11 S9 強調：只有在 'cause for action is dated on or before the date of the financial statements' 先可於結算日確認負債。意外發生於 2026 年 1 月 12 日（結算日後），12 月 31 日當日並無 past event，因此唔可以入賬做 2025 年撥備（如金額重大只作期後事項附註披露）。",
+    "difficulty": 3,
+    "source": "W11 S9",
+    "tags": [
+      "lawsuits",
+      "trap"
+    ]
+  },
+  {
+    "id": "liab-q007",
+    "stem": "Harbour Tech sells 20,000 smart appliances during 2025 with a 1-year assurance-type warranty. Based on past experience, 4% of units will require minor repairs costing HK$300 each, and 1.5% will require major repairs costing HK$2,000 each. No repairs have been made yet by year-end. What warranty provision should Harbour Tech recognize at December 31, 2025?",
+    "options": [
+      "HK$240,000",
+      "HK$600,000",
+      "HK$840,000",
+      "HK$1,100,000"
+    ],
+    "answer": 2,
+    "explanation": "大量同類產品保養採用期望值法（expected value）：Minor repairs = 20,000 × 4% × HK$300 = HK$240,000；Major repairs = 20,000 × 1.5% × HK$2,000 = HK$600,000；總撥備 = HK$240,000 + HK$600,000 = HK$840,000（同 Minicase 2 做法）。",
+    "difficulty": 2,
+    "source": "Minicase 2",
+    "tags": [
+      "warranties",
+      "calculation"
+    ]
+  },
+  {
+    "id": "liab-q008",
+    "stem": "Denson Machinery sells 500 machines for $4,000 cash each during 2025 ($2,000,000 total) with a 1-year assurance-type warranty. Estimated warranty costs are 3% of sales. During 2025, actual warranty repair costs incurred were $22,000. What amounts should Denson report for 2025 Warranty Expense and December 31, 2025 Warranty Liability?",
+    "options": [
+      "Warranty Expense: $60,000; Warranty Liability: $38,000",
+      "Warranty Expense: $22,000; Warranty Liability: $60,000",
+      "Warranty Expense: $60,000; Warranty Liability: $60,000",
+      "Warranty Expense: $38,000; Warranty Liability: $38,000"
+    ],
+    "answer": 0,
+    "explanation": "Assurance-type warranty 須於銷售年度確認全部預計保養成本為費用：總預計 Warranty Expense = $2,000,000 × 3% = $60,000（$22,000 實際發生 + $38,000 期末調整補提）。期末 Warranty Liability = $60,000 − $22,000 = $38,000（W11 S12–14 Denson 例子）。",
+    "difficulty": 2,
+    "source": "W11 S12-14",
+    "tags": [
+      "warranties",
+      "calculation"
+    ]
+  },
+  {
+    "id": "liab-q009",
+    "stem": "How does accounting for a service-type (extended) warranty differ from an assurance-type warranty?",
+    "options": [
+      "Service-type warranty proceeds are deferred as Unearned Warranty Revenue and recognized over the extended warranty period, with repair costs expensed as incurred.",
+      "Service-type warranty revenue is recognized immediately at the point of sale, whereas assurance-type warranty revenue is deferred.",
+      "Service-type warranty estimated repair costs must be accrued as a provision at the point of sale.",
+      "Both types of warranties are accounted for identically under IAS 37."
+    ],
+    "answer": 0,
+    "explanation": "Service-type warranty 屬額外購買嘅獨立履約義務（IFRS 15），收取嘅款項須遞延至 Unearned Warranty Revenue，於延長保養期內按直線法確認 Warranty Revenue，實際維修費則於發生時列支（expensed as incurred）。Assurance-type 先係於銷售時即時確認 Warranty Expense 同 Warranty Liability。",
+    "difficulty": 1,
+    "source": "W11 S11, S16, S20",
+    "tags": [
+      "warranties",
+      "concept"
+    ]
+  },
+  {
+    "id": "liab-q010",
+    "stem": "On January 2, 2025, Hamlin Auto sells a vehicle for €50,000 (which includes a 2-year assurance-type warranty with estimated total cost of €1,200). The customer also pays €1,800 for a 3-year extended service-type warranty covering 2027–2029. During 2025, Hamlin incurs €450 in assurance-type warranty repairs. At December 31, 2025, what should Hamlin report for 2025 Warranty Revenue, Warranty Liability, and Unearned Warranty Revenue?",
+    "options": [
+      "Warranty Revenue: €600; Warranty Liability: €750; Unearned Warranty Revenue: €1,200",
+      "Warranty Revenue: €0; Warranty Liability: €1,200; Unearned Warranty Revenue: €1,800",
+      "Warranty Revenue: €0; Warranty Liability: €750; Unearned Warranty Revenue: €1,800",
+      "Warranty Revenue: €360; Warranty Liability: €750; Unearned Warranty Revenue: €1,440"
+    ],
+    "answer": 2,
+    "explanation": "延長保養係 2027–2029 年先生效，所以 2025 年確認嘅 Warranty Revenue = €0，期末 Unearned Warranty Revenue 維持 €1,800（W11 S17–20 Hamlin 陷阱！）。Assurance-type 期末 Warranty Liability = €1,200 − €450 = €750。",
+    "difficulty": 3,
+    "source": "W11 S17-20",
+    "tags": [
+      "warranties",
+      "calculation",
+      "trap"
+    ]
+  },
+  {
+    "id": "liab-q011",
+    "stem": "Continuing with service-type warranties: on January 1, 2025, a company sold a 3-year extended warranty for $3,600 covering January 1, 2027 to December 31, 2029 (straight-line recognition). During 2027, the company incurred $400 of actual repair costs under this extended warranty. What is the net effect of the service-type warranty on 2027 profit or loss?",
+    "options": [
+      "Increase of $1,200",
+      "No effect ($0)",
+      "Decrease of $400",
+      "Increase of $800"
+    ],
+    "answer": 3,
+    "explanation": "2027 年屬延長保養第一年，按直線法確認 Warranty Revenue = $3,600 ÷ 3 = $1,200（Dr Unearned Warranty Revenue 1,200 / Cr Warranty Revenue 1,200）；實際維修成本 $400 發生時直接列支（Dr Warranty Expense 400 / Cr Cash 400）。淨利潤影響 = +$1,200 − $400 = +$800。",
+    "difficulty": 3,
+    "source": "W11 S16, S20",
+    "tags": [
+      "warranties",
+      "calculation"
+    ]
+  },
+  {
+    "id": "liab-q012",
+    "stem": "Under IFRS 15, a beverage manufacturer promises a supermarket chain a HK$600,000 promotional payment once the supermarket reaches a specified purchase volume. The supermarket does NOT provide any distinct advertising service or other good/service in return. Once the volume threshold is met and related sales revenue is recognized, how should the beverage manufacturer record this HK$600,000?",
+    "options": [
+      "Dr Selling Expense HK$600,000 / Cr Provision for Promotions HK$600,000",
+      "Disclose as a contingent liability only until cash is paid.",
+      "Dr Cost of Goods Sold HK$600,000 / Cr Payable to Customer HK$600,000",
+      "Dr Revenue HK$600,000 / Cr Payable to Customer HK$600,000"
+    ],
+    "answer": 3,
+    "explanation": "Minicase 3 官方答案！根據 IFRS 15，若應付客戶對價（consideration payable to a customer）並非換取獨立可區分嘅貨品或服務（no distinct good or service），必須記為交易價格及收入嘅扣減（Dr Revenue / Cr Payable to Customer），而唔係 Selling Expense 或 IAS 37 Provision。",
+    "difficulty": 3,
+    "source": "Minicase 3",
+    "tags": [
+      "consideration-payable",
+      "trap"
+    ]
+  },
+  {
+    "id": "liab-q013",
+    "stem": "Fluffy Foods sells 400,000 boxes of cereal at $4 each in 2025. Customers can redeem 10 box tops plus $1.00 cash for a ceramic mug that costs Fluffy $2.50. Fluffy estimates 50% of box tops will be redeemed. During 2025, Fluffy purchased 15,000 mugs for $37,500 and redeemed 80,000 box tops. What should Fluffy report on its December 31, 2025 Statement of Financial Position for Inventory of Premiums and Premium Liability?",
+    "options": [
+      "Inventory of Premiums: $17,500; Premium Liability: $18,000",
+      "Inventory of Premiums: $17,500; Premium Liability: $30,000",
+      "Inventory of Premiums: $25,500; Premium Liability: $18,000",
+      "Inventory of Premiums: $17,500; Premium Liability: $12,000"
+    ],
+    "answer": 0,
+    "explanation": "每隻杯淨成本 = $2.50 − $1.00 = $1.50。總預計兌換 = 400,000 × 50% = 200,000 box tops = 20,000 隻杯 -> 總預計 Premium Expense = 20,000 × $1.50 = $30,000。實際已兌換 = 80,000 ÷ 10 = 8,000 隻杯 -> 已記錄費用 = 8,000 × $1.50 = $12,000。期末 Premium Liability = $30,000 − $12,000 = $18,000。期末 Inventory of Premiums = (15,000 − 8,000) × $2.50 = $17,500（W11 S22–24 Fluffy 例子）。",
+    "difficulty": 3,
+    "source": "W11 S22-24",
+    "tags": [
+      "premiums",
+      "calculation"
+    ]
+  },
+  {
+    "id": "liab-q014",
+    "stem": "When a company incurs an existing legal obligation to dismantle and restore an oil platform at the end of its 5-year useful life, how is the initial environmental liability recorded?",
+    "options": [
+      "Dr Environmental Expense (undiscounted cost) / Cr Environmental Liability",
+      "No entry until dismantling begins in Year 5; disclose in notes only.",
+      "Dr Environmental Expense (present value of future cost) / Cr Environmental Liability (present value)",
+      "Dr Drilling Platform (present value of future cost) / Cr Environmental Liability (present value)"
+    ],
+    "answer": 3,
+    "explanation": "W11 S26–27：環保／退役負債（ARO）須以未來復原成本嘅 Present Value (PV) 資本化加入相關長期資產賬面值（Dr Drilling Platform / Cr Environmental Liability），唔可以即時全數入 Expense。",
+    "difficulty": 1,
+    "source": "W11 S26-27",
+    "tags": [
+      "environmental",
+      "journal-entry"
+    ]
+  },
+  {
+    "id": "liab-q015",
+    "stem": "As time passes each year after initial recognition of an environmental (decommissioning) liability, the periodic increase in the liability (unwinding of the discount) is recorded as:",
+    "options": [
+      "An addition to the related plant asset cost.",
+      "Depreciation Expense.",
+      "Interest Expense (Finance Cost).",
+      "Other Comprehensive Income (OCI)."
+    ],
+    "answer": 2,
+    "explanation": "W11 S29 及 Minicase 4：隨時間推移，環境負債每年按折現率遞增（unwinding of discount），借記 Interest Expense（Finance Cost），貸記 Environmental Liability，直至到期日增長至完整未來金額。",
+    "difficulty": 1,
+    "source": "W11 S29, Env Liab xlsx",
+    "tags": [
+      "environmental",
+      "concept"
+    ]
+  },
+  {
+    "id": "liab-q016",
+    "stem": "On January 1, 2025, Wildcat Oil erects an oil platform with a 5-year life and a legal dismantling obligation of $1,000,000 due at the end of 2029. Using a 10% discount rate, the initial PV is $620,920. What is Wildcat's Interest Expense for 2026 (Year 2) and the Environmental Liability balance at December 31, 2026 (rounded to nearest dollar)?",
+    "options": [
+      "Interest Expense: $62,092; Liability: $745,104",
+      "Interest Expense: $68,301; Liability: $751,313",
+      "Interest Expense: $100,000; Liability: $820,920",
+      "Interest Expense: $68,301; Liability: $683,012"
+    ],
+    "answer": 1,
+    "explanation": "複利攤銷計算（Env Liab xlsx）：2025 年利息 = $620,920 × 10% = $62,092 -> 2025 年底負債 = $620,920 + $62,092 = $683,012。2026 年利息 = $683,012 × 10% = $68,301.20 ≈ $68,301 -> 2026 年底負債 = $683,012 + $68,301 = $751,313。常見陷阱係用單利（A 錯誤）。",
+    "difficulty": 3,
+    "source": "W11 S27-29, Env Liab xlsx",
+    "tags": [
+      "environmental",
+      "calculation"
+    ]
+  },
+  {
+    "id": "liab-q017",
+    "stem": "On January 1, 2025, a chemical manufacturer records a 5-year site restoration obligation of HK$10,000,000 discounted at 5% (PV = HK$7,835,300). The capitalized restoration cost is depreciated straight-line over 5 years. What is the TOTAL expense recognized in Profit or Loss in 2025 related to this restoration obligation?",
+    "options": [
+      "HK$1,567,060",
+      "HK$391,765",
+      "HK$1,958,825",
+      "HK$2,000,000"
+    ],
+    "answer": 2,
+    "explanation": "2025 年 P&L 須確認兩項開支：(1) Depreciation Expense = HK$7,835,300 ÷ 5 = HK$1,567,060；(2) Interest Expense = HK$7,835,300 × 5% = HK$391,765。總開支 = HK$1,567,060 + HK$391,765 = HK$1,958,825（Minicase 4 + Env Liab xlsx 結合考法）。",
+    "difficulty": 3,
+    "source": "Env Liab xlsx, Minicase 4",
+    "tags": [
+      "environmental",
+      "calculation"
+    ]
+  },
+  {
+    "id": "liab-q018",
+    "stem": "At the end of its 5-year useful life, Wildcat Oil's Environmental Liability has accreted to $1,000,000. Wildcat pays an outside contractor $1,045,000 cash to dismantle the platform. What journal entry does Wildcat record upon settlement?",
+    "options": [
+      "Dr Environmental Liability 1,000,000; Dr Loss on Settlement of Environmental Liability 45,000 / Cr Cash 1,045,000",
+      "Dr Environmental Liability 1,000,000; Dr Drilling Platform 45,000 / Cr Cash 1,045,000",
+      "Dr Environmental Liability 1,045,000 / Cr Cash 1,045,000",
+      "Dr Environmental Liability 1,000,000 / Cr Gain on Settlement 45,000; Cr Cash 955,000"
+    ],
+    "answer": 0,
+    "explanation": "W11 S30：結算時沖銷負債賬面值 $1,000,000，實際支付現金 $1,045,000（比預計貴 $45,000），差額確認為 Loss on Settlement of Environmental Liability $45,000（若比預計平，如 S30 付 $995,000，則確認 Gain $5,000）。",
+    "difficulty": 2,
+    "source": "W11 S30",
+    "tags": [
+      "environmental",
+      "journal-entry"
+    ]
+  },
+  {
+    "id": "liab-q019",
+    "stem": "Under IAS 37, an onerous contract is measured at the 'least net cost of exiting from the contract,' which is:",
+    "options": [
+      "The higher of the cost of fulfilling the contract or the penalty for failing to fulfill it.",
+      "The lower of the net cost of fulfilling the contract or the compensation/penalties arising from failure to fulfill it.",
+      "The total undiscounted gross revenue remaining under the contract.",
+      "Only the incremental variable costs of fulfilling the contract, excluding any directly related overhead allocations."
+    ],
+    "answer": 1,
+    "explanation": "W11 S31 及 Minicase 5：Onerous contract 撥備為「履約淨虧損」與「違約罰款」兩者嘅較低者（lower of）。注意 D 錯誤，因為 IAS 37 規定履約成本同時包括增量成本及直接相關嘅其他成本分攤（directly related production overheads）。",
+    "difficulty": 2,
+    "source": "W11 S31, Minicase 5",
+    "tags": [
+      "onerous-contracts",
+      "concept"
+    ]
+  },
+  {
+    "id": "liab-q020",
+    "stem": "Precision Components Ltd has a non-cancellable 2-year supply contract with remaining revenue of HK$6,000,000. Direct costs to fulfill the contract are HK$7,400,000 (comprising HK$4,000,000 materials, HK$2,500,000 direct labour, and HK$900,000 directly related production overheads). Alternatively, Precision can cancel the contract by paying a penalty of HK$1,800,000. Assume no assets require impairment. What onerous contract provision should be recognized?",
+    "options": [
+      "HK$500,000",
+      "HK$1,400,000",
+      "HK$1,800,000",
+      "HK$7,400,000"
+    ],
+    "answer": 1,
+    "explanation": "履約總直接成本 = HK$7,400,000（含直接相關生產間接費用 HK$900,000），履約淨虧損 = HK$7,400,000 − HK$6,000,000 = HK$1,400,000；違約罰款 = HK$1,800,000。取較低者 = HK$1,400,000。注意選項 A（$500,000）係錯誤剔除咗 $900,000 直接相關間接費用嘅陷阱！",
+    "difficulty": 3,
+    "source": "W11 S31-33, Minicase 5",
+    "tags": [
+      "onerous-contracts",
+      "calculation",
+      "trap"
+    ]
+  },
+  {
+    "id": "liab-q021",
+    "stem": "On December 20, 2025, the Board of Directors of Pacific Ltd formally approves a detailed plan to close a factory on March 31, 2026, with estimated direct severance costs of HK$4,000,000. However, management waits until January 6, 2026 to announce the plan to employees and suppliers. How much restructuring provision should Pacific recognize at December 31, 2025?",
+    "options": [
+      "HK$4,000,000",
+      "HK$2,000,000",
+      "HK$0",
+      "HK$4,000,000, provided it is discounted to present value."
+    ],
+    "answer": 2,
+    "explanation": "Minicase 6 及 W11 S35–36 必考陷阱：僅有董事會內部批准（Board approval alone）並唔構成 Constructive obligation！必須於結算日前開始實施或對受影響人士公佈計劃主要內容。1 月 6 日先公佈，故 12 月 31 日撥備 = HK$0。",
+    "difficulty": 3,
+    "source": "W11 S35-36, Minicase 6",
+    "tags": [
+      "restructuring",
+      "trap"
+    ]
+  },
+  {
+    "id": "liab-q022",
+    "stem": "Before year-end, Rodea Group approves and publicly announces a detailed formal plan to close a division. Estimated costs are: employee termination (severance) costs HK$2,400,000; lease termination penalty HK$600,000; staff retraining HK$350,000; moving equipment to another plant HK$250,000; marketing campaign HK$200,000; and expected future operating losses of the division until closure HK$500,000. What amount should be recognized as a restructuring provision?",
+    "options": [
+      "HK$2,400,000",
+      "HK$4,300,000",
+      "HK$3,600,000",
+      "HK$3,000,000"
+    ],
+    "answer": 3,
+    "explanation": "W11 S37 Included vs Excluded 表：只可計入直接、增量嘅重組成本，即裁員遣散費（HK$2,400,000）+ 租約終止罰款（HK$600,000）= HK$3,000,000。員工培訓、搬遷設備、市場推廣及預期未來營運虧損均與未來持續營運相關，必須剔除！",
+    "difficulty": 3,
+    "source": "W11 S37, Minicase 6",
+    "tags": [
+      "restructuring",
+      "calculation"
+    ]
+  },
+  {
+    "id": "liab-q023",
+    "stem": "Which of the following is REQUIRED to be disclosed in the notes to the financial statements for each major class of provisions under IAS 37?",
+    "options": [
+      "A reconciliation of the beginning to ending balance showing additions, amounts utilized, and changes in estimates.",
+      "The exact names of all legal plaintiffs and individual settlement offers.",
+      "A five-year forecast of future operating losses.",
+      "No disclosures are required once a provision is recognized on the Statement of Financial Position."
+    ],
+    "answer": 0,
+    "explanation": "W11 S38–39（Nokia 例子）：IAS 37 規定須為每一主要類別嘅撥備提供期初至期末對賬表（reconciliation），以及撥備性質、預期流出時間、不確定性及預期補償。",
+    "difficulty": 1,
+    "source": "W11 S38-39",
+    "tags": [
+      "provisions",
+      "disclosure"
+    ]
+  },
+  {
+    "id": "liab-q024",
+    "stem": "Which of the following describes a contingent liability under IAS 37?",
+    "options": [
+      "A present obligation where an outflow is probable (>50%) and reliably estimable.",
+      "A possible obligation, or a present obligation where an outflow is not probable (≤50%) or cannot be reliably estimated.",
+      "Any liability that will be settled after more than 12 months.",
+      "A liability of uncertain timing or amount that is recognized on the Statement of Financial Position."
+    ],
+    "answer": 1,
+    "explanation": "W11 S40：Contingent liability 唔入賬，因為佢係 (a) possible obligation、(b) outflow 唔係 probable（≤50%）嘅 present obligation、或 (c) 無法可靠估計嘅 present obligation。A 及 D 描述嘅係 Provision。",
+    "difficulty": 1,
+    "source": "W11 S40",
+    "tags": [
+      "contingencies",
+      "definition"
+    ]
+  },
+  {
+    "id": "liab-q025",
+    "stem": "Company X is being sued for $1,000,000. Legal counsel assesses the probability of losing at 30% (possible, not probable). Company Y is suing a competitor for $1,000,000, and legal counsel assesses the probability of winning at 30% (possible, not probable). Under IAS 37, what are the correct accounting treatments?",
+    "options": [
+      "Company X: Disclose contingent liability; Company Y: Disclose contingent asset.",
+      "Company X: Neither recognize nor disclose; Company Y: Neither recognize nor disclose.",
+      "Company X: Recognize provision; Company Y: Disclose contingent asset.",
+      "Company X: Disclose contingent liability; Company Y: Neither recognize nor disclose."
+    ],
+    "answer": 3,
+    "explanation": "W11 S41 & S44 不對稱概率表！當概率為 30%（5–50% Possible）：負債（Company X）須作附註披露（Disclosure required）；資產（Company Y）則無需披露（No disclosure required）！",
+    "difficulty": 3,
+    "source": "W11 S41, S44",
+    "tags": [
+      "contingencies",
+      "classification",
+      "trap"
+    ]
+  },
+  {
+    "id": "liab-q026",
+    "stem": "Alpha Ltd is suing Beta Ltd for patent infringement. Legal counsel advises that it is probable (75% chance) that Alpha will win $4,000,000 in damages. How should Alpha Ltd report this at year-end under IAS 37?",
+    "options": [
+      "Recognize a receivable and gain of $4,000,000.",
+      "Recognize a receivable and gain of $3,000,000 (75% × $4,000,000).",
+      "Disclose a contingent asset in the notes to the financial statements, avoiding misleading indications of income.",
+      "Neither recognize nor disclose until cash is received."
+    ],
+    "answer": 2,
+    "explanation": "W11 S43–44：Contingent asset 喺概率屬 Probable（51–90%）時，**只喺附註披露**，唔可以確認為資產（並須避免給予誤導性收入暗示）。只有當幾乎確定（virtually certain, ≥90%）時先入賬為正式資產。",
+    "difficulty": 2,
+    "source": "W11 S43-44",
+    "tags": [
+      "contingencies",
+      "classification"
+    ]
+  },
+  {
+    "id": "liab-q027",
+    "stem": "When does a contingent asset cease to be contingent and become recognized as an asset on the Statement of Financial Position under IAS 37?",
+    "options": [
+      "When an inflow of economic benefits is more likely than not (>50%).",
+      "When an inflow of economic benefits is reasonably possible (5–50%).",
+      "When a lawsuit is formally filed in court.",
+      "When an inflow of economic benefits is virtually certain (at least 90%)."
+    ],
+    "answer": 3,
+    "explanation": "W11 S44：只有當經濟利益流入達至 Virtually certain（至少 90%）時，該資產唔再屬於 contingent，方可於 SFP 上確認為正式資產。",
+    "difficulty": 1,
+    "source": "W11 S44",
+    "tags": [
+      "contingencies",
+      "recognition"
+    ]
+  },
+  {
+    "id": "liab-q028",
+    "stem": "A company faces a lawsuit where legal counsel assesses the probability of an unfavorable outcome as 70% (probable), but states that the potential damages CANNOT be reliably estimated because the legal claim is unprecedented. Under IAS 37, the company should:",
+    "options": [
+      "Accrue a provision equal to the plaintiff's maximum claim.",
+      "Disclose a contingent liability in the notes to the financial statements.",
+      "Neither accrue nor disclose the lawsuit.",
+      "Accrue a provision equal to 70% of the company's total equity."
+    ],
+    "answer": 1,
+    "explanation": "W11 S9 矩陣及 S40：即使流出屬 Probable（>50%），但只要無法可靠估計（Not subject to estimate），就唔符合確認 Provision 嘅第三個條件，必須歸類為 Contingent Liability 並於附註披露。",
+    "difficulty": 2,
+    "source": "W11 S9, S40",
+    "tags": [
+      "contingencies",
+      "classification"
+    ]
+  },
+  {
+    "id": "liab-q029",
+    "stem": "On December 31, 2025, Horizon Corp has a $5,000,000 bank loan maturing on February 15, 2026. On January 20, 2026 (before the 2025 financial statements are authorized for issue), Horizon signs a binding agreement with the bank to refinance the loan on a 5-year basis. Under IAS 1 (IFRS), how should Horizon classify the $5,000,000 loan on its December 31, 2025 Statement of Financial Position?",
+    "options": [
+      "As a non-current liability because the refinancing was completed before the financial statements were authorized for issue.",
+      "As a current liability because Horizon did not have the right to defer settlement for at least 12 months at the reporting date (December 31, 2025).",
+      "Split 50% current and 50% non-current.",
+      "As a contingent liability in the notes."
+    ],
+    "answer": 1,
+    "explanation": "（課本補充 — Kieso Ch 12 / IAS 1 必考！）IFRS 要求公司必須於**結算日當日（Dec 31, 2025）**已經擁有延期償還至少 12 個月嘅權利，先可列為 Non-current Liability。2026 年 1 月 20 日先簽署續期協議，喺 IFRS 下仍須列為 Current Liability（僅作期後事項附註披露）。",
+    "difficulty": 3,
+    "source": "Kieso Ch 12 (IAS 1)",
+    "tags": [
+      "current-liabilities",
+      "classification",
+      "trap"
+    ]
+  },
+  {
+    "id": "liab-q030",
+    "stem": "Which of the following items should NOT be reported as a current liability on the Statement of Financial Position at December 31, 2025?",
+    "options": [
+      "Cash dividends declared on December 15, 2025, payable on January 20, 2026.",
+      "Customer deposits received in advance for goods to be delivered in March 2026.",
+      "Cumulative preference dividends in arrears that have NOT yet been declared by the Board.",
+      "Portion of a 10-year bank loan due within the next 12 months, to be paid from operating cash."
+    ],
+    "answer": 2,
+    "explanation": "（課本補充 — Kieso Ch 12）未經董事會宣派嘅累積優先股拖欠股息（cumulative preference dividends in arrears）並唔構成現時負債，只需喺附註披露！A（已宣派現金股息）、B（預收貨款）、D（12 個月內到期長期債務）全部屬 Current Liabilities。",
+    "difficulty": 2,
+    "source": "Kieso Ch 12",
+    "tags": [
+      "current-liabilities",
+      "classification"
+    ]
+  },
+  {
+    "id": "liab-q031",
+    "stem": "During December 2025, a retailer's cash register showed total cash receipts of $216,000, which included an 8% sales tax (VAT) collected on behalf of the government. What amounts should the retailer record for Sales Revenue and Sales Tax Payable?",
+    "options": [
+      "Sales Revenue: $216,000; Sales Tax Payable: $17,280",
+      "Sales Revenue: $198,720; Sales Tax Payable: $17,280",
+      "Sales Revenue: $200,000; Sales Tax Payable: $16,000",
+      "Sales Revenue: $216,000; Sales Tax Payable: $0"
+    ],
+    "answer": 2,
+    "explanation": "（課本補充 — Kieso Ch 12）總收款 $216,000 包含 8% 銷售稅，所以 Sales Revenue = $216,000 ÷ 1.08 = $200,000；Sales Tax Payable = $216,000 − $200,000 = $16,000。常見錯誤係直接用 $216,000 × 8% = $17,280（B 錯誤）。",
+    "difficulty": 2,
+    "source": "Kieso Ch 12",
+    "tags": [
+      "current-liabilities",
+      "calculation"
+    ]
+  },
+  {
+    "id": "liab-q032",
+    "stem": "Before recognizing a separate provision for an onerous contract under IAS 37, what must an entity do first?",
+    "options": [
+      "Obtain written approval from the counterparty to cancel the contract.",
+      "Recognize any impairment loss that has occurred on assets used in fulfilling the contract.",
+      "Reclassify all related revenue as Unearned Revenue.",
+      "Reverse any previously recognized depreciation on plant assets."
+    ],
+    "answer": 1,
+    "explanation": "Minicase 5 官方答案明確指出：'Before recognising a separate provision, the company first recognises any impairment loss on assets used to fulfil the contract.'",
+    "difficulty": 3,
+    "source": "Minicase 5",
+    "tags": [
+      "onerous-contracts",
+      "concept"
+    ]
+  },
+  {
+    "id": "liab-q033",
+    "stem": "Before year-end adjusting entries, Metro Ltd has Current Assets of $600,000 and Current Liabilities of $300,000 (Current Ratio = 2.00). At year-end, Metro recognizes a current litigation provision of $100,000. What is Metro's new Current Ratio, and how does this entry affect its Debt-to-Assets Ratio?",
+    "options": [
+      "Current Ratio = 1.50; Debt-to-Assets Ratio increases.",
+      "Current Ratio = 1.50; Debt-to-Assets Ratio decreases.",
+      "Current Ratio = 2.33; Debt-to-Assets Ratio increases.",
+      "Current Ratio = 2.00; Debt-to-Assets Ratio is unchanged."
+    ],
+    "answer": 0,
+    "explanation": "確認流動訴訟撥備（Dr Litigation Expense 100,000 / Cr Provision for Litigation 100,000）令 Current Liabilities 由 $300,000 增至 $400,000，Current Assets 維持 $600,000，新 Current Ratio = $600,000 ÷ $400,000 = 1.50；同時 Total Liabilities 上升而 Total Assets 不變，故 Debt-to-Assets Ratio 上升。",
+    "difficulty": 2,
+    "source": "Kieso Ch 12",
+    "tags": [
+      "ratios",
+      "calculation"
+    ]
+  },
+  {
+    "id": "liab-q034",
+    "stem": "Assuming a company's Debt-to-Assets Ratio is currently 0.50 (50%) and its Current Ratio is 1.80, how does the initial recognition of a 10-year Environmental (Decommissioning) Liability of $1,000,000 (Dr Plant Asset $1,000,000 / Cr Non-current Environmental Liability $1,000,000) immediately affect these two ratios?",
+    "options": [
+      "Current Ratio decreases; Debt-to-Assets Ratio decreases.",
+      "Current Ratio is unchanged; Debt-to-Assets Ratio increases.",
+      "Current Ratio is unchanged; Debt-to-Assets Ratio is unchanged.",
+      "Current Ratio increases; Debt-to-Assets Ratio increases."
+    ],
+    "answer": 1,
+    "explanation": "初始確認 10 年期環保負債同時增加 Non-current Asset 同 Non-current Liability $1,000,000，唔影響流動資產或流動負債，故 Current Ratio 不變。至於 Debt-to-Assets Ratio，由於原比率為 0.50（< 1），分子（Total Liabilities）同分母（Total Assets）同時加相同正數 $1,000,000 會令比率向 1 靠近，即 Debt-to-Assets Ratio **上升**！",
+    "difficulty": 3,
+    "source": "W11 S26-27, Kieso Ch 12",
+    "tags": [
+      "ratios",
+      "environmental",
+      "trap"
+    ]
+  }
+]

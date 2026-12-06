@@ -19,9 +19,9 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from build_site import TOPICS, normalize_md  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
-SRC = ROOT / "cheatsheet" / "cheatsheet.md"
-OUT_HTML = ROOT / "cheatsheet" / "cheatsheet.html"
-OUT_PDF = ROOT / "cheatsheet" / "ACCT3030_Midterm_CheatSheet.pdf"
+SRC = ROOT / "cheatsheet" / "final_cheatsheet.md"
+OUT_HTML = ROOT / "cheatsheet" / "final_cheatsheet.html"
+OUT_PDF = ROOT / "cheatsheet" / "ACCT3030_Final_CheatSheet.pdf"
 EDGE = Path(r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe")
 COLORS = {t["id"]: t["color"] for t in TOPICS}
 COLORS["gen"] = "#475467"
@@ -82,7 +82,7 @@ def render(font_pt):
         html = html.replace("⚠", '<span class="warn">⚠</span>')
         chunks.append(html)
     body = "\n".join(chunks)
-    doc = (f'<!doctype html><html lang="zh-Hant-HK"><head><meta charset="utf-8"><title>ACCT3030 Midterm Cheat Sheet</title>'
+    doc = (f'<!doctype html><html lang="zh-Hant-HK"><head><meta charset="utf-8"><title>ACCT3030 Final Exam Cheat Sheet</title>'
            f'<style>{CSS.replace("__FONT__", str(font_pt))}</style></head><body><div class="sheet">{body}</div></body></html>')
     OUT_HTML.write_text(doc, encoding="utf-8")
 

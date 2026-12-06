@@ -1,0 +1,614 @@
+[
+  {
+    "id": "equity-q001",
+    "stem": "Which of the following is NOT one of the four proportional rights normally granted to ordinary shareholders in a company limited by shares?",
+    "options": [
+      "The right to share proportionately in profits and losses.",
+      "The right to share proportionately in management through voting.",
+      "The right to receive a fixed annual cash dividend before any funds are retained.",
+      "The preemptive right to purchase newly issued shares of the same class."
+    ],
+    "answer": 2,
+    "explanation": "普通股股東並無收取固定年度現金股息嘅權利（派息由董事會酌情宣派，固定股息一般屬優先股特徵）。A、B、D 均為 Slide 3 列出嘅 4 大比例權利（加上 assets upon liquidation）。",
+    "difficulty": 1,
+    "source": "W12 S3",
+    "tags": [
+      "corporate-form"
+    ]
+  },
+  {
+    "id": "equity-q002",
+    "stem": "Under IFRS, which of the following items is presented as a deduction (contra-equity account) within the Equity section of the Statement of Financial Position?",
+    "options": [
+      "Treasury shares",
+      "Non-controlling interest",
+      "Ordinary share dividend distributable",
+      "Share premium—ordinary"
+    ],
+    "answer": 0,
+    "explanation": "Treasury shares（庫存股）屬 contra-equity account，喺 Equity 內以負數扣減 Total Equity。Non-controlling interest、Ordinary share dividend distributable 同 Share premium—ordinary 全部都係 Equity 嘅正數（貸方）組成部分。",
+    "difficulty": 1,
+    "source": "W12 S4, S12",
+    "tags": [
+      "classification",
+      "treasury"
+    ]
+  },
+  {
+    "id": "equity-q003",
+    "stem": "A corporation issues 10,000 ordinary shares of $2 par value for $15 per share and pays $8,000 in direct incremental underwriting and legal fees to complete the offering. Under IAS 32, what is the amount credited to Share Premium—Ordinary and the expense recognized in Profit or Loss?",
+    "options": [
+      "Share Premium—Ordinary: $122,000; Expense: $0",
+      "Share Premium—Ordinary: $130,000; Expense: $8,000",
+      "Share Premium—Ordinary: $130,000; Expense: $0",
+      "Share Premium—Ordinary: $142,000; Expense: $8,000"
+    ],
+    "answer": 0,
+    "explanation": "發行總所得 = 10,000 × $15 = $150,000；面值 Share Capital = 10,000 × $2 = $20,000；原溢價 = $130,000。依 IAS 32，direct incremental share issue costs ($8,000) 必須直接扣減 Equity（Share Premium—Ordinary），故淨 Share Premium = $130,000 − $8,000 = $122,000，P&L 費用為 $0。",
+    "difficulty": 2,
+    "source": "課本補充 (IAS 32)",
+    "tags": [
+      "issuance",
+      "calculation"
+    ]
+  },
+  {
+    "id": "equity-q004",
+    "stem": "Harbour Corp. issues 2,000 ordinary shares ($5 par value, fair value $18/share) and 1,000 preference shares ($20 par value, fair value $24/share) for a lump sum of $54,000. Using the proportional method, how much should be credited to Share Premium—Ordinary?",
+    "options": [
+      "$26,000",
+      "$22,400",
+      "$32,400",
+      "$18,750"
+    ],
+    "answer": 1,
+    "explanation": "Proportional Method：Ordinary FV = 2,000 × $18 = $36,000；Preference FV = 1,000 × $24 = $24,000；總 FV = $60,000。分配俾 Ordinary 嘅金額 = $54,000 × ($36,000 ÷ $60,000) = $32,400（選項 C 係總分配額，未減面值！）。扣除面值 Share Capital—Ordinary (2,000 × $5 = $10,000)，Share Premium—Ordinary = $32,400 − $10,000 = $22,400。",
+    "difficulty": 3,
+    "source": "W12 S5",
+    "tags": [
+      "issuance",
+      "calculation"
+    ]
+  },
+  {
+    "id": "equity-q005",
+    "stem": "Kowloon Ltd. issues 1,500 ordinary shares ($10 par value, fair value $22/share) and 500 preference shares ($50 par value, fair value unknown) for a lump sum of $60,000. Under the incremental method, what is the amount credited to Share Premium—Preference?",
+    "options": [
+      "$2,000",
+      "$0",
+      "$5,000",
+      "$27,000"
+    ],
+    "answer": 0,
+    "explanation": "Incremental Method：先按已知 FV 分配俾 Ordinary = 1,500 × $22 = $33,000；剩餘分配俾 Preference = $60,000 − $33,000 = $27,000。扣除面值 Share Capital—Preference (500 × $50 = $25,000)，Share Premium—Preference = $27,000 − $25,000 = $2,000。",
+    "difficulty": 2,
+    "source": "W12 S6",
+    "tags": [
+      "issuance",
+      "calculation"
+    ]
+  },
+  {
+    "id": "equity-q006",
+    "stem": "Vertex Ltd. issues 10,000 ordinary shares (€10 par value) to acquire a patent. The fair value of the patent is reliably determined to be €150,000, while the fair value of the shares is €140,000. At what amount should Vertex record the patent?",
+    "options": [
+      "€100,000",
+      "€140,000",
+      "€145,000",
+      "€150,000"
+    ],
+    "answer": 3,
+    "explanation": "非現金發行股份（Non-cash transaction）嘅 Priority One 係使用所取得財產或服務嘅公允價值（FV of the patent = €150,000）。只有當財產/服務 FV 無法可靠計量時，先會轉用 Shares 嘅 FV (€140,000)。",
+    "difficulty": 2,
+    "source": "W12 S7",
+    "tags": [
+      "issuance",
+      "concept"
+    ]
+  },
+  {
+    "id": "equity-q007",
+    "stem": "When a company issues shares for a patent and neither the fair value of the patent nor the fair value of the shares can be reliably determined, how should the transaction be measured?",
+    "options": [
+      "At the par value of the shares issued.",
+      "At zero until the patent generates cash flows.",
+      "At the historical carrying amount of the patent on the seller's books.",
+      "Using an independent consultant's valuation of the patent based on discounted expected cash flows."
+    ],
+    "answer": 3,
+    "explanation": "Slide 7 明確列明第 3 層優先次序：若財產及股份 FV 均無法可靠計量，應由 independent consultant 根據 discounted expected cash flows 估值入帳，絕非按面值或賣方賬面值入帳。",
+    "difficulty": 1,
+    "source": "W12 S7",
+    "tags": [
+      "issuance",
+      "concept"
+    ]
+  },
+  {
+    "id": "equity-q008",
+    "stem": "Under IAS 32, how should preference shares with a mandatory redemption date at a fixed amount be classified on the Statement of Financial Position, and how are their dividends reported?",
+    "options": [
+      "As a Financial Liability; dividends recognized as Interest Expense in Profit or Loss.",
+      "As Equity; dividends deducted from Retained Earnings.",
+      "As a Financial Liability; dividends deducted from Retained Earnings.",
+      "As a Contra-Equity account; dividends recognized as Other Comprehensive Income."
+    ],
+    "answer": 0,
+    "explanation": "具強制贖回條款（mandatory redemption）嘅優先股令發行人承擔交付現金嘅合約義務，按 IAS 32 必須分類為 Financial Liability（負債），而非 Equity；因此派發嘅優先股息實質上屬借貸成本，應確認為 P&L 嘅 Interest Expense。",
+    "difficulty": 3,
+    "source": "W12 S8; 課本補充 (IAS 32)",
+    "tags": [
+      "preference",
+      "classification"
+    ]
+  },
+  {
+    "id": "equity-q009",
+    "stem": "Which of the following statements regarding dividends in arrears on cumulative preference shares is TRUE?",
+    "options": [
+      "They must be accrued as a current liability at each reporting date.",
+      "They are not a liability until declared, but must be disclosed in the notes to the financial statements.",
+      "They are permanently forfeited if the Board of Directors skips a dividend.",
+      "They are recorded by debiting Retained Earnings and crediting Share Premium—Preference."
+    ],
+    "answer": 1,
+    "explanation": "Cumulative preference shares 嘅 dividends in arrears 喺董事會未正式宣派前並唔構成法律責任（NOT a liability），但必須喺 Notes to the Financial Statements 中披露。選項 C 係 non-cumulative 嘅特徵。",
+    "difficulty": 2,
+    "source": "W12 S8; 課本補充",
+    "tags": [
+      "preference",
+      "classification"
+    ]
+  },
+  {
+    "id": "equity-q010",
+    "stem": "Apex Ltd. has 8,000 shares of 5%, $50 par cumulative, non-participating preference shares and 40,000 ordinary shares outstanding. No dividends were declared in 2024 or 2025. In 2026, Apex declares total cash dividends of $95,000. How much do ordinary shareholders receive in 2026?",
+    "options": [
+      "$75,000",
+      "$55,000",
+      "$35,000",
+      "$20,000"
+    ],
+    "answer": 2,
+    "explanation": "每年優先股息 = 8,000 × $50 × 5% = $20,000。因屬 Cumulative，2024 及 2025 兩年拖欠 = 2 × $20,000 = $40,000，加 2026 當年度 $20,000，優先股共收 $60,000。普通股收到餘額 = $95,000 − $60,000 = $35,000。（選項 A 錯用 non-cumulative 只減 $20,000。）",
+    "difficulty": 3,
+    "source": "W12 S8; 課本補充",
+    "tags": [
+      "preference",
+      "calculation"
+    ]
+  },
+  {
+    "id": "equity-q011",
+    "stem": "Which of the following is NOT a typical reason for a corporation to reacquire its own shares as treasury shares?",
+    "options": [
+      "To provide tax-efficient distributions of excess cash to shareholders.",
+      "To increase earnings per share (EPS) and return on equity (ROE).",
+      "To recognize a trading gain in Profit or Loss when the share price rises.",
+      "To provide shares for employee compensation plans or thwart takeover attempts."
+    ],
+    "answer": 2,
+    "explanation": "回購及再發行庫存股永遠唔可以喺 P&L 確認任何 Gain 或 Loss！A、B、D 均為 Slide 9 列出嘅正當回購原因。",
+    "difficulty": 1,
+    "source": "W12 S9",
+    "tags": [
+      "treasury",
+      "concept"
+    ]
+  },
+  {
+    "id": "equity-q012",
+    "stem": "Under the cost method, when a company reacquires its own ordinary shares as treasury shares, the transaction:",
+    "options": [
+      "Decreases Total Assets and decreases Total Equity.",
+      "Increases Total Assets and increases Total Equity.",
+      "Has no effect on Total Assets or Total Equity.",
+      "Decreases Total Assets and increases Share Premium—Treasury."
+    ],
+    "answer": 0,
+    "explanation": "回購庫存股分錄為 Dr. Treasury Shares (contra-equity) / Cr. Cash (asset)，因此 Total Assets（現金減少）及 Total Equity（權益抵銷帳戶增加）同時減少。",
+    "difficulty": 1,
+    "source": "W12 S10–12",
+    "tags": [
+      "treasury",
+      "classification"
+    ]
+  },
+  {
+    "id": "equity-q013",
+    "stem": "Under the cost method, when a company reissues treasury shares at a price BELOW their reacquisition cost, what is the effect on Total Assets and Total Equity?",
+    "options": [
+      "Total Assets decrease; Total Equity decreases.",
+      "Total Assets increase; Total Equity decreases.",
+      "Total Assets increase; Total Equity is unchanged.",
+      "Total Assets increase; Total Equity increases."
+    ],
+    "answer": 3,
+    "explanation": "經典陷阱題（Slide 13）！無論高於定低於成本再發行庫存股，公司都收到現金（Dr. Cash），同時減少 contra-equity（Cr. Treasury Shares），雖然差額會扣減 Share Premium—Treasury 或 Retained Earnings，但淨結果永遠係 Total Assets 同 Total Equity 同時增加（增加額等於收到嘅現金）！",
+    "difficulty": 3,
+    "source": "W12 S13, S15–17",
+    "tags": [
+      "treasury",
+      "trap"
+    ]
+  },
+  {
+    "id": "equity-q014",
+    "stem": "Metro Corp. repurchased 5,000 of its own ordinary shares at $14 per share. Later, it reissued 2,000 treasury shares at $17 per share, and subsequently reissued another 2,500 treasury shares at $11 per share. Under the cost method, what is the debit to Retained Earnings on the second reissuance?",
+    "options": [
+      "$0",
+      "$7,500",
+      "$6,000",
+      "$1,500"
+    ],
+    "answer": 3,
+    "explanation": "第一次再發行 (2,000 股 @ $17)：高於成本 $3/股，Cr. Share Premium—Treasury = 2,000 × ($17 − $14) = $6,000。第二次再發行 (2,500 股 @ $11)：低於成本 $3/股，總差額 = 2,500 × ($14 − $11) = $7,500。先扣盡 Share Premium—Treasury $6,000，餘額 $7,500 − $6,000 = $1,500 借記 Retained Earnings。",
+    "difficulty": 3,
+    "source": "W12 S14–17",
+    "tags": [
+      "treasury",
+      "calculation"
+    ]
+  },
+  {
+    "id": "equity-q015",
+    "stem": "Under the cost method, if treasury shares are reissued below cost and the credit balance in Share Premium—Treasury is exhausted, where is the remaining excess of cost over selling price debited?",
+    "options": [
+      "Share Premium—Ordinary",
+      "Loss on Sale of Treasury Shares (Profit or Loss)",
+      "Retained Earnings",
+      "Share Capital—Ordinary"
+    ],
+    "answer": 2,
+    "explanation": "根據 Slide 16–17，當 Share Premium—Treasury 餘額歸零後，剩餘差額必須借記 Retained Earnings。絕對唔可以扣 Share Premium—Ordinary（只有註銷 Retirement 先會扣原溢價），亦絕不可計入 P&L。",
+    "difficulty": 2,
+    "source": "W12 S16–17",
+    "tags": [
+      "treasury",
+      "concept"
+    ]
+  },
+  {
+    "id": "equity-q016",
+    "stem": "Beacon Ltd. had Total Equity of $800,000 on January 1. During the year, it repurchased 4,000 ordinary shares at $12 per share and later reissued 1,500 of those treasury shares at $10 per share. Ignoring all other transactions, what is Beacon's Total Equity after these two transactions?",
+    "options": [
+      "$752,000",
+      "$764,000",
+      "$767,000",
+      "$770,000"
+    ],
+    "answer": 2,
+    "explanation": "回購 4,000 股 @ $12 減少權益 $48,000（$800,000 − $48,000 = $752,000）。再發行 1,500 股 @ $10 收到現金 $15,000，令總權益增加 $15,000（$752,000 + $15,000 = $767,000）。（檢驗：Cr. Treasury Shares $18,000 使權益 +$18,000，Dr. RE $3,000 使權益 -$3,000，淨影響仍為 +$15,000。）",
+    "difficulty": 3,
+    "source": "W12 S12–17",
+    "tags": [
+      "treasury",
+      "calculation"
+    ]
+  },
+  {
+    "id": "equity-q017",
+    "stem": "Which of the following is a consequence of retiring treasury shares?",
+    "options": [
+      "Total Equity decreases by the cost of the retired shares.",
+      "A gain or loss is recognized in Profit or Loss for the difference between repurchase cost and par value.",
+      "The number of outstanding shares decreases at the date of retirement.",
+      "The number of issued shares decreases, and the retired shares revert to authorized and unissued status."
+    ],
+    "answer": 3,
+    "explanation": "Slide 18：註銷庫存股會取消 treasury shares、減少 issued shares，並令該等股份恢復為 authorized and unissued shares。注意：outstanding shares 喺回購嗰陣已經減少咗，註銷時唔再變；註銷純屬權益內部重分類，對 Total Equity 同 P&L 均無影響。",
+    "difficulty": 2,
+    "source": "W12 S18",
+    "tags": [
+      "retirement",
+      "concept"
+    ]
+  },
+  {
+    "id": "equity-q018",
+    "stem": "Orion Ltd. originally issued 20,000 ordinary shares of $2 par value at $9 per share. Later, it repurchased 3,000 shares at $12 per share and immediately retired them. In the retirement entry, what are the debits to Share Premium—Ordinary and Retained Earnings, respectively?",
+    "options": [
+      "Share Premium—Ordinary: $21,000; Retained Earnings: $9,000",
+      "Share Premium—Ordinary: $30,000; Retained Earnings: $0",
+      "Share Premium—Ordinary: $21,000; Retained Earnings: $3,000",
+      "Share Premium—Ordinary: $0; Retained Earnings: $30,000"
+    ],
+    "answer": 0,
+    "explanation": "原發行每股面值 $2、每股溢價 $7（$9 − $2）。註銷 3,000 股（回購成本 $36,000）：Dr. Share Capital—Ordinary $6,000 (3,000×$2)；Dr. Share Premium—Ordinary $21,000 (3,000×$7)；超額成本 = $36,000 − $27,000 = $9,000 借記 Retained Earnings；Cr. Treasury Shares $36,000。",
+    "difficulty": 3,
+    "source": "W12 S19",
+    "tags": [
+      "retirement",
+      "calculation"
+    ]
+  },
+  {
+    "id": "equity-q019",
+    "stem": "A company has €100,000 in Retained Earnings and €500,000 in Plant Assets, with €0 in Cash and €0 in Liabilities. Why should management NOT declare a €100,000 cash dividend?",
+    "options": [
+      "It is illegal to pay a dividend equal to Retained Earnings.",
+      "Plant assets must be revalued to fair value before any cash dividend is declared.",
+      "Paying a cash dividend would increase Total Liabilities permanently.",
+      "Retained Earnings is an equity account, not a pool of cash, and the company lacks available cash funds."
+    ],
+    "answer": 3,
+    "explanation": "Slide 22 經典例子：Retained Earnings 只係權益帳戶（累積盈利），唔等於現金！該公司資產全數鎖死喺 Plant Assets，並無可用現金（availability of funds），無法直接派發現金股息。",
+    "difficulty": 1,
+    "source": "W12 S22",
+    "tags": [
+      "dividends",
+      "concept"
+    ]
+  },
+  {
+    "id": "equity-q020",
+    "stem": "Which of the following types of dividends does NOT reduce Total Equity?",
+    "options": [
+      "Cash dividend",
+      "Property dividend",
+      "Liquidating dividend",
+      "Share dividend"
+    ],
+    "answer": 3,
+    "explanation": "Slide 23 明確指出：All dividends reduce total equity of a company, EXCEPT for share dividends。Share dividend 只將 Retained Earnings 轉入 Share Capital，總權益不變。",
+    "difficulty": 1,
+    "source": "W12 S23",
+    "tags": [
+      "dividends",
+      "classification"
+    ]
+  },
+  {
+    "id": "equity-q021",
+    "stem": "Pacific Corp. has 50,000 ordinary shares authorized, 40,000 shares issued, and 5,000 shares held in treasury. If Pacific declares a cash dividend of $0.80 per share, what is the total amount debited to Retained Earnings on the declaration date?",
+    "options": [
+      "$40,000",
+      "$32,000",
+      "$28,000",
+      "$24,000"
+    ],
+    "answer": 2,
+    "explanation": "公司唔會向 Treasury Shares 派息（Slide 24）！只計 Outstanding Shares = 40,000 issued − 5,000 treasury = 35,000 shares。總現金股息 = 35,000 × $0.80 = $28,000。",
+    "difficulty": 2,
+    "source": "W12 S24–25",
+    "tags": [
+      "dividends",
+      "calculation"
+    ]
+  },
+  {
+    "id": "equity-q022",
+    "stem": "On which of the following dates is NO journal entry recorded for a cash dividend?",
+    "options": [
+      "Date of declaration",
+      "Date of record",
+      "Date of payment",
+      "Both date of declaration and date of record"
+    ],
+    "answer": 1,
+    "explanation": "Date of declaration 要記 Dr. RE / Cr. Dividends Payable；Date of payment 要記 Dr. Dividends Payable / Cr. Cash；只有 Date of record（股權登記日）僅確定股東名單，No journal entry。",
+    "difficulty": 1,
+    "source": "W12 S24–25",
+    "tags": [
+      "dividends",
+      "concept"
+    ]
+  },
+  {
+    "id": "equity-q023",
+    "stem": "Tsen Corp. declares a property dividend by distributing equity investments with a carrying amount of $320,000 and a fair value of $450,000 on the declaration date. What is the impact of the declaration on Profit or Loss and on Retained Earnings (from the dividend declaration entry), respectively?",
+    "options": [
+      "Gain of $130,000 in P&L; Debit Retained Earnings $450,000",
+      "Gain of $130,000 in P&L; Debit Retained Earnings $320,000",
+      "No effect on P&L; Debit Retained Earnings $320,000",
+      "Gain of $130,000 in OCI; Debit Retained Earnings $450,000"
+    ],
+    "answer": 0,
+    "explanation": "Slide 26–27：Property dividend 宣派日須先將資產重估至 Fair Value ($450,000)，差額 $130,000 確認為 P&L 嘅 Unrealized Holding Gain—Income；同時按 Fair Value 借記 Retained Earnings $450,000、貸記 Property Dividends Payable $450,000。",
+    "difficulty": 3,
+    "source": "W12 S26–27",
+    "tags": [
+      "dividends",
+      "calculation"
+    ]
+  },
+  {
+    "id": "equity-q024",
+    "stem": "A mining company declares a $1,000,000 cash dividend and notifies shareholders that $700,000 represents earnings and $300,000 is a return of capital. On the declaration date, the company should debit:",
+    "options": [
+      "Retained Earnings $1,000,000",
+      "Retained Earnings $700,000 and Share Premium—Ordinary $300,000",
+      "Retained Earnings $700,000 and Loss on Liquidation $300,000",
+      "Share Capital—Ordinary $300,000 and Retained Earnings $700,000"
+    ],
+    "answer": 1,
+    "explanation": "Slide 28–29（McChesney Mines 例）：Liquidating dividend 中非源自盈利嘅部分屬 return of capital，應借記 Share Premium—Ordinary ($300,000)，來自盈利部分借記 Retained Earnings ($700,000)，貸記 Dividends Payable $1,000,000。",
+    "difficulty": 2,
+    "source": "W12 S28–29",
+    "tags": [
+      "dividends",
+      "journal-entry"
+    ]
+  },
+  {
+    "id": "equity-q025",
+    "stem": "Under IFRS (Kieso IFRS 5th ed.), Jade plc has 80,000 ordinary shares outstanding ($3 par value, current market price $18 per share) and declares a 15% share dividend. On the declaration date, what is the debit to Retained Earnings and the credit to Share Premium—Ordinary?",
+    "options": [
+      "Retained Earnings: $216,000; Share Premium—Ordinary: $180,000",
+      "Retained Earnings: $36,000; Share Premium—Ordinary: $0",
+      "Retained Earnings: $216,000; Share Premium—Ordinary: $0",
+      "Retained Earnings: $0; Share Premium—Ordinary: $0"
+    ],
+    "answer": 1,
+    "explanation": "IFRS 核心考點（Slide 30–31）！喺 IFRS 下，股票股息一律以 Par Value（而非 Fair Value）入帳！新增股數 = 80,000 × 15% = 12,000 股；Dr. Retained Earnings = 12,000 × $3 = $36,000；Cr. Ordinary Share Dividend Distributable = $36,000；Share Premium—Ordinary = $0！（選項 A 係 US GAAP 嘅 small share dividend 陷阱！）",
+    "difficulty": 3,
+    "source": "W12 S30–31",
+    "tags": [
+      "dividends",
+      "calculation",
+      "trap"
+    ]
+  },
+  {
+    "id": "equity-q026",
+    "stem": "Between the declaration date and distribution date of a share dividend, how is 'Ordinary Share Dividend Distributable' reported on the Statement of Financial Position?",
+    "options": [
+      "As a Current Liability.",
+      "As a Non-Current Liability.",
+      "As a deduction from Retained Earnings in the Asset section.",
+      "In the Equity section as an addition to Share Capital—Ordinary."
+    ],
+    "answer": 3,
+    "explanation": "Slide 30 & 33：Ordinary Share Dividend Distributable 唔係負債（因為毋須交付現金或其他資產），而係呈報於 Equity 部分作為 Share Capital—Ordinary 嘅加項。",
+    "difficulty": 2,
+    "source": "W12 S30, S33",
+    "tags": [
+      "dividends",
+      "classification"
+    ]
+  },
+  {
+    "id": "equity-q027",
+    "stem": "How does a 2-for-1 share split differ from a 10% share dividend under IFRS?",
+    "options": [
+      "A share split increases the number of shares outstanding, whereas a share dividend does not.",
+      "A share split reduces par value per share and leaves Retained Earnings unchanged, whereas a share dividend leaves par value per share unchanged and reduces Retained Earnings.",
+      "A share split increases Total Equity, whereas a share dividend leaves Total Equity unchanged.",
+      "A share split requires a journal entry transferring Share Premium to Share Capital, whereas a share dividend requires no entry."
+    ],
+    "answer": 1,
+    "explanation": "Slide 34–35 對比表：Share split 減少每股 par value、無分錄、Total Share Capital 及 RE 不變；Share dividend 維持每股 par value 不變，按面值減少 RE、增加 Total Share Capital。兩者均增加股數且不改變 Total Equity。",
+    "difficulty": 2,
+    "source": "W12 S34–35",
+    "tags": [
+      "share-split",
+      "concept"
+    ]
+  },
+  {
+    "id": "equity-q028",
+    "stem": "What is the effect on Working Capital (Current Assets − Current Liabilities) of (1) declaring a cash dividend and (2) subsequently paying that cash dividend?",
+    "options": [
+      "(1) Decrease; (2) Decrease",
+      "(1) No effect; (2) Decrease",
+      "(1) Decrease; (2) No effect",
+      "(1) No effect; (2) No effect"
+    ],
+    "answer": 2,
+    "explanation": "Slide 36 總表必考陷阱！(1) 宣派現金股息時，Current Liabilities（Dividends Payable）增加，Current Assets 不變 → Working Capital 減少。(2) 派付時，Cash（CA）同 Dividends Payable（CL）等額減少 → Working Capital 不變！",
+    "difficulty": 3,
+    "source": "W12 S36",
+    "tags": [
+      "dividends",
+      "trap"
+    ]
+  },
+  {
+    "id": "equity-q029",
+    "stem": "When a company appropriates $500,000 of Retained Earnings to a 'Reserve for Capital Expenditure' (similar to Samsung's note disclosure), what is the effect on Total Retained Earnings and Cash?",
+    "options": [
+      "Total Retained Earnings decreases by $500,000; Cash decreases by $500,000.",
+      "Total Retained Earnings decreases by $500,000; Cash is unchanged.",
+      "Total Retained Earnings is unchanged; Cash is unchanged.",
+      "Total Retained Earnings is unchanged; Cash is restricted by $500,000."
+    ],
+    "answer": 2,
+    "explanation": "Slide 37–39：Appropriation of Retained Earnings 只將 Unappropriated RE 轉為 Appropriated RE（反映派息限制），Total Retained Earnings、Total Equity 及 Cash 均完全不變，並無撥出任何獨立現金。",
+    "difficulty": 2,
+    "source": "W12 S37–39",
+    "tags": [
+      "presentation",
+      "trap"
+    ]
+  },
+  {
+    "id": "equity-q030",
+    "stem": "Pacific Holdings reported Net Income of $480,000 and declared Preference Dividends of $30,000 in 2026. Beginning Ordinary Shareholders' Equity was $2,000,000 and Ending Ordinary Shareholders' Equity was $2,500,000. What is the Return on Ordinary Share Equity (ROE) for 2026?",
+    "options": [
+      "18.0%",
+      "20.0%",
+      "21.3%",
+      "22.5%"
+    ],
+    "answer": 1,
+    "explanation": "ROE = (Net Income − Preference Dividends) ÷ Average Ordinary Equity = ($480,000 − $30,000) ÷ [($2,000,000 + $2,500,000) ÷ 2] = $450,000 ÷ $2,250,000 = 20.0%。（選項 A 錯用期末權益；選項 C 忘減優先股息；選項 D 錯用期初權益。）",
+    "difficulty": 2,
+    "source": "W12 S41–42",
+    "tags": [
+      "ratios",
+      "calculation"
+    ]
+  },
+  {
+    "id": "equity-q031",
+    "stem": "In the DragonTech Holdings mini case, ROE jumped to 24.2% (nearly triple its ROA of 8.8%) while SafeWater Ltd. had an ROE of 18.0%. Why might an analyst prefer SafeWater over DragonTech?",
+    "options": [
+      "DragonTech's higher ROE was driven by heavy debt financing and share buybacks, creating higher financial risk and lower interest coverage.",
+      "ROA is always higher than ROE for financially healthy companies.",
+      "SafeWater must have repurchased more of its own shares than DragonTech.",
+      "Preference dividends are excluded from ROA but added to ROE."
+    ],
+    "answer": 0,
+    "explanation": "Canvas Case 1（DragonTech）：高 ROE 唔一定代表公司更好！DragonTech 嘅 24.2% ROE 主要靠大額借貸（Debt/Equity 2.0x、Interest Coverage 僅 3.8x）同回購股份縮小權益分母推高，財務風險明顯高於 SafeWater（D/E 0.3x、Interest Coverage 15x）。",
+    "difficulty": 3,
+    "source": "ROE/BVPS sol (Case 1)",
+    "tags": [
+      "ratios",
+      "concept"
+    ]
+  },
+  {
+    "id": "equity-q032",
+    "stem": "In the Harbor Holdings mini case, the dividend payout ratio surged from 30% in 2025 to 70% in 2026 (industry average 40%), while Capital Expenditures dropped from HK$280M to HK$50M and Long-Term Debt rose from HK$500M to HK$900M. What is the most valid critical concern?",
+    "options": [
+      "The company is violating IFRS by declaring dividends exceeding 50% of net profit.",
+      "The sharp drop in CapEx and surge in debt suggest fewer profitable growth opportunities and potential borrowing to sustain dividends.",
+      "A payout ratio above the industry average guarantees higher future share price appreciation.",
+      "The company's retained earnings must have become negative in 2026."
+    ],
+    "answer": 1,
+    "explanation": "Canvas Case 2（Harbor Holdings）：派息率急升伴隨 CapEx 暴跌（-82%）同長期負債大增（+80%），係典型警號——公司可能已缺乏高回報投資機會、犧牲未來增長，甚至透過借債支撐高派息，可持續性存疑。",
+    "difficulty": 3,
+    "source": "ROE/BVPS sol (Case 2)",
+    "tags": [
+      "ratios",
+      "concept"
+    ]
+  },
+  {
+    "id": "equity-q033",
+    "stem": "Silver Star Ltd. reports Total Shareholders' Equity of $1,850,000, including Preference Share Capital of $350,000 (no dividends in arrears). It has 120,000 ordinary shares issued, of which 20,000 are held as treasury shares. What is Silver Star's Book Value Per Share (BVPS)?",
+    "options": [
+      "$18.50",
+      "$15.42",
+      "$15.00",
+      "$12.50"
+    ],
+    "answer": 2,
+    "explanation": "Ordinary Shareholders' Equity = $1,850,000 − $350,000 = $1,500,000。Outstanding Ordinary Shares = 120,000 issued − 20,000 treasury = 100,000 shares。BVPS = $1,500,000 ÷ 100,000 = $15.00。（選項 A 忘減優先股本；選項 D 忘減庫存股數。）",
+    "difficulty": 3,
+    "source": "W12 S44; ROE/BVPS sol (Case 3)",
+    "tags": [
+      "ratios",
+      "calculation"
+    ]
+  },
+  {
+    "id": "equity-q034",
+    "stem": "In the Pearl Innovation mini case, BVPS rose 50% (from HK$2.00 to HK$3.00) while the market price fell from HK$3.60 to HK$3.10. Which of the following is NOT one of the key limitations of BVPS highlighted in the case?",
+    "options": [
+      "Historical cost accounting understates assets like factory land purchased 20 years ago.",
+      "Internally generated intangible assets such as brands and customer relationships are omitted.",
+      "Share buybacks can artificially increase BVPS by reducing the denominator without improving operations.",
+      "BVPS already incorporates discounted future cash flows and market sentiment, making market price redundant."
+    ],
+    "answer": 3,
+    "explanation": "Canvas Case 3（Pearl Innovation）：BVPS 正正係**忽略**未來盈利前景同市場預期（只反映現有歷史淨資產），而 Market Price 先至反映未來現金流同市場情緒！因此 D 敘述完全相反，為本題正確答案。",
+    "difficulty": 3,
+    "source": "ROE/BVPS sol (Case 3)",
+    "tags": [
+      "ratios",
+      "concept"
+    ]
+  }
+]

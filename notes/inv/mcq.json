@@ -1,0 +1,482 @@
+[
+  {
+    "id": "inv-q001",
+    "stem": "Which of the following costs should be included in the cost of inventory for a merchandising company under IAS 2?",
+    "options": [
+      "Freight-out charges incurred to deliver goods to customers",
+      "Import duties and handling charges directly related to acquiring the goods",
+      "Advertising and store sales staff salaries",
+      "General corporate administrative expenses and interest expense on routine inventory financing"
+    ],
+    "answer": 1,
+    "explanation": "根據 IAS 2，Import duties（進口關稅）及與採購直接相關的 handling charges 屬 Product costs，須資本化計入 Inventory。Freight-out、廣告、門店員工薪金、一般行政及常規融資利息均屬 Period costs，應即期列作費用。",
+    "difficulty": 1,
+    "source": "W6-7 S5-6",
+    "tags": ["classification", "product-costs"]
+  },
+  {
+    "id": "inv-q002",
+    "stem": "Under the Net Method of accounting for purchase discounts, a company purchases merchandise for $20,000 with terms 2/10, n/30. Invoices totaling $12,000 are paid within the discount period, and the remaining $8,000 are paid after the discount period. What amount of Purchase Discounts Lost is recorded?",
+    "options": [
+      "$160",
+      "$240",
+      "$400",
+      "$0"
+    ],
+    "answer": 0,
+    "explanation": "Net Method 於購貨時已按淨額 $19,600 ($20,000 × 98%) 入賬。折扣期內支付的 $12,000 不會產生損失；逾期支付的 $8,000 喪失 2% 折扣，須借記 Purchase Discounts Lost = $8,000 × 2% = $160（$240 為已享折扣，$400 為總折扣）。",
+    "difficulty": 2,
+    "source": "W6-7 S8",
+    "tags": ["calculation", "purchase-discounts"]
+  },
+  {
+    "id": "inv-q003",
+    "stem": "Which of the following statements regarding inventory systems and cost flow methods under IFRS (IAS 2) is TRUE?",
+    "options": [
+      "LIFO is permitted under IAS 2 provided it matches the physical flow of goods.",
+      "Under FIFO, ending inventory and COGS are always identical under both perpetual and periodic systems.",
+      "Under the average-cost method, perpetual (moving-average) and periodic (weighted-average) always yield the same COGS.",
+      "Under a perpetual system, COGS is determined at year-end as a balancing figure after a physical count."
+    ],
+    "answer": 1,
+    "explanation": "在 FIFO 下，不論採用 Perpetual 還是 Periodic 系統，期末存貨及 COGS 必定完全相同（W6-7 S18）。A 錯因 IFRS 禁止 LIFO；C 錯因 Moving-Average 與 Weighted-Average 通常得出不同結果；D 描述的是 Periodic 系統。",
+    "difficulty": 2,
+    "source": "W6-7 S9-18",
+    "tags": ["concept", "cost-flow"]
+  },
+  {
+    "id": "inv-q004",
+    "stem": "A company uses the perpetual moving-average cost method. Beginning inventory on March 1 is 100 units at $10. On March 10, it purchases 200 units at $13. On March 15, it sells 150 units. On March 25, it purchases 150 units at $16. What is the ending inventory on March 31?",
+    "options": [
+      "$4,000",
+      "$4,350",
+      "$4,200",
+      "$3,900"
+    ],
+    "answer": 2,
+    "explanation": "Moving-Average 每次購貨後重算平均成本：Mar 10 後總成本 = $1,000 + $2,600 = $3,600，平均 = $3,600 ÷ 300 = $12.00；Mar 15 售出 150 件 @ $12 = $1,800，餘 150 件 = $1,800；Mar 25 購貨後餘額 = $1,800 + $2,400 = $4,200（$4,000 為 Periodic Weighted-Average，$4,350 為 FIFO）。",
+    "difficulty": 3,
+    "source": "W6-7 S15",
+    "tags": ["calculation", "cost-flow"]
+  },
+  {
+    "id": "inv-q005",
+    "stem": "The Specific Identification inventory valuation method is most appropriate for goods that are:",
+    "options": [
+      "Low cost, high volume, and homogeneous",
+      "Interchangeable commodities traded on an active market",
+      "Subject to rapid technological obsolescence",
+      "Low volume, high cost, and heterogeneous (such as real estate, jewels, or antiques)"
+    ],
+    "answer": 3,
+    "explanation": "Specific Identification 適用於低銷量、高單價、異質（heterogeneous）且易於實物區分的商品，如物業、珠寶、古董（W6-7 S12）。A 適用於 Average Cost；B 屬 NRV 例外情況。",
+    "difficulty": 1,
+    "source": "W6-7 S12",
+    "tags": ["concept", "cost-flow"]
+  },
+  {
+    "id": "inv-q006",
+    "stem": "If a company understates ONLY its ending inventory at the end of Year 1 (and makes no error in Year 2), what is the effect on Year 1 Cost of Goods Sold, Year 1 Net Income, and Year 2 Ending Retained Earnings?",
+    "options": [
+      "Year 1 COGS overstated; Year 1 Net Income understated; Year 2 Ending Retained Earnings correct",
+      "Year 1 COGS understated; Year 1 Net Income overstated; Year 2 Ending Retained Earnings understated",
+      "Year 1 COGS overstated; Year 1 Net Income understated; Year 2 Ending Retained Earnings understated",
+      "Year 1 COGS understated; Year 1 Net Income understated; Year 2 Ending Retained Earnings correct"
+    ],
+    "answer": 0,
+    "explanation": "Year 1 Ending Inventory 低估 → Year 1 COGS 高估 → Year 1 Net Income 低估；但 Year 2 Beginning Inventory 亦低估 → Year 2 COGS 低估 → Year 2 Net Income 高估，兩年錯誤自動抵銷（counterbalance），故 Year 2 Ending Retained Earnings 回復正確。",
+    "difficulty": 2,
+    "source": "W6-7 S19-20",
+    "tags": ["concept", "errors"]
+  },
+  {
+    "id": "inv-q007",
+    "stem": "At year-end, a company omitted a $30,000 credit purchase of goods in transit (shipped FOB shipping point) from BOTH Purchases and Ending Inventory. Before the error, its current ratio was 2.5. What is the effect of this error on Net Income, Working Capital, and the Current Ratio?",
+    "options": [
+      "Net Income understated; Working Capital understated; Current Ratio understated",
+      "Net Income no effect; Working Capital understated; Current Ratio no effect",
+      "Net Income no effect; Working Capital no effect; Current Ratio overstated",
+      "Net Income overstated; Working Capital no effect; Current Ratio overstated"
+    ],
+    "answer": 2,
+    "explanation": "Purchases 與 Ending Inventory 同額低估互相抵銷，對 COGS 及 Net Income 無影響；Inventory (CA) 與 Accounts Payable (CL) 同額減少，故 Working Capital (CA − CL) 不變；但在 CR > 1 時，分子分母同減相同數額會令 Current Ratio 上升（Overstated）。",
+    "difficulty": 3,
+    "source": "W6-7 S21",
+    "tags": ["concept", "errors", "trap"]
+  },
+  {
+    "id": "inv-q008",
+    "stem": "Zenith Ltd. reported net income of $150,000 in 2025 and $180,000 in 2026. An audit later revealed that 2025 ending inventory was overstated by $18,000 and 2026 ending inventory was understated by $12,000. What is Zenith's corrected net income for 2026?",
+    "options": [
+      "$174,000",
+      "$186,000",
+      "$150,000",
+      "$210,000"
+    ],
+    "answer": 3,
+    "explanation": "2025 期末存貨高估 $18,000 → 2026 期初存貨高估 $18,000 → 2026 COGS 高估、NI 低估 $18,000（須加回 $18,000）；2026 期末存貨低估 $12,000 → 2026 COGS 高估、NI 低估 $12,000（須加回 $12,000）。故正確 2026 NI = $180,000 + $18,000 + $12,000 = $210,000。",
+    "difficulty": 3,
+    "source": "W6-7 S20",
+    "tags": ["calculation", "errors"]
+  },
+  {
+    "id": "inv-q009",
+    "stem": "Under IAS 2, Net Realizable Value (NRV) is defined as:",
+    "options": [
+      "Estimated selling price in the ordinary course of business less estimated costs to complete and estimated costs necessary to make the sale",
+      "Estimated selling price less estimated costs to complete, estimated selling costs, and a normal profit margin",
+      "Current replacement cost limited by a ceiling of NRV and a floor of NRV less normal profit margin",
+      "Historical cost less accumulated depreciation and impairment losses"
+    ],
+    "answer": 0,
+    "explanation": "IAS 2 定義 NRV = Estimated selling price − Estimated costs to complete − Estimated costs to make the sale（W6-7 S22）。B 與 C 屬舊 US GAAP Lower of Cost or Market 的概念，IFRS 不減 Normal profit margin。",
+    "difficulty": 1,
+    "source": "W6-7 S22",
+    "tags": ["definition", "lcnrv"]
+  },
+  {
+    "id": "inv-q010",
+    "stem": "An unfinished inventory item has a historical cost of $420, an estimated selling price of $480, estimated costs to complete of $45, estimated selling costs of $55, and a normal profit margin of $60. At what amount should this item be reported on the Statement of Financial Position under IAS 2?",
+    "options": [
+      "$420",
+      "$380",
+      "$320",
+      "$435"
+    ],
+    "answer": 1,
+    "explanation": "NRV = $480 − $45 − $55 = $380（Normal profit margin $60 為干擾項，不扣除）。LCNRV = min($420, $380) = $380，須確認減記損失 $40。",
+    "difficulty": 2,
+    "source": "W6-7 S23",
+    "tags": ["calculation", "lcnrv"]
+  },
+  {
+    "id": "inv-q011",
+    "stem": "A company holds two inventory categories: Category A has Item 1 (Cost $50, NRV $65) and Item 2 (Cost $80, NRV $60); Category B has Item 3 (Cost $90, NRV $75) and Item 4 (Cost $70, NRV $95). How much lower is ending inventory using the item-by-item basis compared to the major-category basis?",
+    "options": [
+      "$0",
+      "$20",
+      "$30",
+      "$35"
+    ],
+    "answer": 2,
+    "explanation": "Item-by-item = $50 + $60 + $75 + $70 = $255。Major-category：Category A Cost $130 vs. NRV $125 → $125；Category B Cost $160 vs. NRV $170 → $160；合計 = $285。差額 = $285 − $255 = $30。",
+    "difficulty": 3,
+    "source": "W6-7 S24-25",
+    "tags": ["calculation", "lcnrv"]
+  },
+  {
+    "id": "inv-q012",
+    "stem": "When comparing the Cost-of-Goods-Sold Method and the Loss Method for recording an LCNRV write-down, which statement is correct?",
+    "options": [
+      "The Loss Method results in lower Net Income than the COGS Method.",
+      "The COGS Method results in a higher Ending Inventory than the Loss Method.",
+      "The COGS Method is preferred because it highlights the inventory write-down separately.",
+      "Both methods report the same Net Income and Ending Inventory, but the Loss Method reports a higher Gross Profit."
+    ],
+    "answer": 3,
+    "explanation": "兩種方法對 Ending Inventory 及 Net Income 的影響完全相同（W6-7 S27）。但 Loss Method 將減記單獨列於 Gross Profit 之後，避免扭曲正常 COGS，故其 Gross Profit 較 COGS Method 高且資訊更透明。",
+    "difficulty": 2,
+    "source": "W6-7 S26-27",
+    "tags": ["classification", "lcnrv"]
+  },
+  {
+    "id": "inv-q013",
+    "stem": "At December 31, 2025, Alpha Co. wrote down inventory with an original cost of $100,000 to its NRV of $82,000 using an allowance account. At December 31, 2026, the same inventory is still on hand and its NRV has recovered to $105,000. Under IAS 2, what should Alpha Co. record at December 31, 2026?",
+    "options": [
+      "A write-down reversal (recovery) of $18,000, restoring inventory carrying amount to $100,000",
+      "A write-down reversal (recovery) of $23,000, increasing inventory carrying amount to $105,000",
+      "No entry, because IFRS prohibits reversing inventory write-downs",
+      "A $5,000 revaluation gain in Other Comprehensive Income"
+    ],
+    "answer": 0,
+    "explanation": "IAS 2 要求當 NRV 回升時轉回先前的存貨減記，但轉回上限為原始減記金額（即帳面值不可超過原始成本 $100,000）。故只可轉回 $18,000（Dr. Allowance $18,000 / Cr. Recovery of Inventory Loss $18,000），不可調升至 $105,000。",
+    "difficulty": 3,
+    "source": "W6-7 S26-27, 課本補充",
+    "tags": ["calculation", "lcnrv", "trap"]
+  },
+  {
+    "id": "inv-q014",
+    "stem": "Which of the following is a recognized conceptual deficiency of the LCNRV rule?",
+    "options": [
+      "It always overstates inventory on the Statement of Financial Position.",
+      "Although it values inventory conservatively on the Statement of Financial Position, its effect on the Income Statement in the subsequent year may not be conservative.",
+      "It violates IAS 2 because it abandons historical cost before inventory is sold.",
+      "It prevents companies from using the FIFO cost flow assumption."
+    ],
+    "answer": 1,
+    "explanation": "W6-7 S28 指出 LCNRV 的三大概念缺陷之一：它在資產負債表上屬保守，但對損益表未必保守——今年減記降低本年淨利，但翌年售出該批低成本存貨時，COGS 變低反而會令翌年淨利偏高。",
+    "difficulty": 2,
+    "source": "W6-7 S28",
+    "tags": ["concept", "lcnrv"]
+  },
+  {
+    "id": "inv-q015",
+    "stem": "Under IFRS, departure from the LCNRV rule to value inventory at Net Realizable Value (even above cost) is justified for which of the following?",
+    "options": [
+      "Custom-built luxury machinery with long production cycles",
+      "Retail fashion apparel subject to frequent seasonal markdowns",
+      "Agricultural assets (IAS 41) and commodities held by broker-traders",
+      "Raw materials held by a manufacturing firm whose selling prices have risen"
+    ],
+    "answer": 2,
+    "explanation": "當成本難以確定、商品有活躍市場報價且單位可互換時，IFRS 容許按 Fair value less costs to sell (NRV) 計量，兩大經典例子為 Agricultural assets 及 Commodities held by broker-traders（W6-7 S29）。",
+    "difficulty": 1,
+    "source": "W6-7 S29",
+    "tags": ["classification", "valuation"]
+  },
+  {
+    "id": "inv-q016",
+    "stem": "In October 2025, Beacon Ltd. signed a non-cancellable purchase commitment to buy raw materials for $500,000 in March 2026. On December 31, 2025, the market price fell to $430,000, and Beacon accrued the loss. On March 15, 2026 (delivery date), the market price had recovered to $460,000. What journal entry should Beacon record on March 15, 2026?",
+    "options": [
+      "Dr. Purchases $500,000; Cr. Cash $500,000",
+      "Dr. Purchases $430,000; Dr. Estimated Liability $70,000; Cr. Cash $500,000",
+      "Dr. Purchases $460,000; Dr. Unrealized Loss $40,000; Cr. Cash $500,000",
+      "Dr. Purchases $460,000; Dr. Estimated Liability on Purchase Commitments $70,000; Cr. Cash $500,000; Cr. Unrealized Holding Gain (Recovery) $30,000"
+    ],
+    "answer": 3,
+    "explanation": "2025 年底已確認負債 $70,000 ($500,000 − $430,000)。2026 年交貨時市價回升至 $460,000，故 Purchases 按市價 $460,000 入賬、沖銷負債 $70,000、支付現金合約價 $500,000，差額 $30,000 確認為 Unrealized Holding Gain (Recovery)（未超過原虧損 $70,000）。",
+    "difficulty": 3,
+    "source": "課本補充 (Kieso Ch 8)",
+    "tags": ["journal-entry", "purchase-commitments"]
+  },
+  {
+    "id": "inv-q017",
+    "stem": "If a company's gross profit on selling price is 37.5%, what is its equivalent percentage markup on cost?",
+    "options": [
+      "60.0%",
+      "27.3%",
+      "37.5%",
+      "62.5%"
+    ],
+    "answer": 0,
+    "explanation": "套用換算公式：% Markup on Cost = GP on Sales ÷ (1 − GP on Sales) = 0.375 ÷ (1 − 0.375) = 0.375 ÷ 0.625 = 60.0%。驗算：Cost 100 + Markup 60 = Sales 160，GP/Sales = 60/160 = 37.5%。",
+    "difficulty": 2,
+    "source": "W6-7 S33-34, GP doc",
+    "tags": ["calculation", "gross-profit"]
+  },
+  {
+    "id": "inv-q018",
+    "stem": "A fire destroyed a company's warehouse. Accounting records show: Beginning inventory $80,000; Purchases $340,000; Freight-in $10,000; Purchase returns $15,000; Gross sales $460,000; Sales returns $10,000; Sales discounts $8,000. The company prices goods at a 25% markup on cost. Undamaged goods have a selling price of $15,000, and damaged goods have a salvage value of $3,000. What is the estimated fire loss?",
+    "options": [
+      "$46,400",
+      "$40,000",
+      "$37,000",
+      "$55,000"
+    ],
+    "answer": 1,
+    "explanation": "GAS = $80,000 + $340,000 + $10,000 − $15,000 = $415,000。Net Sales = $460,000 − $10,000 = $450,000（忽略 Sales discounts $8,000！）。25% markup on cost = 20% GP on sales → Est. COGS = $450,000 × 80% = $360,000 → Est. EI = $415,000 − $360,000 = $55,000。完好存貨成本 = $15,000 × 80% = $12,000；殘值 $3,000 → Fire Loss = $55,000 − $12,000 − $3,000 = $40,000。",
+    "difficulty": 3,
+    "source": "W6-7 S31-34, GP doc",
+    "tags": ["calculation", "gross-profit", "trap"]
+  },
+  {
+    "id": "inv-q019",
+    "stem": "When applying the Gross Profit Method to estimate ending inventory, how should Sales Discounts be treated?",
+    "options": [
+      "Deducted from gross sales to compute net sales",
+      "Added to cost of goods available for sale",
+      "Ignored, because cash discounts do not reduce the physical volume of goods sold",
+      "Deducted from estimated ending inventory at cost"
+    ],
+    "answer": 2,
+    "explanation": "毛利法中，Sales Returns & Allowances 須從 Gross Sales 扣除（因貨品退回），但 Sales Discounts（現金折扣）屬財務激勵而非售價調減或退貨，不影響售出貨量，故必須忽略（Ignored）。",
+    "difficulty": 2,
+    "source": "W6-7 S30-31, 課本補充",
+    "tags": ["concept", "gross-profit", "trap"]
+  },
+  {
+    "id": "inv-q020",
+    "stem": "Which of the following is NOT one of the three major disadvantages of the Gross Profit Method discussed in the lecture?",
+    "options": [
+      "It provides only an estimated value and fails to detect damaged or stolen goods.",
+      "It generally relies on past gross profit percentages that may not reflect current conditions.",
+      "Varying gross profit rates across product lines can distort the estimate.",
+      "It is more time-consuming and expensive than taking a full physical inventory count."
+    ],
+    "answer": 3,
+    "explanation": "毛利法正正是因為比實地盤點快捷便宜才用於中期報表或火災估算，故 D 不是缺點。A、B、C 均為 W6-7 S35 列明的三大主要缺點。",
+    "difficulty": 1,
+    "source": "W6-7 S35",
+    "tags": ["concept", "gross-profit"]
+  },
+  {
+    "id": "inv-q021",
+    "stem": "In the Retail Inventory Method, which statement about markups and markdowns is correct?",
+    "options": [
+      "Neither a markup cancellation nor a markdown cancellation can exceed the original markup or markdown.",
+      "A markup cancellation reduces the retail price below the original retail price.",
+      "A markdown cancellation increases the retail price above the original retail price.",
+      "Net markdowns are added to the retail value of goods available for sale."
+    ],
+    "answer": 0,
+    "explanation": "W6-7 S36 明確規定：Neither a markup cancellation nor a markdown cancellation can exceed the original markup or markdown。跌破原零售價的部分屬 Markdown，高於原零售價的部分屬 Markup。",
+    "difficulty": 1,
+    "source": "W6-7 S36",
+    "tags": ["definition", "retail-method"]
+  },
+  {
+    "id": "inv-q022",
+    "stem": "Why does the Conventional Retail Inventory Method approximate Lower-of-Cost-or-Net-Realizable-Value (LCNRV)?",
+    "options": [
+      "It excludes both net markups and net markdowns from the cost-to-retail ratio.",
+      "It includes net markups but excludes net markdowns from the cost-to-retail ratio, producing a lower ratio and lower ending inventory.",
+      "It includes net markdowns but excludes net markups from the cost-to-retail ratio, producing a lower ratio.",
+      "It deducts normal shortages from both cost and retail before computing the cost-to-retail ratio."
+    ],
+    "answer": 1,
+    "explanation": "Conventional Retail Method 在計算 Cost-to-Retail Ratio 時納入 Net Markups（令分母增大），但排除 Net Markdowns（不減少分母），從而得出較低的 Ratio 及較低（較保守）的期末存貨，近似 LCNRV（W6-7 S38, S42-45）。",
+    "difficulty": 2,
+    "source": "W6-7 S38, S42-45",
+    "tags": ["concept", "retail-method"]
+  },
+  {
+    "id": "inv-q023",
+    "stem": "Data for a retailer: Beginning inventory Cost $20,000, Retail $30,000; Purchases Cost $100,000, Retail $160,000; Net markups $20,000; Net markdowns $10,000; Net sales $150,000. What is the estimated ending inventory under the Retail Inventory COST Method (Assumption B)?",
+    "options": [
+      "$28,571",
+      "$31,579",
+      "$30,000",
+      "$50,000"
+    ],
+    "answer": 2,
+    "explanation": "Cost Method (Assumption B) 計算 Ratio 時同時計入 Net Markups 及 Net Markdowns：Cost = $20,000 + $100,000 = $120,000；Retail = $30,000 + $160,000 + $20,000 − $10,000 = $200,000；Ratio = $120,000 ÷ $200,000 = 60%。EI at retail = $200,000 − $150,000 = $50,000 → EI at cost = $50,000 × 60% = $30,000（$28,571 為 Conventional Method）。",
+    "difficulty": 3,
+    "source": "W6-7 S38-41",
+    "tags": ["calculation", "retail-method"]
+  },
+  {
+    "id": "inv-q024",
+    "stem": "A retailer reports: Beginning inventory Cost $24,000, Retail $40,000; Purchases Cost $126,000, Retail $200,000; Freight-in $8,000; Purchase returns Cost $6,000, Retail $10,000; Net markups $20,000; Abnormal shortage Cost $8,000, Retail $10,000; Net markdowns $15,000; Net sales $175,000; Normal shortage $5,000; Employee discounts $5,000. What is ending inventory under the Comprehensive Conventional Retail (LCNRV) method?",
+    "options": [
+      "$25,600",
+      "$27,000",
+      "$22,800",
+      "$24,000"
+    ],
+    "answer": 3,
+    "explanation": "Ratio 前：Cost = $24k + $126k + $8k − $6k − $8k (Abnormal) = $144,000；Retail = $40k + $200k − $10k + $20k (Net markups) − $10k (Abnormal) = $240,000；Conventional Ratio = $144k ÷ $240k = 60.0%。Ratio 後扣減 Retail：Net markdowns $15k + Net sales $175k + Normal shortage $5k + Employee discounts $5k = $200,000 → EI at retail = $240k − $200k = $40,000 → EI at LCNRV = $40,000 × 60% = $24,000。",
+    "difficulty": 3,
+    "source": "W6-7 S46-47",
+    "tags": ["calculation", "retail-method"]
+  },
+  {
+    "id": "inv-q025",
+    "stem": "In the Comprehensive Conventional Retail Inventory Method, how do Freight-in charges and Purchase Discounts affect the cost-to-retail ratio, respectively?",
+    "options": [
+      "Freight-in increases the ratio; Purchase discounts decrease the ratio",
+      "Freight-in decreases the ratio; Purchase discounts increase the ratio",
+      "Both increase the cost-to-retail ratio",
+      "Neither affects the cost-to-retail ratio"
+    ],
+    "answer": 0,
+    "explanation": "根據補充筆記（RIM doc）：Freight-in 只加進 Cost 欄（不影響 Retail），令分子變大 → Cost-to-Retail Ratio 上升；Purchase discounts 只從 Cost 欄扣減（不影響 Retail），令分子變小 → Cost-to-Retail Ratio 下降。",
+    "difficulty": 2,
+    "source": "W6-7 S46-47, RIM doc",
+    "tags": ["classification", "retail-method"]
+  },
+  {
+    "id": "inv-q026",
+    "stem": "How should an Abnormal Shortage (e.g., due to a flood) be treated in the Comprehensive Conventional Retail Inventory Method?",
+    "options": [
+      "Deducted from the Retail column only after computing the cost-to-retail ratio",
+      "Deducted from BOTH the Cost and Retail columns BEFORE computing the cost-to-retail ratio",
+      "Deducted from the Cost column only before computing the cost-to-retail ratio",
+      "Ignored in the retail schedule and disclosed only in the footnotes"
+    ],
+    "answer": 1,
+    "explanation": "Abnormal shortage 屬非正常重大損失，必須在計算 Cost-to-Retail Ratio **之前**同時從 Cost 及 Retail 兩欄扣除，以免扭曲正常存貨的成本率（W6-7 S47, RIM doc）。A 為 Normal shortage 的處理方式。",
+    "difficulty": 3,
+    "source": "W6-7 S47, RIM doc",
+    "tags": ["classification", "retail-method", "trap"]
+  },
+  {
+    "id": "inv-q027",
+    "stem": "In the Comprehensive Conventional Retail Inventory schedule (as illustrated by Extreme Sport Apparel on Slide 47), how are Normal Shortages and Employee Discounts treated?",
+    "options": [
+      "Both are deducted from Cost and Retail before computing the cost-to-retail ratio.",
+      "Normal shortages are deducted before the ratio; Employee discounts are ignored.",
+      "Both are deducted from the Retail column only AFTER computing the cost-to-retail ratio.",
+      "Both are added to Net Markups before computing the cost-to-retail ratio."
+    ],
+    "answer": 2,
+    "explanation": "在 W6-7 S47 Extreme Sport Apparel 示範中，Normal shortage (€1,300) 與 Employee discounts (€800) 均於計算 Cost-to-Retail Ratio **之後**，與 Net markdowns 及 Net sales 一同僅從 Retail 欄扣減。",
+    "difficulty": 3,
+    "source": "W6-7 S47",
+    "tags": ["classification", "retail-method", "trap"]
+  },
+  {
+    "id": "inv-q028",
+    "stem": "How are Transfers-in from another department of the same company treated in the Retail Inventory Method?",
+    "options": [
+      "Added to the Cost column only",
+      "Added to the Retail column only",
+      "Deducted from both Cost and Retail columns",
+      "Added to BOTH Cost and Retail columns before computing the cost-to-retail ratio"
+    ],
+    "answer": 3,
+    "explanation": "Transfers-in 屬公司內部部門調撥，須在計算 Ratio 之前同時加進 Cost 及 Retail 兩欄，增加可供銷售商品及絕對金額上的期末存貨，對 Ratio 無顯著扭曲（RIM doc）。",
+    "difficulty": 2,
+    "source": "W6-7 S46, RIM doc",
+    "tags": ["classification", "retail-method"]
+  },
+  {
+    "id": "inv-q029",
+    "stem": "Which of the following is NOT required to be disclosed in the notes to the financial statements under IAS 2?",
+    "options": [
+      "The current replacement cost of all raw materials on hand at year-end",
+      "The amount of any reversal of a write-down and the circumstances or events that led to the reversal",
+      "The carrying amount of inventories pledged as security for liabilities",
+      "The accounting policies adopted in measuring inventories, including the cost formula used"
+    ],
+    "answer": 0,
+    "explanation": "IAS 2 要求披露七項資訊（W6-7 S49-50），包括 B、C、D 等，但**不要求**披露所有原材料的 Current replacement cost。",
+    "difficulty": 2,
+    "source": "W6-7 S49-50",
+    "tags": ["classification", "disclosures"]
+  },
+  {
+    "id": "inv-q030",
+    "stem": "Pernod Ricard holds maturing whisky and cognac inventories that remain in inventory for more than one year before being sold. Under IFRS, how should these inventories be classified on the Statement of Financial Position?",
+    "options": [
+      "Non-current assets, because they will not be sold within 12 months",
+      "Current assets, because they are part of the entity's normal operating cycle, with trade practice disclosed",
+      "Biological assets under IAS 41",
+      "Property, plant, and equipment until bottling is complete"
+    ],
+    "answer": 1,
+    "explanation": "根據 W6-7 S52 Pernod Ricard 實例，需陳釀超過一年的長週期存貨（long-cycle inventories）仍屬正常營業週期（normal operating cycle）一部分，應分類為 Current Assets，並於附註披露行業慣例（trade practice）。",
+    "difficulty": 2,
+    "source": "W6-7 S52",
+    "tags": ["classification", "disclosures"]
+  },
+  {
+    "id": "inv-q031",
+    "stem": "A company reports Beginning Inventory of $90,000, Ending Inventory of $110,000, and Cost of Goods Sold of $730,000 for the year. What are its Inventory Turnover and Average Days to Sell Inventory (using a 365-day year)?",
+    "options": [
+      "6.64 times; 55.0 days",
+      "8.11 times; 45.0 days",
+      "7.30 times; 50.0 days",
+      "7.30 times; 73.0 days"
+    ],
+    "answer": 2,
+    "explanation": "Average Inventory = ($90,000 + $110,000) ÷ 2 = $100,000。Inventory Turnover = $730,000 ÷ $100,000 = 7.30 times。Average Days to Sell = 365 ÷ 7.30 = 50.0 days。",
+    "difficulty": 1,
+    "source": "課本補充 (Kieso Ch 8)",
+    "tags": ["calculation", "ratios"]
+  },
+  {
+    "id": "inv-q032",
+    "stem": "In the Conventional Retail Inventory Method, if a retailer omits a $20,000 Net Markup from the calculation (leaving it out of the retail column completely), what is the effect on the Cost-to-Retail Ratio and Ending Inventory at Retail?",
+    "options": [
+      "Cost-to-Retail Ratio is understated; Ending Inventory at Retail is overstated",
+      "Cost-to-Retail Ratio is overstated; Ending Inventory at Retail is overstated",
+      "Cost-to-Retail Ratio is unaffected; Ending Inventory at Retail is understated",
+      "Cost-to-Retail Ratio is overstated; Ending Inventory at Retail is understated"
+    ],
+    "answer": 3,
+    "explanation": "漏記 Net Markup 會令 Retail 欄（可供銷售商品零售價）偏低 → 計算 Cost-to-Retail Ratio 時分母偏小，故 Ratio 偏高（Overstated）；同時 Ending Inventory at Retail = GAS at Retail − Markdowns − Sales 亦偏低（Understated）。",
+    "difficulty": 3,
+    "source": "W6-7 S40, RIM doc",
+    "tags": ["concept", "retail-method", "trap"]
+  }
+]

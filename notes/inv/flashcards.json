@@ -1,0 +1,317 @@
+[
+  {
+    "id": "inv-f001",
+    "front": "Product costs vs. Period costs: how is each accounted for?",
+    "back": "Product costs (inventoriable costs) are capitalized as Inventory and expensed through COGS when sold. Period costs (selling, G&A, finance costs) are expensed immediately when incurred.",
+    "tags": ["definition", "classification"],
+    "star": 3
+  },
+  {
+    "id": "inv-f002",
+    "front": "List the 4 main components of a merchandiser's inventory purchase cost under IAS 2.",
+    "back": "(1) Purchase price, (2) Import duties and other non-recoverable taxes (e.g., tariffs), (3) Transportation-in (freight-in), and (4) Handling charges directly related to acquisition (e.g., packaging, acquisition warehousing).",
+    "tags": ["list", "classification"],
+    "star": 2
+  },
+  {
+    "id": "inv-f003",
+    "front": "Are freight-in and freight-out both included in inventory cost?",
+    "back": "No. Freight-in is a product cost included in Inventory. Freight-out (delivery expense to customers) is a selling expense (period cost) expensed immediately.",
+    "tags": ["trap", "classification"],
+    "star": 3
+  },
+  {
+    "id": "inv-f004",
+    "front": "How are purchase discounts and trade discounts treated under IAS 2?",
+    "back": "IASB requires purchase and trade discounts to be recorded as a reduction from the cost of inventories.",
+    "tags": ["concept"],
+    "star": 2
+  },
+  {
+    "id": "inv-f005",
+    "front": "Net Method for purchase discounts: what is the journal entry when a $6,000 invoice (terms 2/10, n/30) is paid AFTER the discount period?",
+    "back": "Dr. Accounts Payable 5,880; Dr. Purchase Discounts Lost 120; Cr. Cash 6,000. Purchase Discounts Lost is reported as a financing/other expense.",
+    "tags": ["journal-entry", "example"],
+    "star": 2
+  },
+  {
+    "id": "inv-f006",
+    "front": "Perpetual vs. Periodic inventory system: how is COGS determined in each?",
+    "back": "Perpetual updates Inventory and COGS continuously at every sale (discrepancies go to Inventory Over & Short -> COGS). Periodic determines ending inventory by physical count, and COGS is the balancing figure.",
+    "tags": ["definition", "concept"],
+    "star": 2
+  },
+  {
+    "id": "inv-f007",
+    "front": "When is the Specific Identification inventory method appropriate?",
+    "back": "For low-volume, high-cost, heterogeneous goods where items can be physically separated (e.g., real estate, jewelry, antiques). Cost flow matches physical flow.",
+    "tags": ["concept"],
+    "star": 2
+  },
+  {
+    "id": "inv-f008",
+    "front": "Does FIFO produce different ending inventory and COGS under Perpetual vs. Periodic systems?",
+    "back": "No. Under FIFO, ending inventory and COGS are ALWAYS identical under both perpetual and periodic systems.",
+    "tags": ["trap", "concept"],
+    "star": 3
+  },
+  {
+    "id": "inv-f009",
+    "front": "How does Moving-Average (Perpetual) differ from Weighted-Average (Periodic)?",
+    "back": "Moving-Average computes a new average unit cost after each purchase, whereas Weighted-Average computes a single period-end average cost. They generally yield different ending inventory and COGS.",
+    "tags": ["concept"],
+    "star": 2
+  },
+  {
+    "id": "inv-f010",
+    "front": "Is LIFO (Last-In, First-Out) permitted under IFRS (IAS 2)?",
+    "back": "No. LIFO is strictly prohibited under IFRS (IAS 2). Permitted cost formulas are Specific Identification, FIFO, and Weighted-Average.",
+    "tags": ["trap", "concept"],
+    "star": 3
+  },
+  {
+    "id": "inv-f011",
+    "front": "If ONLY Year 1 Ending Inventory is understated, what is the Year 1 effect on COGS, Net Income, Retained Earnings, Working Capital, and Current Ratio?",
+    "back": "COGS: Overstated. Net Income: Understated. Retained Earnings: Understated. Working Capital: Understated. Current Ratio: Understated.",
+    "tags": ["concept", "trap"],
+    "star": 3
+  },
+  {
+    "id": "inv-f012",
+    "front": "What happens in Year 2 when Year 1 Ending Inventory was understated (and Year 2 Ending Inventory is correct)?",
+    "back": "Year 2 Beginning Inventory is understated -> Year 2 COGS is understated -> Year 2 Net Income is overstated by the same amount. Ending Retained Earnings at end of Year 2 is correct (counterbalanced), though BOTH years' income statements are misstated.",
+    "tags": ["concept", "trap"],
+    "star": 3
+  },
+  {
+    "id": "inv-f013",
+    "front": "If BOTH Purchases and Ending Inventory are understated by the same amount at year-end (assuming CR > 1), what is the effect on Net Income, Working Capital, and Current Ratio?",
+    "back": "COGS & Net Income: No effect. Retained Earnings: No effect. Working Capital: No effect (CA and CL drop equally). Current Ratio: OVERSTATED (subtracting equal amounts from numerator and denominator increases a ratio > 1).",
+    "tags": ["trap", "concept"],
+    "star": 3
+  },
+  {
+    "id": "inv-f014",
+    "front": "What is the formula for Net Realizable Value (NRV) under IAS 2?",
+    "back": "NRV = Estimated selling price in the ordinary course of business − Estimated costs to complete − Estimated costs necessary to make a sale.",
+    "tags": ["formula", "definition"],
+    "star": 3
+  },
+  {
+    "id": "inv-f015",
+    "front": "When applying LCNRV, which aggregation level gives the lowest (most conservative) inventory valuation, and what does IAS 2 require?",
+    "back": "Individual-item (item-by-item) basis gives the lowest valuation and is the IAS 2 default. Major groups/categories may be used only for similar items in the same product line; total-inventory basis is not permitted.",
+    "tags": ["concept", "trap"],
+    "star": 3
+  },
+  {
+    "id": "inv-f016",
+    "front": "Write the journal entry to record a $12,000 inventory write-down under the COGS Method vs. the Loss Method.",
+    "back": "COGS Method: Dr. Cost of Goods Sold 12,000 / Cr. Inventory (or Allowance) 12,000. Loss Method: Dr. Loss Due to Decline of Inventory to NRV 12,000 / Cr. Inventory (or Allowance) 12,000.",
+    "tags": ["journal-entry"],
+    "star": 3
+  },
+  {
+    "id": "inv-f017",
+    "front": "Compare the Income Statement impact of the COGS Method vs. the Loss Method for an LCNRV write-down.",
+    "back": "Both yield the exact same Net Income and Ending Inventory. However, the Loss Method reports a higher Gross Profit (undistorted) and discloses the write-down separately, whereas the COGS Method buries the loss in COGS.",
+    "tags": ["concept", "classification"],
+    "star": 3
+  },
+  {
+    "id": "inv-f018",
+    "front": "What is the advantage of crediting Allowance to Reduce Inventory to NRV instead of Inventory directly?",
+    "back": "It preserves the original historical cost in the Inventory account, making it easier to track original cost for potential subsequent write-down reversals under IFRS.",
+    "tags": ["concept"],
+    "star": 2
+  },
+  {
+    "id": "inv-f019",
+    "front": "Under IFRS (IAS 2), how is a subsequent recovery in NRV accounted for, and what is the ceiling?",
+    "back": "The previous write-down MUST be reversed (Dr. Allowance to Reduce Inventory to NRV / Cr. Recovery of Inventory Loss or COGS), capped at the original write-down so carrying amount never exceeds original historical cost.",
+    "tags": ["journal-entry", "trap"],
+    "star": 3
+  },
+  {
+    "id": "inv-f020",
+    "front": "How does US GAAP differ from IFRS regarding reversals of LCNRV write-downs?",
+    "back": "IFRS (IAS 2) requires reversal of previous write-downs (up to original cost) when NRV recovers. US GAAP prohibits reversing inventory write-downs.",
+    "tags": ["trap", "concept"],
+    "star": 3
+  },
+  {
+    "id": "inv-f021",
+    "front": "State the 3 conceptual deficiencies of the LCNRV rule.",
+    "back": "(1) Asymmetric timing: recognizes decreases in value when utility drops, not when sold; (2) Inconsistency: valued at cost one year and NRV the next; (3) Income statement effect may not be conservative (lower NI in write-down year, higher NI when sold next year).",
+    "tags": ["list", "concept"],
+    "star": 2
+  },
+  {
+    "id": "inv-f022",
+    "front": "Under what 3 conditions is departure from LCNRV (valuing inventory at NRV even above cost) justified?",
+    "back": "(1) Cost is difficult to determine, (2) Items are readily marketable at quoted market prices, and (3) Units of product are interchangeable.",
+    "tags": ["list", "concept"],
+    "star": 2
+  },
+  {
+    "id": "inv-f023",
+    "front": "Give two examples of inventories valued at Fair Value Less Costs to Sell (NRV) under IFRS.",
+    "back": "(1) Agricultural assets (biological assets and agricultural produce at harvest, IAS 41), and (2) Commodities held by broker-traders (IAS 2).",
+    "tags": ["example", "classification"],
+    "star": 2
+  },
+  {
+    "id": "inv-f024",
+    "front": "How is a lump-sum (basket) purchase of different inventory items allocated to individual items?",
+    "back": "Using the Relative Standalone Sales Value method: allocate total lump-sum cost proportionally based on each group's share of total standalone sales value.",
+    "tags": ["concept", "formula"],
+    "star": 1
+  },
+  {
+    "id": "inv-f025",
+    "front": "Purchase Commitments: what journal entry is required at year-end if market price drops below the fixed price of a non-cancellable purchase commitment?",
+    "back": "Dr. Unrealized Holding Gain or Loss—Income / Cr. Estimated Liability on Purchase Commitments (for Contract Price − Current Market Price).",
+    "tags": ["journal-entry", "concept"],
+    "star": 3
+  },
+  {
+    "id": "inv-f026",
+    "front": "Purchase Commitments: what journal entry is made upon delivery when market price remained at the lower year-end level?",
+    "back": "Dr. Purchases (at current market price); Dr. Estimated Liability on Purchase Commitments (previously accrued loss); Cr. Cash / Accounts Payable (at contract price).",
+    "tags": ["journal-entry"],
+    "star": 3
+  },
+  {
+    "id": "inv-f027",
+    "front": "Purchase Commitments: what if market price partially recovers before delivery?",
+    "back": "Reduce the liability and recognize a recovery gain (capped at the previously recognized loss): Dr. Estimated Liability on Purchase Commitments / Cr. Unrealized Holding Gain or Loss—Income.",
+    "tags": ["journal-entry", "trap"],
+    "star": 3
+  },
+  {
+    "id": "inv-f028",
+    "front": "State the 3 assumptions of the Gross Profit Method of estimating inventory.",
+    "back": "(1) Beginning inventory + purchases = total goods to be accounted for; (2) Goods not sold must be on hand; (3) Sales reduced to cost deducted from goods available = ending inventory.",
+    "tags": ["list", "concept"],
+    "star": 2
+  },
+  {
+    "id": "inv-f029",
+    "front": "Convert % Markup on Cost (B) to Gross Profit % on Selling Price (A).",
+    "back": "Gross Profit % on Selling Price = % Markup on Cost ÷ (1 + % Markup on Cost). Example: 25% markup on cost -> 0.25 ÷ 1.25 = 20% on sales.",
+    "tags": ["formula"],
+    "star": 3
+  },
+  {
+    "id": "inv-f030",
+    "front": "Convert Gross Profit % on Selling Price (A) to % Markup on Cost (B).",
+    "back": "% Markup on Cost = Gross Profit % on Selling Price ÷ (1 − Gross Profit % on Selling Price). Example: 25% on sales -> 0.25 ÷ 0.75 = 33⅓% on cost.",
+    "tags": ["formula"],
+    "star": 3
+  },
+  {
+    "id": "inv-f031",
+    "front": "In the Gross Profit Method, how are Sales Returns & Allowances vs. Sales Discounts treated?",
+    "back": "Deduct Sales Returns & Allowances from gross sales to get Net Sales. IGNORE Sales Discounts (cash discounts do not affect physical goods sold).",
+    "tags": ["trap", "formula"],
+    "star": 3
+  },
+  {
+    "id": "inv-f032",
+    "front": "How do you compute Fire / Casualty Loss using the Gross Profit Method?",
+    "back": "Fire Loss = Estimated Ending Inventory (at cost) − Undamaged goods on hand (at cost) − Salvage value of damaged goods − Goods in transit (FOB shipping point).",
+    "tags": ["formula", "trap"],
+    "star": 3
+  },
+  {
+    "id": "inv-f033",
+    "front": "Is the Gross Profit Method acceptable for annual IFRS financial reporting? Name its 3 major disadvantages.",
+    "back": "No (only for interim reports, fire/theft claims, and audit reasonableness checks). Disadvantages: (1) Estimated value (misses theft/damage), (2) Relies on past GP%, (3) Varying GP rates across departments distort results.",
+    "tags": ["list", "trap"],
+    "star": 2
+  },
+  {
+    "id": "inv-f034",
+    "front": "Retail Inventory Method: define Markup, Markup Cancellation, Markdown, and Markdown Cancellation, and state the key constraint.",
+    "back": "Markup: increase above original retail. Markup cancellation: decrease of markup. Markdown: decrease below original retail. Markdown cancellation: increase offsetting markdown. Neither cancellation can exceed the original markup or markdown.",
+    "tags": ["definition"],
+    "star": 2
+  },
+  {
+    "id": "inv-f035",
+    "front": "Conventional Retail Method (LCNRV) vs. Cost Method: what is the key difference in computing the Cost-to-Retail Ratio?",
+    "back": "Conventional (LCNRV) computes the ratio AFTER net markups but BEFORE net markdowns (lower ratio, lower EI). Cost Method computes the ratio AFTER BOTH net markups and net markdowns (higher ratio, higher EI).",
+    "tags": ["formula", "concept"],
+    "star": 3
+  },
+  {
+    "id": "inv-f036",
+    "front": "RIM Special Items: how are Freight-in and Purchase Discounts/Allowances treated, and how do they affect the Cost-to-Retail Ratio?",
+    "back": "Both affect the Cost column ONLY (before ratio). Freight-in is ADDED (increases ratio & EI). Purchase discounts/allowances are DEDUCTED (decreases ratio & EI).",
+    "tags": ["classification", "trap"],
+    "star": 3
+  },
+  {
+    "id": "inv-f037",
+    "front": "RIM Special Items: how are Purchase Returns and Transfers-in treated?",
+    "back": "Both affect BOTH Cost and Retail columns BEFORE computing the ratio. Purchase returns are deducted from both (lower EI in $); Transfers-in are added to both (higher EI in $). Neither significantly distorts the ratio.",
+    "tags": ["classification"],
+    "star": 2
+  },
+  {
+    "id": "inv-f038",
+    "front": "RIM Special Items: compare the treatment of Abnormal Shortages vs. Normal Shortages.",
+    "back": "Abnormal shortages (fire, flood) are deducted from BOTH Cost and Retail BEFORE computing the ratio (excluded from ratio). Normal shortages (spoilage, shrinkage) are deducted from Retail ONLY AFTER computing the ratio.",
+    "tags": ["trap", "classification"],
+    "star": 3
+  },
+  {
+    "id": "inv-f039",
+    "front": "RIM Special Items: how are Employee Discounts and Sales Discounts treated in the Comprehensive Conventional Retail (CCR) schedule (Slide 47)?",
+    "back": "Employee discounts are deducted from the Retail column AFTER computing the cost-to-retail ratio (alongside Net Sales and Normal Shortages). Sales discounts are completely IGNORED.",
+    "tags": ["trap", "classification"],
+    "star": 3
+  },
+  {
+    "id": "inv-f040",
+    "front": "State 4 reasons why companies use the Retail Inventory Method.",
+    "back": "(1) Compute net income without a physical count, (2) Control measure to detect inventory changes/shortages, (3) Regulate quantities of merchandise on hand, (4) Provide insurance information.",
+    "tags": ["list"],
+    "star": 2
+  },
+  {
+    "id": "inv-f041",
+    "front": "List the 7 IAS 2 required disclosures for inventories.",
+    "back": "(1) Accounting policies & cost formula; (2) Total & classified carrying amounts (RM, WIP, FG); (3) Amount carried at FVLCTS; (4) Amount expensed (COGS); (5) Write-downs & reversals; (6) Events leading to reversal; (7) Inventories pledged as security.",
+    "tags": ["list"],
+    "star": 2
+  },
+  {
+    "id": "inv-f042",
+    "front": "How are long-cycle maturing inventories (e.g., whisky or cognac aging > 1 year) classified on the Statement of Financial Position?",
+    "back": "Classified as Current Assets because they are part of the entity's normal operating cycle, with trade practice disclosed in the notes (e.g., Pernod Ricard).",
+    "tags": ["classification", "example"],
+    "star": 2
+  },
+  {
+    "id": "inv-f043",
+    "front": "What is the formula for Inventory Turnover and what does it measure?",
+    "back": "Inventory Turnover = Cost of Goods Sold ÷ Average Inventory, where Average Inventory = (Beginning Inventory + Ending Inventory) ÷ 2. It measures how many times on average inventory is sold during the period.",
+    "tags": ["formula", "definition"],
+    "star": 3
+  },
+  {
+    "id": "inv-f044",
+    "front": "What is the formula for Average Days to Sell Inventory?",
+    "back": "Average Days to Sell Inventory = 365 ÷ Inventory Turnover. It measures the average number of days required to sell inventory.",
+    "tags": ["formula"],
+    "star": 3
+  },
+  {
+    "id": "inv-f045",
+    "front": "Why does an LCNRV write-down in Year 1 potentially cause NON-conservative income in Year 2?",
+    "back": "Because Year 1's write-down lowers the carrying cost of Ending Inventory, which becomes Year 2's lower Beginning Inventory. When sold in Year 2, COGS is artificially lower and Year 2 Net Income is higher.",
+    "tags": ["concept", "trap"],
+    "star": 2
+  }
+]

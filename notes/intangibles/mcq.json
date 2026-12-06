@@ -1,0 +1,512 @@
+[
+  {
+    "id": "intangibles-q001",
+    "stem": "Which of the following is NOT a characteristic of an intangible asset under IAS 38?",
+    "options": [
+      "It lacks physical substance.",
+      "It is a monetary asset.",
+      "It is identifiable.",
+      "It is normally classified as a non-current asset."
+    ],
+    "answer": 1,
+    "explanation": "根據 IAS 38，intangible asset 必須係 non-monetary asset（非貨幣性資產），所以話佢係 monetary asset 係錯嘅（B）。Cash、AR 等貨幣性資產唔屬於無形資產。",
+    "difficulty": 1,
+    "source": "W10 S3",
+    "tags": ["definition"]
+  },
+  {
+    "id": "intangibles-q002",
+    "stem": "Which of the following items would be classified as an intangible asset on the Statement of Financial Position?",
+    "options": [
+      "Accounts receivable from a major customer",
+      "Internally generated customer list",
+      "Purchased trademark with an indefinite useful life",
+      "Employee training program costs"
+    ],
+    "answer": 2,
+    "explanation": "外購商標（purchased trademark）係可辨認、非貨幣、無實體形態嘅無形資產（C）。Accounts receivable 係 monetary asset（A 錯）；內部建立嘅 customer list（B）及員工培訓費（D）根據 IAS 38 一律禁止資本化。",
+    "difficulty": 1,
+    "source": "W10 S4, S13, IAS 38 PNG",
+    "tags": ["classification"]
+  },
+  {
+    "id": "intangibles-q003",
+    "stem": "Which of the following intangible assets is classified as a contract-related intangible asset?",
+    "options": [
+      "Trademark",
+      "Copyright",
+      "Patent",
+      "Broadcasting license"
+    ],
+    "answer": 3,
+    "explanation": "Broadcasting license（廣播牌照）及 franchise agreements 屬於 contract-related intangibles（D）。Trademark 係 market-related（A），copyright 係 artistic-related（B），patent 係 technology-related（C）。",
+    "difficulty": 1,
+    "source": "W10 S4, S18",
+    "tags": ["classification"]
+  },
+  {
+    "id": "intangibles-q004",
+    "stem": "A company purchases a patent from an inventor for $250,000. It also pays $15,000 in legal fees to transfer the title, $5,000 in registration fees, and $20,000 for an advertising campaign to promote the patented product. At what amount should the patent be initially recorded?",
+    "options": [
+      "$270,000",
+      "$250,000",
+      "$290,000",
+      "$265,000"
+    ],
+    "answer": 0,
+    "explanation": "外購無形資產成本包括購買價及令其達至可使用狀態嘅直接成本：$250,000 + $15,000（legal fees）+ $5,000（registration fees）= $270,000（A）。廣告費 $20,000 屬於 promotional cost，必須即時支銷，不可資本化。",
+    "difficulty": 2,
+    "source": "W10 S5",
+    "tags": ["valuation", "calculation"]
+  },
+  {
+    "id": "intangibles-q005",
+    "stem": "Under IAS 38, when a company cannot distinguish the research phase from the development phase of an internal project to create an intangible asset, the company should:",
+    "options": [
+      "Treat all expenditures on the project as if they were incurred in the research phase only (expense as incurred).",
+      "Allocate expenditures evenly between research and development.",
+      "Capitalize all expenditures until the project is completed.",
+      "Defer the expenditures as a prepaid asset until technical feasibility is determined."
+    ],
+    "answer": 0,
+    "explanation": "IAS 38 規定，若企業無法區分內部項目嘅 research phase 同 development phase，基於審慎原則，必須將全部開支視作 research phase 處理，即時支銷（A）。",
+    "difficulty": 2,
+    "source": "W10 S7",
+    "tags": ["r-and-d", "concept"]
+  },
+  {
+    "id": "intangibles-q006",
+    "stem": "Which of the following is NOT one of the six IAS 38 criteria required to capitalize development costs?",
+    "options": [
+      "Technical feasibility of completing the intangible asset.",
+      "Adequate technical, financial, and other resources to complete the development.",
+      "Ability to measure reliably the expenditure attributable to the intangible asset during development.",
+      "Receipt of a legally registered patent before capitalization can begin."
+    ],
+    "answer": 3,
+    "explanation": "IAS 38 嘅 6 大資本化條件包括 technical feasibility、intention to complete、ability to use/sell、probable future economic benefits、adequate resources、reliable measurement。並不要求事先取得註冊專利（D）。",
+    "difficulty": 2,
+    "source": "W10 S8",
+    "tags": ["r-and-d", "concept"]
+  },
+  {
+    "id": "intangibles-q007",
+    "stem": "During 2026, BrightLife Ltd. spent $300,000 in Q1 exploring AI concepts (research phase), $600,000 in Q2–Q3 developing its mobile app after all six IAS 38 criteria were met on April 1 (completed September 30), and $200,000 in October on social media advertising. What amount should BrightLife capitalize as an intangible asset?",
+    "options": [
+      "$1,100,000",
+      "$900,000",
+      "$600,000",
+      "$800,000"
+    ],
+    "answer": 2,
+    "explanation": "只有達標（4 月 1 日）之後至完工前嘅開發成本 $600,000 可以資本化（C）。Q1 研究費 $300,000 不可追溯資本化；10 月廣告費 $200,000 屬宣傳費且於完工後產生，須即時支銷。",
+    "difficulty": 2,
+    "source": "IAS 38 case",
+    "tags": ["r-and-d", "calculation"]
+  },
+  {
+    "id": "intangibles-q008",
+    "stem": "In 2025, Apex Tech expensed $400,000 of research costs and $150,000 of early development costs before technical feasibility was established. On January 1, 2026, all six IAS 38 criteria were met, and Apex spent an additional $500,000 to complete the software by June 30, 2026. What is the capitalized cost of the software on June 30, 2026?",
+    "options": [
+      "$500,000",
+      "$650,000",
+      "$900,000",
+      "$1,050,000"
+    ],
+    "answer": 0,
+    "explanation": "IAS 38 嚴禁追溯資本化（no retroactive capitalization）。2025 年已支銷嘅 $400,000 研究費及 $150,000 達標前開發費永遠唔可以轉回資產，只有 2026 年達標後嘅 $500,000 可資本化（A）。",
+    "difficulty": 3,
+    "source": "W10 S7-8, IAS 38 PNG",
+    "tags": ["r-and-d", "trap", "calculation"]
+  },
+  {
+    "id": "intangibles-q009",
+    "stem": "Which of the following is NOT valid evidence of 'probable future economic benefits' for capitalizing development costs under IAS 38?",
+    "options": [
+      "Binding customer orders or contracts for the resulting product",
+      "A feasibility study showing a positive net present value (NPV)",
+      "Evidence that an internally used software will significantly reduce operating costs",
+      "Management's general optimism that the technology will eventually become popular"
+    ],
+    "answer": 3,
+    "explanation": "Slide 9 列出 5 項客觀證據：existence of a market、market demand、feasibility studies (positive NPV/ROI)、binding orders/contracts、internal usefulness (improve efficiency / reduce costs)。管理層嘅主觀樂觀（D）唔屬於客觀證據。",
+    "difficulty": 1,
+    "source": "W10 S9",
+    "tags": ["r-and-d", "concept"]
+  },
+  {
+    "id": "intangibles-q010",
+    "stem": "Green Market AG acquired a newspaper's customer list for €6,000,000 on January 1, 2025. It expects to benefit evenly over 3 years, and a third party has committed to purchase the list at the end of 3 years for €60,000. What is the annual straight-line amortization expense?",
+    "options": [
+      "€2,000,000",
+      "€1,980,000",
+      "€2,020,000",
+      "€0, because customer lists cannot be amortized"
+    ],
+    "answer": 1,
+    "explanation": "由於有第三方承諾於年期屆滿時以 €60,000 購入，因此 residual value = €60,000。Amortizable base = €6,000,000 − €60,000 = €5,940,000；每年攤銷 = €5,940,000 ÷ 3 = €1,980,000（B）。",
+    "difficulty": 2,
+    "source": "W10 S14-15",
+    "tags": ["amortization", "calculation"]
+  },
+  {
+    "id": "intangibles-q011",
+    "stem": "Under IAS 38, why is a company required to credit Accumulated Amortization (rather than directly reducing the intangible asset account) when recording amortization?",
+    "options": [
+      "To avoid recognizing amortization expense on the income statement",
+      "To comply with tax deductibility rules in Hong Kong",
+      "To track accumulated amortization separately, promoting comparability and transparency",
+      "Because intangible assets are never impaired"
+    ],
+    "answer": 2,
+    "explanation": "Slide 10 明確指出，IAS 38 要求獨立貸記 Accumulated Amortization，目的係促進 comparability and transparency（可比性與透明度）（C）。",
+    "difficulty": 1,
+    "source": "W10 S10",
+    "tags": ["amortization", "concept"]
+  },
+  {
+    "id": "intangibles-q012",
+    "stem": "XYZ Co. purchases a copyright for $500,000. The copyright has a remaining legal life of 40 years, but an analysis of expected cash flows indicates a useful life of 25 years. What is the annual straight-line amortization expense?",
+    "options": [
+      "$12,500",
+      "$0, because copyrights have an indefinite life",
+      "$7,143",
+      "$20,000"
+    ],
+    "answer": 3,
+    "explanation": "有限期無形資產應按 legal life（40 年）同 useful life（25 年）兩者較短者攤銷。$500,000 ÷ 25 = $20,000（D）。（A 係誤除以 40 年。）",
+    "difficulty": 1,
+    "source": "W10 S16-17",
+    "tags": ["amortization", "calculation"]
+  },
+  {
+    "id": "intangibles-q013",
+    "stem": "Wise Limited paid $400,000 for a broadcasting license with an 8-year legal term. The license can be renewed indefinitely at minimal cost, has already been renewed three times, and is expected to generate cash flows indefinitely. How much amortization expense should Wise Limited record in Year 1?",
+    "options": [
+      "$0",
+      "$50,000",
+      "$16,667",
+      "$100,000"
+    ],
+    "answer": 0,
+    "explanation": "因為該牌照可以極低成本無限期續期，且預期持續產生現金流，因此屬於 indefinite-life intangible asset，唔可以攤銷（$0，A），但須每年做減值測試。（B 係中伏除以 8 年。）",
+    "difficulty": 2,
+    "source": "W10 S18-19",
+    "tags": ["amortization", "trap"]
+  },
+  {
+    "id": "intangibles-q014",
+    "stem": "Which of the following best describes the accounting treatment for an intangible asset with an indefinite useful life (other than goodwill)?",
+    "options": [
+      "Amortized over 40 years and tested for impairment only when indicators exist.",
+      "Not amortized, and tested for impairment at least annually; impairment losses may be reversed up to original cost.",
+      "Not amortized, and tested for impairment at least annually; impairment losses may NEVER be reversed.",
+      "Amortized over 20 years and revalued annually to fair value."
+    ],
+    "answer": 1,
+    "explanation": "一般無限期無形資產（如 trademark、renewable license）唔攤銷、最少每年測試減值，而且日後若可收回金額回升，允許減值回撥（上限為原歷史成本）（B）。只有 Goodwill 嘅減值先至永遠唔准回撥（C 錯）。",
+    "difficulty": 3,
+    "source": "W10 S11-13, S39",
+    "tags": ["impairment", "concept", "trap"]
+  },
+  {
+    "id": "intangibles-q015",
+    "stem": "On January 1, 2022, Stellar Co. purchased a patent for $400,000 with an estimated useful life of 10 years (legal life 16 years). On January 1, 2025, Stellar spent $60,000 to successfully defend the patent in court and revised the remaining useful life to 5 years. What is the 2025 amortization expense?",
+    "options": [
+      "$56,000",
+      "$68,000",
+      "$48,571",
+      "$80,000"
+    ],
+    "answer": 1,
+    "explanation": "計算步驟：(1) 2022–2024 年（3 年）每年攤銷 = $400,000 ÷ 10 = $40,000；累計攤銷 = $120,000；2025 年初賬面值 = $400,000 − $120,000 = $280,000。(2) 成功辯護訴訟費 $60,000 資本化 → 新賬面值 = $280,000 + $60,000 = $340,000。(3) 未來適用法除以新剩餘年期 5 年 → 2025 年攤銷 = $340,000 ÷ 5 = $68,000（B）。",
+    "difficulty": 3,
+    "source": "W10 S20-21",
+    "tags": ["amortization", "calculation"]
+  },
+  {
+    "id": "intangibles-q016",
+    "stem": "If a company incurs $75,000 in legal fees in an UNSUCCESSFUL defense of a patent that currently has a carrying amount of $180,000 (rendering the patent worthless), what is the total expense/loss recognized in the income statement?",
+    "options": [
+      "$75,000",
+      "$180,000",
+      "$255,000",
+      "$105,000"
+    ],
+    "answer": 2,
+    "explanation": "專利訴訟敗訴時，(1) 訴訟費 $75,000 不可資本化，必須即時支銷；(2) 原專利賬面值 $180,000 已失去未來經濟利益，須全數撇銷（write-off）。總費用/損失 = $75,000 + $180,000 = $255,000（C）。",
+    "difficulty": 3,
+    "source": "W10 S20-21",
+    "tags": ["concept", "trap", "calculation"]
+  },
+  {
+    "id": "intangibles-q017",
+    "stem": "Which of the following statements about Goodwill under IFRS 3 and IAS 36 is TRUE?",
+    "options": [
+      "Internally generated goodwill may be capitalized if its value can be verified by an independent appraiser.",
+      "Purchased goodwill is amortized over a maximum period of 20 years.",
+      "Purchased goodwill is tested for impairment at least annually at the cash-generating unit (CGU) level.",
+      "A goodwill impairment loss can be reversed if the CGU's value-in-use recovers in a later year."
+    ],
+    "answer": 2,
+    "explanation": "Goodwill 屬於 indefinite-life，唔攤銷（B 錯），只喺收購業務時確認（內部商譽絕不可資本化，A 錯），最少每年按 CGU 測試減值（C 對），且減值損失永遠不可回撥（D 錯）。",
+    "difficulty": 1,
+    "source": "W10 S23, S29, S39",
+    "tags": ["goodwill", "concept"]
+  },
+  {
+    "id": "intangibles-q018",
+    "stem": "Buyer Inc. acquires Tractorling SA for $400,000 cash. Tractorling's book value of net assets is $200,000 (total assets $255,000; liabilities $55,000). Fair values of Tractorling's identifiable assets total $405,000 (including an unrecorded patent valued at $18,000), and liabilities have a fair value of $55,000. Ignore taxes. What is the amount of Goodwill recorded?",
+    "options": [
+      "$200,000",
+      "$145,000",
+      "$68,000",
+      "$50,000"
+    ],
+    "answer": 3,
+    "explanation": "FV of identifiable net assets = $405,000 − $55,000 = $350,000。Goodwill = Purchase price $400,000 − $350,000 = $50,000（D）。（A 係誤用 book value $200,000；C 係誤漏計 unrecorded patent $18,000。）",
+    "difficulty": 2,
+    "source": "W10 S24-28",
+    "tags": ["goodwill", "calculation"]
+  },
+  {
+    "id": "intangibles-q019",
+    "stem": "Hardbot Group pays HK$72 million in cash to acquire 100% of Perplex Ltd. Perplex's book net assets are HK$50 million. At acquisition, Land is revalued up by HK$4 million (no DTL arises), and previously unrecorded Customer Relationships have a fair value of HK$12 million (tax base is nil; tax rate is 16.5%). What is the amount of Goodwill?",
+    "options": [
+      "HK$7.98 million",
+      "HK$6.00 million",
+      "HK$22.00 million",
+      "HK$4.02 million"
+    ],
+    "answer": 0,
+    "explanation": "Pre-tax FV of identifiable net assets = $50M + $4M + $12M = $66.00M。Customer Relationships 產生嘅 DTL = $12M × 16.5% = $1.98M。After-tax FV of identifiable net assets = $66.00M − $1.98M = $64.02M。Goodwill = $72.00M − $64.02M = HK$7.98M（A）。（B 忘記扣 DTL；C 誤用 book value。）",
+    "difficulty": 3,
+    "source": "Goodwill case",
+    "tags": ["goodwill", "calculation", "trap"]
+  },
+  {
+    "id": "intangibles-q020",
+    "stem": "In a business combination, why can the acquirer recognize the acquiree's internally generated customer relationships at fair value even though the acquiree recorded them at $0?",
+    "options": [
+      "Because IFRS 3 permits capitalizing all research costs after an acquisition.",
+      "Because IFRS 3 requires recognizing all identifiable intangible assets of the acquiree separately from goodwill at acquisition-date fair value.",
+      "Because the acquiree made an accounting error under IAS 38.",
+      "Because customer relationships are monetary assets."
+    ],
+    "answer": 1,
+    "explanation": "被收購方自己內部建立嘅 customer relationships 受 IAS 38 限制而賬面為 $0（並無做錯賬，C 錯）；但喺企業合併中，IFRS 3 要求收購方將被收購方所有可辨認無形資產按收購日公允價值單獨確認（B）。",
+    "difficulty": 3,
+    "source": "Goodwill case",
+    "tags": ["goodwill", "concept"]
+  },
+  {
+    "id": "intangibles-q021",
+    "stem": "Meltone Inc. acquires Crème Crust for $500,000 cash. Crème Crust's identifiable tangible and intangible assets have a fair value of $900,000, and its liabilities have a fair value of $100,000. How should Meltone report the difference of $300,000?",
+    "options": [
+      "As Negative Goodwill (a non-current liability) amortized over 10 years.",
+      "As a reduction of the fair values of the acquired tangible assets.",
+      "As a Gain on Acquisition in 'Other revenues and gains' (continuing operations) on the income statement.",
+      "As a direct credit to Retained Earnings in equity."
+    ],
+    "answer": 2,
+    "explanation": "FV of identifiable net assets = $900,000 − $100,000 = $800,000 > Purchase price $500,000 → Bargain purchase = $300,000。IFRS 3 規定即時於損益表 'Other revenues and gains'（continuing operations）確認為 Gain on Acquisition（C）。",
+    "difficulty": 2,
+    "source": "W10 S30-31",
+    "tags": ["goodwill", "presentation"]
+  },
+  {
+    "id": "intangibles-q022",
+    "stem": "Under IAS 36, the recoverable amount of an intangible asset is defined as:",
+    "options": [
+      "The lower of its carrying amount and its fair value less costs to sell.",
+      "The undiscounted sum of expected future cash flows from using the asset.",
+      "The higher of its carrying amount and its value-in-use.",
+      "The higher of its fair value less costs to sell and its value-in-use."
+    ],
+    "answer": 3,
+    "explanation": "IAS 36 定義 Recoverable Amount = higher of (1) Fair value less costs to sell (FVLCTS) and (2) Value-in-use (present value of expected future cash flows)（D）。注意 Value-in-use 必須折現（discounted），唔係 undiscounted（B 錯，B 係 US GAAP 嘅 recoverability test）。",
+    "difficulty": 2,
+    "source": "W10 S33",
+    "tags": ["impairment", "definition"]
+  },
+  {
+    "id": "intangibles-q023",
+    "stem": "A patent has a carrying amount of $800,000, a fair value less costs to sell of $620,000, and a value-in-use of $680,000. What is the impairment loss under IAS 36?",
+    "options": [
+      "$120,000",
+      "$180,000",
+      "$60,000",
+      "$0"
+    ],
+    "answer": 0,
+    "explanation": "Recoverable amount = max($620,000, $680,000) = $680,000。Impairment loss = Carrying amount $800,000 − $680,000 = $120,000（A）。（B 誤取較低嘅 $620,000。）",
+    "difficulty": 2,
+    "source": "W10 S33-35",
+    "tags": ["impairment", "calculation"]
+  },
+  {
+    "id": "intangibles-q024",
+    "stem": "At the end of 2024, Lerch SE impaired a patent (5 years remaining useful life) from €5,000,000 down to its value-in-use of €2,000,000. After recording 2025 amortization, Lerch remeasured the patent's recoverable amount in early 2026 to €1,750,000. What is the 2026 impairment reversal and 2026 amortization expense?",
+    "options": [
+      "Reversal €0; Amortization €400,000",
+      "Reversal €150,000; Amortization €437,500",
+      "Reversal €150,000; Amortization €400,000",
+      "Reversal €250,000; Amortization €437,500"
+    ],
+    "answer": 1,
+    "explanation": "2025 年攤銷 = €2,000,000 ÷ 5 = €400,000；2025 年底賬面值 = €1,600,000。2026 年初可收回金額 €1,750,000 ≤ 無減值上限 €4,000,000，所以回撥 = €1,750,000 − €1,600,000 = €150,000。新賬面值 €1,750,000 按餘下 4 年攤銷 = €1,750,000 ÷ 4 = €437,500（B）。",
+    "difficulty": 3,
+    "source": "W10 S34-38",
+    "tags": ["impairment", "calculation"]
+  },
+  {
+    "id": "intangibles-q025",
+    "stem": "On Dec 31, 2024, a patent (original cost $1,000,000, 10-year life, purchased Jan 1, 2020) has a carrying amount of $500,000 and is impaired to $300,000 (5 years remaining). On Dec 31, 2025 (after 2025 amortization of $60,000), its recoverable amount surges to $450,000. What is the maximum impairment reversal permitted on Dec 31, 2025?",
+    "options": [
+      "$210,000",
+      "$150,000",
+      "$160,000",
+      "$0"
+    ],
+    "answer": 2,
+    "explanation": "必考回撥上限題！2025 年底減值後賬面值 = $300,000 − $60,000 = $240,000。假設當初從未減值，2025 年底（已用 6 年）應有賬面值 = $1,000,000 − ($100,000 × 6) = $400,000（上限！）。雖然可收回金額係 $450,000，但回撥後賬面值不可超過 $400,000，所以最大回撥額 = $400,000 − $240,000 = $160,000（C）。（A 係中伏冇理上限：$450k − $240k = $210k。）",
+    "difficulty": 3,
+    "source": "W10 S36-38",
+    "tags": ["impairment", "trap", "calculation"]
+  },
+  {
+    "id": "intangibles-q026",
+    "stem": "Kohlbuy AG's Pritt Division (a CGU) has net assets with a carrying amount of €2,400,000, which includes Goodwill of €900,000. If Pritt Division's recoverable amount is estimated at €1,900,000, what is the carrying amount of Goodwill after the impairment test?",
+    "options": [
+      "€900,000",
+      "€500,000",
+      "€0",
+      "€400,000"
+    ],
+    "answer": 3,
+    "explanation": "CGU 減值損失 = €2,400,000 − €1,900,000 = €500,000，先扣減 Goodwill → 減值後 Goodwill 賬面值 = €900,000 − €500,000 = €400,000（D）。（B 係減值損失額，唔係剩餘賬面值！）",
+    "difficulty": 2,
+    "source": "W10 S40-42",
+    "tags": ["goodwill", "impairment", "calculation"]
+  },
+  {
+    "id": "intangibles-q027",
+    "stem": "Continuing from the Kohlbuy AG scenario: suppose in the following year, Pritt Division's recoverable amount increases from €1,900,000 to €2,600,000. How much of the €500,000 goodwill impairment loss can Kohlbuy reverse?",
+    "options": [
+      "€0",
+      "€500,000",
+      "€200,000",
+      "€400,000"
+    ],
+    "answer": 0,
+    "explanation": "IAS 36 絕對禁止回撥 Goodwill 減值損失（Goodwill impairment loss reversals are NEVER permitted），無論 CGU 之後反彈幾多都只能回撥 €0（A）。",
+    "difficulty": 2,
+    "source": "W10 S39",
+    "tags": ["goodwill", "impairment", "trap"]
+  },
+  {
+    "id": "intangibles-q028",
+    "stem": "A CGU has a carrying amount of $3,000,000, consisting of Goodwill $400,000, Equipment $1,600,000, and Building $1,000,000. The CGU's recoverable amount is $2,340,000. How is the impairment loss allocated under IAS 36?",
+    "options": [
+      "Goodwill $88,000; Equipment $352,000; Building $220,000",
+      "Goodwill $400,000; Equipment $160,000; Building $100,000",
+      "Goodwill $400,000; Equipment $130,000; Building $130,000",
+      "Goodwill $660,000; Equipment $0; Building $0"
+    ],
+    "answer": 1,
+    "explanation": "總減值損失 = $3,000,000 − $2,340,000 = $660,000。第一步：先全數扣減 Goodwill $400,000（餘下未分配損失 = $260,000）。第二步：餘下 $260,000 按 Equipment ($1,600k) 同 Building ($1,000k) 嘅賬面值比例分配（總額 $2,600k）：Equipment = $260,000 × (1,600/2,600) = $160,000；Building = $260,000 × (1,000/2,600) = $100,000（B）。",
+    "difficulty": 3,
+    "source": "W10 S39-42",
+    "tags": ["goodwill", "impairment", "calculation"]
+  },
+  {
+    "id": "intangibles-q029",
+    "stem": "How should Goodwill and other Intangible Assets be presented on the Statement of Financial Position under IFRS?",
+    "options": [
+      "Combined into a single line item called 'Intangible Assets and Goodwill'.",
+      "Goodwill is included inside Property, Plant, and Equipment.",
+      "Goodwill must be reported as a separate line item from all other intangible assets.",
+      "Goodwill is deducted directly from Retained Earnings."
+    ],
+    "answer": 2,
+    "explanation": "Slide 43–44（Nestlé 例子）清楚顯示，Statement of Financial Position 上必須將 Goodwill 同其他 Intangible assets 分開兩行獨立列報（C）。",
+    "difficulty": 1,
+    "source": "W10 S43-44",
+    "tags": ["presentation"]
+  },
+  {
+    "id": "intangibles-q030",
+    "stem": "In the BrightLife Technologies minicase, if management improperly classifies $300,000 of Stage 1 research costs as capitalized development costs in 2026 (3-year useful life, ready for use Oct 1, 2026), what is the effect on 2026 profit before tax and 2026 operating cash flows?",
+    "options": [
+      "2026 profit is overstated by $300,000; operating cash flows are unchanged.",
+      "2026 profit is overstated by $275,000; operating cash flows are overstated by $300,000 (if capitalized costs are investing outflows).",
+      "2026 profit is understated by $275,000; total cash flow is overstated by $300,000.",
+      "2026 profit is overstated by $200,000; total cash flow is unchanged."
+    ],
+    "answer": 1,
+    "explanation": "若將 $300,000 研究費錯誤資本化（10 月 1 日起攤銷 3 個月），2026 年攤銷 = ($300,000 ÷ 3) × (3/12) = $25,000，而非支銷 $300,000 → 2026 年利潤高估 $300,000 − $25,000 = $275,000！同時，資本化開支喺現金流量表屬 Investing cash outflow 而非 Operating cash outflow，令 Operating cash flow 高估 $300,000（但總現金流不變）（B）。",
+    "difficulty": 3,
+    "source": "IAS 38 case",
+    "tags": ["r-and-d", "calculation", "concept"]
+  },
+  {
+    "id": "intangibles-q031",
+    "stem": "Which of the following statements best explains the conceptual trade-off behind IAS 38's strict rules on research versus development expenditures?",
+    "options": [
+      "Trading off cost-benefit against materiality.",
+      "Trading off comparability against verifiability.",
+      "Trading off relevance (capitalizing assets with probable future benefits) against faithful representation/prudence (avoiding overstatement when benefits are uncertain).",
+      "Trading off historical cost against current replacement cost."
+    ],
+    "answer": 2,
+    "explanation": "BrightLife 案例 Q3 嘅核心概念：資本化有助提升 Relevance（反映具未來經濟利益嘅資源），但若未來利益高度不確定，即時支銷則保障 Faithful representation 及 Prudence，防止誇大資產與利潤（C）。",
+    "difficulty": 2,
+    "source": "IAS 38 case",
+    "tags": ["r-and-d", "concept"]
+  },
+  {
+    "id": "intangibles-q032",
+    "stem": "Under Hong Kong copyright law (as noted in the lecture slides), what is the general legal duration of a copyright?",
+    "options": [
+      "20 years from the date of registration",
+      "The life of the creator plus 70 years",
+      "Indefinite, as long as it is renewed every 10 years",
+      "The life of the creator plus 50 years"
+    ],
+    "answer": 3,
+    "explanation": "Slide 16 特別指出：US、UK 及 Australia 版權法定年期一般為創作者終身加 70 年，但**香港（HK）係創作者終身加 50 年**（D）。20 年係專利（patent）法定年期（A）。",
+    "difficulty": 2,
+    "source": "W10 S16",
+    "tags": ["classification", "concept"]
+  },
+  {
+    "id": "intangibles-q033",
+    "stem": "A company acquires a 10-year franchise for an upfront payment of $500,000 on January 1, 2025, and also pays an annual royalty fee equal to 3% of franchise sales ($2,000,000 in 2025). What total franchise-related expense should be recognized in 2025?",
+    "options": [
+      "$110,000",
+      "$50,000",
+      "$60,000",
+      "$560,000"
+    ],
+    "answer": 0,
+    "explanation": "前期一次過支付嘅特許經營費 $500,000 資本化並按 10 年攤銷 → 2025 攤銷 = $500,000 ÷ 10 = $50,000。按營業額計算嘅年度特許權費 = $2,000,000 × 3% = $60,000，即時支銷。總費用 = $50,000 + $60,000 = $110,000（A）。",
+    "difficulty": 3,
+    "source": "W10 S18",
+    "tags": ["amortization", "calculation"]
+  },
+  {
+    "id": "intangibles-q034",
+    "stem": "Which of the following is TRUE regarding the residual value of a finite-life intangible asset under IAS 38?",
+    "options": [
+      "It is always estimated as 10% of original cost.",
+      "It is assumed to be zero unless there is a third-party commitment to purchase the asset at the end of its useful life or an active market exists.",
+      "It is equal to the asset's value-in-use at the acquisition date.",
+      "It is ignored when calculating straight-line amortization."
+    ],
+    "answer": 1,
+    "explanation": "IAS 38 規定有限期無形資產嘅 residual value 預設為 zero，除非有第三方承諾於年期屆滿時購入，或存在活躍市場（B）。若有合資格嘅 residual value，攤銷基數為 Cost − Residual value（D 錯）。",
+    "difficulty": 3,
+    "source": "W10 S10, S15",
+    "tags": ["amortization", "concept"]
+  }
+]
