@@ -142,7 +142,7 @@
   });
 
   // ---------- router ----------
-  const routes = { '': home, home, notes, cards, quiz, short, mock, cheatsheet, method, strategy, search };
+  const routes = { '': home, home, sprint, notes, cards, quiz, short, mock, cheatsheet, method, strategy, search };
   function route() {
     clearView();
     const parts = location.hash.replace(/^#\/?/, '').split('/').map(p => { try { return decodeURIComponent(p); } catch (e) { return p; } });
@@ -234,6 +234,7 @@
           <div class="big">${ms > 0 ? fmtDur(ms) : '考試時間到'}</div>
           <div class="muted">距離 Final Exam。Section A 50 MC (50%) + Section B 4 短答題 (50%) · 1 張 A4 cheat sheet（雙面）</div>
           <div class="row" style="margin-top:12px">
+            <a class="btn primary" href="#/sprint">⚡ 1小時零基礎保 60%+ 急救</a>
             <a class="btn" href="#/strategy">🎯 考試策略</a>
             <a class="btn" href="#/cheatsheet">📄 Cheat sheet</a>
             <a class="btn" href="#/method">🧠 點解咁溫？</a>
@@ -518,6 +519,7 @@
   // MCQ PRACTICE
   // =====================================================================
   const MODE_INFO = {
+    sprint: { name: '⚡ 1小時急救速測（12 題）', desc: '拎住雙面 Cheat Sheet 喺 6 分鐘內查表答 12 條跨 7 模組高頻題，即刻驗收 60%+ 戰力！' },
     pretest: { name: 'Pretest（診斷）', desc: '18 題跨 7 個模組、未讀書都可以做。做完先睇答案同各 topic 分數。' },
     topic: { name: '單一 topic', desc: '讀完一個 topic 即做，每題即時 feedback。' },
     mixed: { name: 'Mixed（interleaving）', desc: '跨 topic 隨機混合 20 題，未做過 + 答錯過優先。最接近真考。' },
@@ -525,6 +527,7 @@
   };
   function quiz(args) {
     const mode = args[0];
+    if (mode === 'sprint') return startQuiz('sprint', pickStratified(12, { cash: 2, inv: 2, ppe: 2, intangibles: 2, liab: 2, equity: 1, ratios: 1 }), { feedback: true });
     if (mode === 'pretest') return startQuiz('pretest', pickStratified(18, { cash: 3, inv: 3, ppe: 3, intangibles: 2, liab: 3, equity: 2, ratios: 2 }), { feedback: false });
     if (mode === 'topic' && T[args[1]]) return startQuiz('topic', orderForPractice(D.mcq.filter(q => q.topic === args[1])), { feedback: true, topic: args[1] });
     if (mode === 'mixed') return startQuiz('mixed', interleave(orderForPractice(D.mcq.filter(q => store.get('quizTopics', TOPIC_IDS).includes(q.topic))).slice(0, 20)), { feedback: true });
@@ -866,6 +869,67 @@
   }
   function strategy() {
     app.innerHTML = `<article class="panel note">${D.pages.strategy || '<p>（未有內容）</p>'}</article>`;
+  }
+  function sprint() {
+    const BLOCKS = [
+      { id: 'b1', time: '00–08 分', label: 'Block 1：[0] Dr/Cr 鐵律 + 熟習雙面 Cheat Sheet 地圖' },
+      { id: 'b2', time: '08–17 分', label: 'Block 2：[1A–1F] Cash 陷阱、Aging、Notes PV、Factoring' },
+      { id: 'b3', time: '17–26 分', label: 'Block 3：[2A–2F] LCNRV、Error B、Gross Profit、Retail Method' },
+      { id: 'b4', time: '26–36 分', label: 'Block 4：[3A–4D] IAS 23、Exchanges、IAS 36 撥回上限、IAS 38 6條件 & Goodwill' },
+      { id: 'b5', time: '36–46 分', label: 'Block 5：[5A–6C] IAS 37 個案、Warranties、ARO、Treasury Shares、Dividends' },
+      { id: 'b6', time: '46–54 分', label: 'Block 6：[7A–7E] 17 Ratios、±X 矩陣、Week 12 三大個案 & RAC 寫法' },
+      { id: 'b7', time: '54–60 分', label: 'Block 7：拎住 Cheat Sheet 做 12 題高頻速測（目標 ≥ 9/12）' },
+    ];
+    const done = store.get('sprint60', {});
+    let leftSec = 60 * 60;
+    let running = false;
+    app.innerHTML = `<div class="panel" style="border-left:4px solid var(--brand)">
+        <div class="row">
+          <div>
+            <div class="small muted">⚡ 60-MINUTE ZERO-TO-60%+ SPRINT</div>
+            <div class="timer" id="stimer" style="font-size:2rem">60:00</div>
+          </div>
+          <span class="spacer"></span>
+          <button class="btn primary" id="stoggle">▶ 開始計時</button>
+          <button class="btn" id="sreset">↺ 重設</button>
+          <a class="btn" href="cheatsheet.pdf" target="_blank">📄 開雙面 Cheat Sheet PDF</a>
+          <a class="btn primary" href="#/quiz/sprint">⚡ 做 12 題速測 →</a>
+        </div>
+        <div style="margin-top:10px">${BLOCKS.map(b => `<label class="row" style="padding:4px 0;border-top:1px solid var(--line);cursor:pointer">
+          <input type="checkbox" data-sb="${b.id}" ${done[b.id] ? 'checked' : ''}>
+          <span class="tag">${b.time}</span>
+          <span class="small ${done[b.id] ? 'muted' : ''}" style="${done[b.id] ? 'text-decoration:line-through' : ''}">${esc(b.label)}</span>
+        </label>`).join('')}</div>
+      </div>
+      <article class="panel note">${D.pages.sprint60 || '<p>（未有內容）</p>'}</article>
+      <div class="panel row"><b>完成 60 分鐘特訓？即刻配 Cheat Sheet 驗收！</b><span class="spacer"></span><a class="btn primary" href="#/quiz/sprint">⚡ 開始 12 題 Cheat Sheet 速測 →</a><a class="btn" href="#/mock">📝 完整模擬考</a></div>`;
+    const renderT = () => {
+      const el = $('#stimer');
+      if (el) { el.textContent = fmtClock(leftSec); el.classList.toggle('low', leftSec < 360); }
+    };
+    timers.push(setInterval(() => {
+      if (!running) return;
+      leftSec = Math.max(0, leftSec - 1);
+      renderT();
+      if (leftSec === 0) { running = false; toast('⏰ 60 分鐘到！即刻做 12 題速測驗收！'); }
+    }, 1000));
+    $('#stoggle').addEventListener('click', () => {
+      running = !running;
+      $('#stoggle').textContent = running ? '⏸ 暫停' : '▶ 繼續';
+    });
+    $('#sreset').addEventListener('click', () => {
+      running = false;
+      leftSec = 60 * 60;
+      $('#stoggle').textContent = '▶ 開始計時';
+      renderT();
+    });
+    $$('[data-sb]').forEach(cb => cb.addEventListener('change', () => {
+      const d = store.get('sprint60', {});
+      d[cb.dataset.sb] = cb.checked;
+      store.set('sprint60', d);
+      const span = cb.parentElement.querySelectorAll('span')[1];
+      if (span) { span.classList.toggle('muted', cb.checked); span.style.textDecoration = cb.checked ? 'line-through' : ''; }
+    }));
   }
   let INDEX = null;
   function buildIndex() {

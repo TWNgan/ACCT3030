@@ -4,7 +4,7 @@
 html, body { margin: 0; padding: 0; }
 body {
   font-family: "Arial Narrow", "Segoe UI", "Microsoft JhengHei", sans-serif;
-  font-size: 7.7pt; line-height: 1.13; color: #111;
+  font-size: 7.5pt; line-height: 1.13; color: #111;
   -webkit-print-color-adjust: exact; print-color-adjust: exact;
 }
 .sheet { column-count: 4; column-gap: 1.8mm; column-rule: 0.3pt solid #bbb; column-fill: auto; }
@@ -31,8 +31,9 @@ strong { font-weight: 700; }
 .idx b { font-size: 1.1em; }
 .warn { color: #b42318; }
 </style></head><body><div class="sheet"><div class="idx"><b>ACCT3030 FINAL CHEAT SHEET</b> (IFRS · 8 Dec 2026)<br>
-<b>Side 1:</b> [1] Cash/AR · [2] Inv · [3] PPE · [4] Intangibles · [5A]<br>
-<b>Side 2:</b> [5B–D] Liab · [6] Equity · [7] Ratios &amp; PV/Traps</div>
+<b>Side 1:</b> [0] Dr/Cr · [1] Cash/AR · [2] Inv · [3] PPE · [4] Intangibles<br>
+<b>Side 2:</b> [5] Liab · [6] Equity · [7] Ratios, Cases, Traps &amp; PV Table<br>
+<b>[0] Dr/Cr Survival:</b> <code>Dr↑</code> Assets, Exp, Div, Treasury Sh · <code>Cr↑</code> Liab, Equity, Rev, Contra-Assets (AFDA, Acc.Dep). <b>Every JE: Total Dr = Total Cr!</b></div>
 <div class="topic" style="background:#2563eb">1. Cash & Receivables (Ch 6)</div>
 <h2 style="color:#2563eb"><span class="code" style="background:#2563eb">1A</span>Cash &amp; Classification</h2>
 <ul>
@@ -65,14 +66,14 @@ strong { font-weight: 700; }
 <li><code>Cash Realizable Value = Gross AR − AFDA</code> (contra-asset, Cr.).</li>
 <li><strong>Slide 22 SFP Order (IFRS)</strong>: Prepaid → Inventory → AR less AFDA (= Net AR) → Cash.</li>
 <li><strong>JE</strong>: Est. <code>Dr Bad Debt Exp / Cr AFDA</code>. Write-off <code>Dr AFDA / Cr AR</code> (<span class="warn">⚠</span> Net AR &amp; NI unchanged). Recovery: (1) <code>Dr AR / Cr AFDA</code>, (2) <code>Dr Cash / Cr AR</code> (<span class="warn">⚠</span> Assets &amp; NI unchanged; Net AR↓).</li>
-<li><strong>Aging Schedule</strong> = <strong>Req. End AFDA</strong>: <code>Bad Debt Exp = Req. End AFDA − Unadj. Cr.</code> (or <code>+ Unadj. Dr.</code>). (%-of-sales ignores unadj. bal).</li>
+<li><strong>Aging Schedule</strong> = <strong>Req. End AFDA</strong>: <code>Bad Debt Exp = Req. End AFDA − Unadj. Cr.</code> (or <code>+ Unadj. Dr.</code>). <em>Plug-in</em>: Req 10k, Unadj Cr 2k → <code>Dr BDE 8k / Cr AFDA 8k</code> (if Unadj <strong>Dr</strong> 2k → <code>12k</code>). (%-of-sales ignores unadj. bal).</li>
 </ul>
 <h2 style="color:#2563eb"><span class="code" style="background:#2563eb">1E</span>Notes Receivable &amp; Effective-Interest</h2>
 <ul>
 <li><strong>Short-term</strong>: Face less allowance. <strong>Long-term</strong>: PV at <strong>Market rate (<code>i</code>)</strong>.</li>
 <li><code>PV = Face×PVIF(n,i) + Int×PVIFA(n,i)</code> (Zero-int: <code>Face×PVIF</code>).</li>
 <li><code>Stated = Market</code> → Par; <code>&lt;</code> → Discount; <code>&gt;</code> → Premium.</li>
-<li><code>Cash Rec = Face×Stated</code>; <code>Int Rev = Beg. CA×Market</code>; <code>Amort = |Int Rev − Cash Rec|</code>.</li>
+<li><code>Cash Rec = Face×Stated</code>; <code>Int Rev = Beg. CA×Market</code>; <code>Amort = |Int Rev − Cash Rec|</code>. <em>Plug-in</em> ($100k, 6% stated, 8% mkt, 3yr): <code>PV = 100k×.7938 + 6k×2.5771 = 94,843</code>; <code>Y1 Int Rev = 94,843×8% = 7,587</code>; <code>Cash = 6,000</code>; <code>Amort = 1,587</code>; <code>End CA = 96,430</code>.</li>
 <li>Discount: CA↑, Int Rev↑, Amort↑. Premium: CA↓, Int Rev↓, Amort↑.</li>
 <li><strong>Net Method (IFRS)</strong>: Issue <code>Dr NR(PV) / Cr Cash</code>. Disc <code>Dr Cash, NR / Cr Int Rev</code>. Prem <code>Dr Cash / Cr NR, Int Rev</code> (Gross uses Disc/Prem on NR; same CA).</li>
 <li><strong>Property Exchange</strong>: No/unreasonable rate or face ≠ cash price → NR at <strong>FV of property</strong>; <code>Gain/Loss = FV − BV</code>.</li>
@@ -132,7 +133,7 @@ strong { font-weight: 700; }
 </ul>
 <h2 style="color:#059669"><span class="code" style="background:#059669">2F</span>Retail Inventory Method (RIM) &amp; Ratios</h2>
 <ul>
-<li><strong>Conventional (LCNRV)</strong>: Ratio <strong>AFTER Net Markups, BEFORE Net Markdowns</strong> → lower ratio &amp; EI.</li>
+<li><strong>Conventional (LCNRV)</strong>: Ratio <strong>AFTER Net Markups, BEFORE Net Markdowns</strong> → lower ratio &amp; EI. <em>Plug-in</em>: <code>Ratio = GAS Cost ÷ (GAS Retail + Net Markups)</code>; <code>End Retail = GAS Retail + Net Markups − Net Markdowns − Net Sales − Normal Short − Emp Disc</code>; <code>End Cost = End Retail × Ratio</code>.</li>
 <li><strong>Cost Method</strong>: Ratio <strong>AFTER both Net Markups &amp; Net Markdowns</strong> → higher ratio &amp; EI.</li>
 </ul>
 <table>
@@ -251,7 +252,7 @@ Dr Cash               Temp. Inv. Income
 <ul>
 <li><code>Recoverable = max(FVLCD, VIU)</code>. If <code>CA &gt; Recoverable</code>: <code>Dr Loss on Impairment / Cr Acc. Dep</code>.</li>
 <li><strong>Held for Sale (IFRS 5)</strong>: Lower of CA or FVLCD; <strong>NO depreciation</strong>!</li>
-<li><strong>Reversal (NEVER Goodwill)</strong>: <code>Dr Acc. Dep / Cr Recovery of Impairment Loss</code>. <strong>Ceiling</strong>: new CA <strong>≤ historical depreciated CA</strong> without impairment!</li>
+<li><strong>Reversal (NEVER Goodwill)</strong>: <code>Dr Acc. Dep / Cr Recovery of Impairment Loss</code>. <strong>Ceiling</strong>: new CA <strong>≤ historical depreciated CA</strong> without impairment! <em>Plug-in</em>: $100k/5yr SL → Y2 CA 60k → imp to 45k → Y3 dep 15k → CA 30k; Y3 Recov 50k → Ceiling = unimpaired Y3 CA <strong>40k</strong> → max reversal = <code>40k − 30k = 10k</code>.</li>
 <li><strong>CGU Loss</strong>: Goodwill first → pro-rata to others (not below max of FVLCD, VIU, 0).</li>
 </ul>
 <h2 style="color:#dc2626"><span class="code" style="background:#dc2626">3F</span>IAS 16 Revaluation &amp; Disposal</h2>

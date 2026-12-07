@@ -326,7 +326,7 @@ def main():
         if dupes:
             problems.append(f"duplicate {kind} ids: {dupes[:5]}")
     pages = {}
-    for name in ("method", "strategy"):
+    for name in ("method", "strategy", "sprint60"):
         p = NOTES / "_site" / f"{name}.md"
         pages[name] = selftest(callouts(stars(md_block(p.read_text(encoding="utf-8"))))) if p.exists() else ""
     data = {

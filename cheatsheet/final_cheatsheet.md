@@ -1,6 +1,7 @@
 <div class="idx"><b>ACCT3030 FINAL CHEAT SHEET</b> (IFRS · 8 Dec 2026)<br>
-<b>Side 1:</b> [1] Cash/AR · [2] Inv · [3] PPE · [4] Intangibles · [5A]<br>
-<b>Side 2:</b> [5B–D] Liab · [6] Equity · [7] Ratios &amp; PV/Traps</div>
+<b>Side 1:</b> [0] Dr/Cr · [1] Cash/AR · [2] Inv · [3] PPE · [4] Intangibles<br>
+<b>Side 2:</b> [5] Liab · [6] Equity · [7] Ratios, Cases, Traps &amp; PV Table<br>
+<b>[0] Dr/Cr Survival:</b> <code>Dr↑</code> Assets, Exp, Div, Treasury Sh · <code>Cr↑</code> Liab, Equity, Rev, Contra-Assets (AFDA, Acc.Dep). <b>Every JE: Total Dr = Total Cr!</b></div>
 
 # 1. Cash & Receivables (Ch 6) {cash}
 
@@ -29,13 +30,13 @@
 - `Cash Realizable Value = Gross AR − AFDA` (contra-asset, Cr.).
 - **Slide 22 SFP Order (IFRS)**: Prepaid → Inventory → AR less AFDA (= Net AR) → Cash.
 - **JE**: Est. `Dr Bad Debt Exp / Cr AFDA`. Write-off `Dr AFDA / Cr AR` (⚠ Net AR & NI unchanged). Recovery: (1) `Dr AR / Cr AFDA`, (2) `Dr Cash / Cr AR` (⚠ Assets & NI unchanged; Net AR↓).
-- **Aging Schedule** = **Req. End AFDA**: `Bad Debt Exp = Req. End AFDA − Unadj. Cr.` (or `+ Unadj. Dr.`). (%-of-sales ignores unadj. bal).
+- **Aging Schedule** = **Req. End AFDA**: `Bad Debt Exp = Req. End AFDA − Unadj. Cr.` (or `+ Unadj. Dr.`). *Plug-in*: Req 10k, Unadj Cr 2k → `Dr BDE 8k / Cr AFDA 8k` (if Unadj **Dr** 2k → `12k`). (%-of-sales ignores unadj. bal).
 
 ## [1E] Notes Receivable & Effective-Interest
 - **Short-term**: Face less allowance. **Long-term**: PV at **Market rate (`i`)**.
 - `PV = Face×PVIF(n,i) + Int×PVIFA(n,i)` (Zero-int: `Face×PVIF`).
 - `Stated = Market` → Par; `<` → Discount; `>` → Premium.
-- `Cash Rec = Face×Stated`; `Int Rev = Beg. CA×Market`; `Amort = |Int Rev − Cash Rec|`.
+- `Cash Rec = Face×Stated`; `Int Rev = Beg. CA×Market`; `Amort = |Int Rev − Cash Rec|`. *Plug-in* ($100k, 6% stated, 8% mkt, 3yr): `PV = 100k×.7938 + 6k×2.5771 = 94,843`; `Y1 Int Rev = 94,843×8% = 7,587`; `Cash = 6,000`; `Amort = 1,587`; `End CA = 96,430`.
 - Discount: CA↑, Int Rev↑, Amort↑. Premium: CA↓, Int Rev↓, Amort↑.
 - **Net Method (IFRS)**: Issue `Dr NR(PV) / Cr Cash`. Disc `Dr Cash, NR / Cr Int Rev`. Prem `Dr Cash / Cr NR, Int Rev` (Gross uses Disc/Prem on NR; same CA).
 - **Property Exchange**: No/unreasonable rate or face ≠ cash price → NR at **FV of property**; `Gain/Loss = FV − BV`.
@@ -83,7 +84,7 @@
 - `Fire Loss = Est. EI − Undamaged (at cost) − Salvage − Goods in Transit (FOB Ship)`.
 
 ## [2F] Retail Inventory Method (RIM) & Ratios
-- **Conventional (LCNRV)**: Ratio **AFTER Net Markups, BEFORE Net Markdowns** → lower ratio & EI.
+- **Conventional (LCNRV)**: Ratio **AFTER Net Markups, BEFORE Net Markdowns** → lower ratio & EI. *Plug-in*: `Ratio = GAS Cost ÷ (GAS Retail + Net Markups)`; `End Retail = GAS Retail + Net Markups − Net Markdowns − Net Sales − Normal Short − Emp Disc`; `End Cost = End Retail × Ratio`.
 - **Cost Method**: Ratio **AFTER both Net Markups & Net Markdowns** → higher ratio & EI.
 
 | Special Item | Cost | Retail | Timing | Ratio |
@@ -138,7 +139,7 @@ Dr Cash               Temp. Inv. Income
 ## [3E] IAS 36 Impairment & Reversal
 - `Recoverable = max(FVLCD, VIU)`. If `CA > Recoverable`: `Dr Loss on Impairment / Cr Acc. Dep`.
 - **Held for Sale (IFRS 5)**: Lower of CA or FVLCD; **NO depreciation**!
-- **Reversal (NEVER Goodwill)**: `Dr Acc. Dep / Cr Recovery of Impairment Loss`. **Ceiling**: new CA **≤ historical depreciated CA** without impairment!
+- **Reversal (NEVER Goodwill)**: `Dr Acc. Dep / Cr Recovery of Impairment Loss`. **Ceiling**: new CA **≤ historical depreciated CA** without impairment! *Plug-in*: $100k/5yr SL → Y2 CA 60k → imp to 45k → Y3 dep 15k → CA 30k; Y3 Recov 50k → Ceiling = unimpaired Y3 CA **40k** → max reversal = `40k − 30k = 10k`.
 - **CGU Loss**: Goodwill first → pro-rata to others (not below max of FVLCD, VIU, 0).
 
 ## [3F] IAS 16 Revaluation & Disposal
