@@ -4,7 +4,7 @@
 html, body { margin: 0; padding: 0; }
 body {
   font-family: "Arial Narrow", "Segoe UI", "Microsoft JhengHei", sans-serif;
-  font-size: 7.5pt; line-height: 1.13; color: #111;
+  font-size: 7.4pt; line-height: 1.13; color: #111;
   -webkit-print-color-adjust: exact; print-color-adjust: exact;
 }
 .sheet { column-count: 4; column-gap: 1.8mm; column-rule: 0.3pt solid #bbb; column-fill: auto; }
@@ -32,7 +32,7 @@ strong { font-weight: 700; }
 .warn { color: #b42318; }
 </style></head><body><div class="sheet"><div class="idx"><b>ACCT3030 FINAL CHEAT SHEET</b> (IFRS · 8 Dec 2026)<br>
 <b>Side 1:</b> [0] Dr/Cr · [1] Cash/AR · [2] Inv · [3] PPE · [4] Intangibles<br>
-<b>Side 2:</b> [5] Liab · [6] Equity · [7] Ratios, Cases, Traps &amp; PV Table<br>
+<b>Side 2:</b> [5] Liab · [6] Equity · [7] Ratios, Traps, PV &amp; Short Forms<br>
 <b>[0] Dr/Cr Survival:</b> <code>Dr↑</code> Assets, Exp, Div, Treasury Sh · <code>Cr↑</code> Liab, Equity, Rev, Contra-Assets (AFDA, Acc.Dep). <b>Every JE: Total Dr = Total Cr!</b></div>
 <div class="topic" style="background:#2563eb">1. Cash & Receivables (Ch 6)</div>
 <h2 style="color:#2563eb"><span class="code" style="background:#2563eb">1A</span>Cash &amp; Classification</h2>
@@ -682,60 +682,298 @@ Dr Cash               Temp. Inv. Income
 </li>
 </ul>
 <h2 style="color:#0891b2"><span class="code" style="background:#0891b2">7E</span>Quick PVIF / PVIFA Reference</h2>
+<p><strong>PVIF</strong> <code>1÷(1+i)^n</code> <em>(Single sum)</em>:</p>
 <table>
 <thead>
 <tr>
 <th style="text-align: center;">n</th>
-<th style="text-align: left;">5% PVIF/A</th>
-<th style="text-align: left;">6% PVIF/A</th>
-<th style="text-align: left;">8% PVIF/A</th>
-<th style="text-align: left;">10% PVIF/A</th>
-<th style="text-align: left;">12% PVIF/A</th>
+<th style="text-align: center;">5%</th>
+<th style="text-align: center;">6%</th>
+<th style="text-align: center;">8%</th>
+<th style="text-align: center;">10%</th>
+<th style="text-align: center;">12%</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td style="text-align: center;">1</td>
-<td style="text-align: left;">.9524/.9524</td>
-<td style="text-align: left;">.9434/.9434</td>
-<td style="text-align: left;">.9259/.9259</td>
-<td style="text-align: left;">.9091/.9091</td>
-<td style="text-align: left;">.8929/.8929</td>
+<td style="text-align: center;">.9524</td>
+<td style="text-align: center;">.9434</td>
+<td style="text-align: center;">.9259</td>
+<td style="text-align: center;">.9091</td>
+<td style="text-align: center;">.8929</td>
 </tr>
 <tr>
 <td style="text-align: center;">2</td>
-<td style="text-align: left;">.9070/1.8594</td>
-<td style="text-align: left;">.8900/1.8334</td>
-<td style="text-align: left;">.8573/1.7833</td>
-<td style="text-align: left;">.8264/1.7355</td>
-<td style="text-align: left;">.7972/1.6901</td>
+<td style="text-align: center;">.9070</td>
+<td style="text-align: center;">.8900</td>
+<td style="text-align: center;">.8573</td>
+<td style="text-align: center;">.8264</td>
+<td style="text-align: center;">.7972</td>
 </tr>
 <tr>
 <td style="text-align: center;">3</td>
-<td style="text-align: left;">.8638/2.7232</td>
-<td style="text-align: left;">.8396/2.6730</td>
-<td style="text-align: left;">.7938/2.5771</td>
-<td style="text-align: left;">.7513/2.4869</td>
-<td style="text-align: left;">.7118/2.4018</td>
+<td style="text-align: center;">.8638</td>
+<td style="text-align: center;">.8396</td>
+<td style="text-align: center;">.7938</td>
+<td style="text-align: center;">.7513</td>
+<td style="text-align: center;">.7118</td>
 </tr>
 <tr>
 <td style="text-align: center;">4</td>
-<td style="text-align: left;">.8227/3.5460</td>
-<td style="text-align: left;">.7921/3.4651</td>
-<td style="text-align: left;">.7350/3.3121</td>
-<td style="text-align: left;">.6830/3.1699</td>
-<td style="text-align: left;">.6355/3.0373</td>
+<td style="text-align: center;">.8227</td>
+<td style="text-align: center;">.7921</td>
+<td style="text-align: center;">.7350</td>
+<td style="text-align: center;">.6830</td>
+<td style="text-align: center;">.6355</td>
 </tr>
 <tr>
 <td style="text-align: center;">5</td>
-<td style="text-align: left;">.7835/4.3295</td>
-<td style="text-align: left;">.7473/4.2124</td>
-<td style="text-align: left;">.6806/3.9927</td>
-<td style="text-align: left;">.6209/3.7908</td>
-<td style="text-align: left;">.5674/3.6048</td>
+<td style="text-align: center;">.7835</td>
+<td style="text-align: center;">.7473</td>
+<td style="text-align: center;">.6806</td>
+<td style="text-align: center;">.6209</td>
+<td style="text-align: center;">.5674</td>
 </tr>
 </tbody>
 </table>
-<ul>
-<li><code>PVIF = 1÷(1+i)^n</code> · <code>PVIFA = [1−PVIF]÷i</code> · Semiannual: <code>i÷2, n×2</code>.</li>
-</ul></div></body></html>
+<p><strong>PVIFA</strong> <code>[1−PVIF]÷i</code> <em>(Ordinary annuity; semi: <code>i÷2, n×2</code>)</em>:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">n</th>
+<th style="text-align: center;">5%</th>
+<th style="text-align: center;">6%</th>
+<th style="text-align: center;">8%</th>
+<th style="text-align: center;">10%</th>
+<th style="text-align: center;">12%</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">.9524</td>
+<td style="text-align: center;">.9434</td>
+<td style="text-align: center;">.9259</td>
+<td style="text-align: center;">.9091</td>
+<td style="text-align: center;">.8929</td>
+</tr>
+<tr>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">1.8594</td>
+<td style="text-align: center;">1.8334</td>
+<td style="text-align: center;">1.7833</td>
+<td style="text-align: center;">1.7355</td>
+<td style="text-align: center;">1.6901</td>
+</tr>
+<tr>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">2.7232</td>
+<td style="text-align: center;">2.6730</td>
+<td style="text-align: center;">2.5771</td>
+<td style="text-align: center;">2.4869</td>
+<td style="text-align: center;">2.4018</td>
+</tr>
+<tr>
+<td style="text-align: center;">4</td>
+<td style="text-align: center;">3.5460</td>
+<td style="text-align: center;">3.4651</td>
+<td style="text-align: center;">3.3121</td>
+<td style="text-align: center;">3.1699</td>
+<td style="text-align: center;">3.0373</td>
+</tr>
+<tr>
+<td style="text-align: center;">5</td>
+<td style="text-align: center;">4.3295</td>
+<td style="text-align: center;">4.2124</td>
+<td style="text-align: center;">3.9927</td>
+<td style="text-align: center;">3.7908</td>
+<td style="text-align: center;">3.6048</td>
+</tr>
+</tbody>
+</table>
+<h2 style="color:#0891b2"><span class="code" style="background:#0891b2">7F</span>Accounting Terms &amp; Short Forms Decoder</h2>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Short</th>
+<th style="text-align: left;">Full Term (中文)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>AFDA</strong></td>
+<td style="text-align: left;">Allowance for Doubtful Accts (呆壞帳備抵)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>AOCI</strong></td>
+<td style="text-align: left;">Accum. Other Comp. Income (累計其他全面收益)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>AP/AR</strong></td>
+<td style="text-align: left;">Accts Payable / Receivable (應付/應收帳款)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>ARO</strong></td>
+<td style="text-align: left;">Asset Retirement Obligation (資產復原義務)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>BDE</strong></td>
+<td style="text-align: left;">Bad Debt Expense (壞帳費用)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>BI/EI</strong></td>
+<td style="text-align: left;">Beg. / Ending Inventory (期初/期末存貨)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>BV/CA</strong></td>
+<td style="text-align: left;">Book Value / Carrying Amt (帳面值)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>BVPS</strong></td>
+<td style="text-align: left;">Book Value Per Share (每股帳面值)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>CGU</strong></td>
+<td style="text-align: left;">Cash-Generating Unit (現金產出單元)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>CL/NCL</strong></td>
+<td style="text-align: left;">Current / Non-Current Liab (流動/非流動負債)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>COGS</strong></td>
+<td style="text-align: left;">Cost of Goods Sold (銷貨成本)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>CR/QR</strong></td>
+<td style="text-align: left;">Current / Quick Ratio (流動/速動比率)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>CRV</strong></td>
+<td style="text-align: left;">Cash Realizable Value <code>AR−AFDA</code> (可變現淨值)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>D/A, D/E</strong></td>
+<td style="text-align: left;">Debt-to-Assets / Equity (負債資產/權益比)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>DDB/SL</strong></td>
+<td style="text-align: left;">Double-Declining / Straight-Line (折舊法)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>DM/DL/OH</strong></td>
+<td style="text-align: left;">Direct Mat./Labor/Overhead (製造成本)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>DSO</strong></td>
+<td style="text-align: left;">Days Sales Outstanding (收款天數)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>DTL</strong></td>
+<td style="text-align: left;">Deferred Tax Liability (遞延稅項負債)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>EBIT</strong></td>
+<td style="text-align: left;">Earnings Before Int &amp; Tax (息稅前盈利)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>ECL</strong></td>
+<td style="text-align: left;">Expected Credit Loss (預期信貸損失)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>FCF/OCF</strong></td>
+<td style="text-align: left;">Free / Operating Cash Flow (自由/經營現金流)</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Short</th>
+<th style="text-align: left;">Full Term (中文)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>FVLCD</strong></td>
+<td style="text-align: left;">FV Less Costs of Disposal (公允值減處置費)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>GAS</strong></td>
+<td style="text-align: left;">Goods Available for Sale (可供銷售商品)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>GW</strong></td>
+<td style="text-align: left;">Goodwill (商譽)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>LCNRV</strong></td>
+<td style="text-align: left;">Lower of Cost or NRV (成本與NRV孰低)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>NCI</strong></td>
+<td style="text-align: left;">Non-Controlling Interest (非控股權益)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>NI/P&amp;L</strong></td>
+<td style="text-align: left;">Net Income / Profit or Loss (淨利潤/損益)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>NR/NRV</strong></td>
+<td style="text-align: left;">Notes Rec. / Net Realizable Val (應收票據/可變現淨值)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>NSF</strong></td>
+<td style="text-align: left;">Non-Sufficient Funds (存款不足退票)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>OCI</strong></td>
+<td style="text-align: left;">Other Comp. Income (其他全面收益)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>PPE</strong></td>
+<td style="text-align: left;">Property, Plant &amp; Equip (物業廠房設備)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>PV/PVIF</strong></td>
+<td style="text-align: left;">Present Value / Interest Factor (現值/係數)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>RE/SP</strong></td>
+<td style="text-align: left;">Retained Earnings / Share Prem (留存收益/股本溢價)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>RIM</strong></td>
+<td style="text-align: left;">Retail Inventory Method (零售存貨法)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>ROA/ROE</strong></td>
+<td style="text-align: left;">Return on Assets / Equity (資產/權益回報率)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>RV</strong></td>
+<td style="text-align: left;">Residual (Salvage) Value (殘值)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>SFP</strong></td>
+<td style="text-align: left;">Statement of Fin. Position (財務狀況表 B/S)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>TIE</strong></td>
+<td style="text-align: left;">Times Interest Earned (利息保障倍數)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>VIU</strong></td>
+<td style="text-align: left;">Value in Use (使用價值 — 未來CF現值)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>WAAE</strong></td>
+<td style="text-align: left;">Wtd-Avg Accum. Expenditures (加權累計支出)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>WC</strong></td>
+<td style="text-align: left;">Working Capital <code>CA−CL</code> (營運資金)</td>
+</tr>
+</tbody>
+</table></div></body></html>

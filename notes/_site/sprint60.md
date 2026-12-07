@@ -22,7 +22,24 @@
 >    - **`Dr ↑`（借方增加）**：Assets（資產）、Expenses（費用）、Dividends（股息）、Treasury Shares（庫存股）
 >    - **`Cr ↑`（貸方增加）**：Liabilities（負債）、Equity（權益）、Revenue（收入）、Contra-Assets（備抵科目如 `AFDA`、`Accum. Dep`）
 >    - **每一條 Journal Entry 必須 `Total Dr = Total Cr`！**
-> 3. **雙面地圖位置**：Side 1 係 `[0]`–`[5B]`（資產 + 負債上半）；Side 2 係 `[5C]`–`[7E]`（負債下半 + 權益 + 全部 17 條 Ratios + 個案 + 陷阱 + PV 表）。**用 2 分鐘掃一次每個色塊喺邊！**
+> 3. **雙面地圖位置**：Side 1 係 `[0]`–`[5B]`（資產 + 負債上半）；Side 2 係 `[5C]`–`[7F]`（負債下半 + 權益 + Ratios + 個案 + 陷阱 + PV 表 + **常見縮寫對照表 `[7F]`**）。**唔認得任何英文縮寫（例如 `AFDA`、`FVLCD`、`VIU`、`WAAE`、`ARO`、`DTL`、`AOCI`、`TIE`）即刻望 Side 2 最右欄 `[7F]`！**
+
+#### 常用會計縮寫速查（亦已印喺 Cheat Sheet `[7F]`）
+| 縮寫 | 英文全寫 | 中文意思 | 縮寫 | 英文全寫 | 中文意思 |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **AFDA** | Allowance for Doubtful Accounts | 呆壞帳備抵 | **FVLCD** | FV Less Costs of Disposal | 公允值減處置費 |
+| **AOCI** | Accumulated OCI | 累計其他全面收益 | **GAS** | Goods Available for Sale | 可供銷售商品 |
+| **ARO** | Asset Retirement Obligation | 資產棄置/復原義務 | **LCNRV** | Lower of Cost or NRV | 成本與可變現淨值孰低 |
+| **BDE** | Bad Debt Expense | 壞帳費用 | **NRV** | Net Realizable Value | 可變現淨值 |
+| **BI / EI** | Beginning / Ending Inventory | 期初 / 期末存貨 | **NSF** | Non-Sufficient Funds | 存款不足退票 |
+| **BV / CA** | Book Value / Carrying Amount | 帳面值 | **OCF / FCF** | Operating / Free Cash Flow | 經營 / 自由現金流 |
+| **BVPS** | Book Value Per Share | 每股帳面值 | **RE / SP** | Retained Earnings / Share Premium | 留存收益 / 股份溢價 |
+| **CGU** | Cash-Generating Unit | 現金產出單元 | **RV** | Residual Value | 殘值 |
+| **CL / NCL** | Current / Non-Current Liab. | 流動 / 非流動負債 | **SFP** | Statement of Financial Position | 財務狀況表 (B/S) |
+| **COGS** | Cost of Goods Sold | 銷貨成本 | **TIE** | Times Interest Earned | 利息保障倍數 |
+| **CRV** | Cash Realizable Value (`AR−AFDA`) | 現金可變現淨值 | **VIU** | Value in Use | 使用價值 (未來現金流現值) |
+| **DTL** | Deferred Tax Liability | 遞延稅項負債 | **WAAE** | Weighted-Avg Accum. Expenditures | 加權平均累計支出 |
+| **ECL** | Expected Credit Loss | 預期信貸損失 | **WC** | Working Capital (`CA − CL`) | 營運資金 |
 
 ### Block 2（08–17 分鐘）：Topic 1 Cash & Receivables `[1A]`–`[1F]`
 呢課必考 **4 條套路**（全部有公式喺 `[1A]`–`[1F]`）：

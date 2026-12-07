@@ -1,6 +1,6 @@
 <div class="idx"><b>ACCT3030 FINAL CHEAT SHEET</b> (IFRS · 8 Dec 2026)<br>
 <b>Side 1:</b> [0] Dr/Cr · [1] Cash/AR · [2] Inv · [3] PPE · [4] Intangibles<br>
-<b>Side 2:</b> [5] Liab · [6] Equity · [7] Ratios, Cases, Traps &amp; PV Table<br>
+<b>Side 2:</b> [5] Liab · [6] Equity · [7] Ratios, Traps, PV &amp; Short Forms<br>
 <b>[0] Dr/Cr Survival:</b> <code>Dr↑</code> Assets, Exp, Div, Treasury Sh · <code>Cr↑</code> Liab, Equity, Rev, Contra-Assets (AFDA, Acc.Dep). <b>Every JE: Total Dr = Total Cr!</b></div>
 
 # 1. Cash & Receivables (Ch 6) {cash}
@@ -310,12 +310,68 @@ Dr Cash               Temp. Inv. Income
   - **Refinancing (IAS 1)**: Right to defer ≥12m must exist **AT SFP date**.
 
 ## [7E] Quick PVIF / PVIFA Reference
-| n | 5% PVIF/A | 6% PVIF/A | 8% PVIF/A | 10% PVIF/A | 12% PVIF/A |
-| :-: | :--- | :--- | :--- | :--- | :--- |
-| 1 | .9524/.9524 | .9434/.9434 | .9259/.9259 | .9091/.9091 | .8929/.8929 |
-| 2 | .9070/1.8594 | .8900/1.8334 | .8573/1.7833 | .8264/1.7355 | .7972/1.6901 |
-| 3 | .8638/2.7232 | .8396/2.6730 | .7938/2.5771 | .7513/2.4869 | .7118/2.4018 |
-| 4 | .8227/3.5460 | .7921/3.4651 | .7350/3.3121 | .6830/3.1699 | .6355/3.0373 |
-| 5 | .7835/4.3295 | .7473/4.2124 | .6806/3.9927 | .6209/3.7908 | .5674/3.6048 |
+**PVIF** `1÷(1+i)^n` *(Single sum)*:
+| n | 5% | 6% | 8% | 10% | 12% |
+| :-: | :-: | :-: | :-: | :-: | :-: |
+| 1 | .9524 | .9434 | .9259 | .9091 | .8929 |
+| 2 | .9070 | .8900 | .8573 | .8264 | .7972 |
+| 3 | .8638 | .8396 | .7938 | .7513 | .7118 |
+| 4 | .8227 | .7921 | .7350 | .6830 | .6355 |
+| 5 | .7835 | .7473 | .6806 | .6209 | .5674 |
 
-- `PVIF = 1÷(1+i)^n` · `PVIFA = [1−PVIF]÷i` · Semiannual: `i÷2, n×2`.
+**PVIFA** `[1−PVIF]÷i` *(Ordinary annuity; semi: `i÷2, n×2`)*:
+| n | 5% | 6% | 8% | 10% | 12% |
+| :-: | :-: | :-: | :-: | :-: | :-: |
+| 1 | .9524 | .9434 | .9259 | .9091 | .8929 |
+| 2 | 1.8594 | 1.8334 | 1.7833 | 1.7355 | 1.6901 |
+| 3 | 2.7232 | 2.6730 | 2.5771 | 2.4869 | 2.4018 |
+| 4 | 3.5460 | 3.4651 | 3.3121 | 3.1699 | 3.0373 |
+| 5 | 4.3295 | 4.2124 | 3.9927 | 3.7908 | 3.6048 |
+
+## [7F] Accounting Terms & Short Forms Decoder
+| Short | Full Term (中文) |
+| :--- | :--- |
+| **AFDA** | Allowance for Doubtful Accts (呆壞帳備抵) |
+| **AOCI** | Accum. Other Comp. Income (累計其他全面收益) |
+| **AP/AR** | Accts Payable / Receivable (應付/應收帳款) |
+| **ARO** | Asset Retirement Obligation (資產復原義務) |
+| **BDE** | Bad Debt Expense (壞帳費用) |
+| **BI/EI** | Beg. / Ending Inventory (期初/期末存貨) |
+| **BV/CA** | Book Value / Carrying Amt (帳面值) |
+| **BVPS** | Book Value Per Share (每股帳面值) |
+| **CGU** | Cash-Generating Unit (現金產出單元) |
+| **CL/NCL** | Current / Non-Current Liab (流動/非流動負債) |
+| **COGS** | Cost of Goods Sold (銷貨成本) |
+| **CR/QR** | Current / Quick Ratio (流動/速動比率) |
+| **CRV** | Cash Realizable Value `AR−AFDA` (可變現淨值) |
+| **D/A, D/E** | Debt-to-Assets / Equity (負債資產/權益比) |
+| **DDB/SL** | Double-Declining / Straight-Line (折舊法) |
+| **DM/DL/OH** | Direct Mat./Labor/Overhead (製造成本) |
+| **DSO** | Days Sales Outstanding (收款天數) |
+| **DTL** | Deferred Tax Liability (遞延稅項負債) |
+| **EBIT** | Earnings Before Int & Tax (息稅前盈利) |
+| **ECL** | Expected Credit Loss (預期信貸損失) |
+| **FCF/OCF** | Free / Operating Cash Flow (自由/經營現金流) |
+
+| Short | Full Term (中文) |
+| :--- | :--- |
+| **FVLCD** | FV Less Costs of Disposal (公允值減處置費) |
+| **GAS** | Goods Available for Sale (可供銷售商品) |
+| **GW** | Goodwill (商譽) |
+| **LCNRV** | Lower of Cost or NRV (成本與NRV孰低) |
+| **NCI** | Non-Controlling Interest (非控股權益) |
+| **NI/P&L** | Net Income / Profit or Loss (淨利潤/損益) |
+| **NR/NRV** | Notes Rec. / Net Realizable Val (應收票據/可變現淨值) |
+| **NSF** | Non-Sufficient Funds (存款不足退票) |
+| **OCI** | Other Comp. Income (其他全面收益) |
+| **PPE** | Property, Plant & Equip (物業廠房設備) |
+| **PV/PVIF** | Present Value / Interest Factor (現值/係數) |
+| **RE/SP** | Retained Earnings / Share Prem (留存收益/股本溢價) |
+| **RIM** | Retail Inventory Method (零售存貨法) |
+| **ROA/ROE** | Return on Assets / Equity (資產/權益回報率) |
+| **RV** | Residual (Salvage) Value (殘值) |
+| **SFP** | Statement of Fin. Position (財務狀況表 B/S) |
+| **TIE** | Times Interest Earned (利息保障倍數) |
+| **VIU** | Value in Use (使用價值 — 未來CF現值) |
+| **WAAE** | Wtd-Avg Accum. Expenditures (加權累計支出) |
+| **WC** | Working Capital `CA−CL` (營運資金) |
