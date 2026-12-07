@@ -872,13 +872,14 @@
   }
   function sprint() {
     const BLOCKS = [
-      { id: 'b1', time: '00–08 分', label: 'Block 1：[0] Dr/Cr 鐵律 + 熟習雙面 Cheat Sheet 地圖' },
-      { id: 'b2', time: '08–17 分', label: 'Block 2：[1A–1F] Cash 陷阱、Aging、Notes PV、Factoring' },
-      { id: 'b3', time: '17–26 分', label: 'Block 3：[2A–2F] LCNRV、Error B、Gross Profit、Retail Method' },
-      { id: 'b4', time: '26–36 分', label: 'Block 4：[3A–4D] IAS 23、Exchanges、IAS 36 撥回上限、IAS 38 6條件 & Goodwill' },
-      { id: 'b5', time: '36–46 分', label: 'Block 5：[5A–6C] IAS 37 個案、Warranties、ARO、Treasury Shares、Dividends' },
-      { id: 'b6', time: '46–54 分', label: 'Block 6：[7A–7E] 17 Ratios、±X 矩陣、Week 12 三大個案 & RAC 寫法' },
-      { id: 'b7', time: '54–60 分', label: 'Block 7：拎住 Cheat Sheet 做 12 題高頻速測（目標 ≥ 9/12）' },
+      { id: 'b1', time: '00–08 分', label: 'Block 1：[0] Dr/Cr 鐵律 + 熟習雙面 Cheat Sheet 地圖 & [7F] 縮寫表' },
+      { id: 'b2', time: '08–15 分', label: 'Block 2：[1A–1F] Cash 陷阱、Aging、Notes PV、Factoring' },
+      { id: 'b3', time: '15–22 分', label: 'Block 3：[2A–2F] LCNRV、Error B、Gross Profit、Retail Method' },
+      { id: 'b4', time: '22–30 分', label: 'Block 4：[3A–4D] IAS 23、Exchanges、IAS 36 撥回上限、IAS 38 6條件 & Goodwill' },
+      { id: 'b5', time: '30–36 分', label: 'Block 5：[5A–6C] IAS 37 個案、Warranties、ARO、Treasury Shares、Dividends' },
+      { id: 'b6', time: '36–40 分', label: 'Block 6：[7A–7E] 17 Ratios、±X 矩陣、Week 12 三大個案 & 6 條迷你例題' },
+      { id: 'b7', time: '40–50 分', label: 'Block 7：喺本頁直接做 12 題 Cheat Sheet 速測（目標 ≥ 9/12）' },
+      { id: 'b8', time: '50–60 分', label: 'Block 8：喺本頁直接逐步揭開 3 條 Section B 實戰題' },
     ];
     const done = store.get('sprint60', {});
     let leftSec = 60 * 60;
@@ -886,32 +887,52 @@
     app.innerHTML = `<div class="panel" style="border-left:4px solid var(--brand)">
         <div class="row">
           <div>
-            <div class="small muted">⚡ 60-MINUTE ZERO-TO-60%+ SPRINT</div>
+            <div class="small muted">⚡ 60-MINUTE ALL-IN-ONE ZERO-TO-60%+ COMMAND CENTER（一頁搞掂，唔使轉頁）</div>
             <div class="timer" id="stimer" style="font-size:2rem">60:00</div>
           </div>
           <span class="spacer"></span>
           <button class="btn primary" id="stoggle">▶ 開始計時</button>
           <button class="btn" id="sreset">↺ 重設</button>
-          <a class="btn" href="cheatsheet.pdf" target="_blank">📄 開雙面 Cheat Sheet PDF</a>
-          <a class="btn primary" href="#/quiz/sprint">⚡ 做 12 題速測 →</a>
+          <button class="btn" id="csToggle">📄 喺本頁開/閂 Cheat Sheet</button>
+          <a class="btn" href="cheatsheet.pdf" target="_blank">🖨️ 開 PDF 列印</a>
+        </div>
+        <div id="csBox" style="display:none;margin-top:10px">
+          <div class="small muted" style="margin-bottom:6px">列印設定：A4、100% 實際大小、雙面（長邊翻）。手機可直接撳上面「開 PDF 列印」。</div>
+          <iframe class="pdf" src="cheatsheet.pdf" title="Cheat sheet PDF" style="height:68vh"></iframe>
         </div>
         <div style="margin-top:10px">${BLOCKS.map(b => `<label class="row" style="padding:4px 0;border-top:1px solid var(--line);cursor:pointer">
           <input type="checkbox" data-sb="${b.id}" ${done[b.id] ? 'checked' : ''}>
           <span class="tag">${b.time}</span>
           <span class="small ${done[b.id] ? 'muted' : ''}" style="${done[b.id] ? 'text-decoration:line-through' : ''}">${esc(b.label)}</span>
         </label>`).join('')}</div>
+        <div class="row" style="margin-top:8px">
+          <button class="btn small" onclick="document.getElementById('sp-guide').scrollIntoView({behavior:'smooth'})">📘 1. 速讀攻略＋6例題</button>
+          <button class="btn small" onclick="document.getElementById('sp-mcq').scrollIntoView({behavior:'smooth'})">⚡ 2. 12題速測</button>
+          <button class="btn small" onclick="document.getElementById('sp-short').scrollIntoView({behavior:'smooth'})">✍️ 3. Section B 實戰</button>
+        </div>
       </div>
-      <article class="panel note">${D.pages.sprint60 || '<p>（未有內容）</p>'}</article>
-      <div class="panel row"><b>完成 60 分鐘特訓？即刻配 Cheat Sheet 驗收！</b><span class="spacer"></span><a class="btn primary" href="#/quiz/sprint">⚡ 開始 12 題 Cheat Sheet 速測 →</a><a class="btn" href="#/mock">📝 完整模擬考</a></div>`;
+      <article class="panel note" id="sp-guide">${D.pages.sprint60 || '<p>（未有內容）</p>'}</article>
+      <section class="panel" id="sp-mcq">
+        <div class="row"><h2 style="margin:0">⚡ 12 題 Cheat Sheet 實戰速測（本頁即做）</h2><span class="spacer"></span><span class="tag" id="spScore">0 / 12</span><button class="btn small" id="spNewMcq">🔄 換一組新 12 題</button></div>
+        <p class="small muted">打開你張雙面 A4 Cheat Sheet，每題 60 秒內查表揀答案；答完即時睇繁中解釋。目標 ≥ 9/12（75%）！</p>
+        <div id="spMcqList"></div>
+      </section>
+      <section class="panel" id="sp-short">
+        <div class="row"><h2 style="margin:0">✍️ Section B 實戰逐步揭開（本頁即做）</h2><span class="spacer"></span><button class="btn small" id="spNewShort">🔄 換一組新題</button></div>
+        <p class="small muted">涵蓋 1 條資產計數題 + 1 條 IAS 37/38 個案 + 1 條 Equity/Ratios 分析。每條先喺腦諗第一步，再撳「下一步 ▶」揭開 model answer 同 marking points。</p>
+        <div id="spShortList"></div>
+      </section>`;
+
+    // Timer & checklist
     const renderT = () => {
       const el = $('#stimer');
-      if (el) { el.textContent = fmtClock(leftSec); el.classList.toggle('low', leftSec < 360); }
+      if (el) { el.textContent = fmtClock(leftSec); el.classList.toggle('low', leftSec < 600); }
     };
     timers.push(setInterval(() => {
       if (!running) return;
       leftSec = Math.max(0, leftSec - 1);
       renderT();
-      if (leftSec === 0) { running = false; toast('⏰ 60 分鐘到！即刻做 12 題速測驗收！'); }
+      if (leftSec === 0) { running = false; toast('⏰ 60 分鐘完成！你已經準備好保 60%+！'); }
     }, 1000));
     $('#stoggle').addEventListener('click', () => {
       running = !running;
@@ -923,6 +944,10 @@
       $('#stoggle').textContent = '▶ 開始計時';
       renderT();
     });
+    $('#csToggle').addEventListener('click', () => {
+      const box = $('#csBox');
+      box.style.display = box.style.display === 'none' ? 'block' : 'none';
+    });
     $$('[data-sb]').forEach(cb => cb.addEventListener('change', () => {
       const d = store.get('sprint60', {});
       d[cb.dataset.sb] = cb.checked;
@@ -930,6 +955,76 @@
       const span = cb.parentElement.querySelectorAll('span')[1];
       if (span) { span.classList.toggle('muted', cb.checked); span.style.textDecoration = cb.checked ? 'line-through' : ''; }
     }));
+
+    // Inline 12-question Speed Drill
+    function renderInlineMcq() {
+      const list = pickStratified(12, { cash: 2, inv: 2, ppe: 2, intangibles: 2, liab: 2, equity: 1, ratios: 1 });
+      const picked = new Array(list.length).fill(null);
+      const updateScore = () => {
+        const doneN = picked.filter(x => x != null).length;
+        const okN = list.filter((q, idx) => picked[idx] === q.answer).length;
+        $('#spScore').textContent = `答啱 ${okN} / ${doneN}（共 ${list.length} 題）`;
+      };
+      const host = $('#spMcqList');
+      host.innerHTML = list.map((q, idx) => `<div class="panel" data-sq="${idx}" style="margin:10px 0;background:var(--bg)">
+        <div class="q-head"><b>Q${idx + 1}</b> ${topicTag(q.topic)} <span class="tag">${['', '易', '中', '難'][q.difficulty] || ''}</span><span class="spacer"></span><span class="small muted">${esc(q.source)}</span></div>
+        <div class="q-stem rich">${q.stem}</div>
+        <div class="opts">${q.options.map((o, k) => `<button class="opt" data-sq="${idx}" data-k="${k}"><span class="letter">${LETTERS[k]}</span><span class="rich">${o}</span></button>`).join('')}</div>
+        <div class="sp-exp" id="spExp${idx}" style="display:none;margin-top:8px"></div>
+      </div>`).join('');
+      $$('#spMcqList .opt').forEach(btn => btn.addEventListener('click', () => {
+        const idx = +btn.dataset.sq;
+        if (picked[idx] != null) return;
+        const k = +btn.dataset.k;
+        const q = list[idx];
+        picked[idx] = k;
+        const ok = k === q.answer;
+        recordAnswer(q.id, ok);
+        $$(`#spMcqList .opt[data-sq="${idx}"]`).forEach((b, j) => {
+          b.disabled = true;
+          if (j === q.answer) b.classList.add('ok');
+          else if (j === k) b.classList.add('no');
+        });
+        const exp = $(`#spExp${idx}`);
+        exp.style.display = 'block';
+        exp.innerHTML = `<div class="explain"><span class="verdict ${ok ? 'ok' : 'no'}">${ok ? '✔ 答啱' : `✘ 答案係 ${LETTERS[q.answer]}`}</span><div class="rich" style="margin-top:4px">${q.explanation}</div></div>`;
+        updateScore();
+      }));
+      updateScore();
+    }
+    $('#spNewMcq').addEventListener('click', renderInlineMcq);
+    renderInlineMcq();
+
+    // Inline 3-question Section B step-by-step trainer
+    function renderInlineShort() {
+      const pick = ids => shuffle(D.short.filter(s => ids.includes(s.topic)))[0];
+      const qs = [pick(['cash', 'inv', 'ppe']), pick(['intangibles', 'liab']), pick(['equity', 'ratios'])].filter(Boolean);
+      const host = $('#spShortList');
+      host.innerHTML = qs.map((s, idx) => `<div class="panel" style="margin:10px 0;background:var(--bg)">
+        <div class="row"><b>Section B 實戰 #${idx + 1}</b> ${topicTag(s.topic)} <span class="tag">${s.marks} 分</span><span class="spacer"></span><span class="small muted">${esc(s.source)}</span></div>
+        <div class="rich" style="margin:8px 0">${s.question}</div>
+        <div class="row" style="margin:8px 0">
+          <button class="btn primary small" id="spNext${idx}">下一步 ▶（0 / ${s.blocks.length}）</button>
+          <button class="btn small" id="spAll${idx}">全部顯示</button>
+        </div>
+        <div id="spAns${idx}"></div>
+        <div id="spMark${idx}" style="display:none;margin-top:8px"><h4 style="margin:6px 0">Marking points（${s.marks} 分）</h4><ul class="small">${s.marking.map(m => `<li>${m}</li>`).join('')}</ul></div>
+      </div>`).join('');
+      qs.forEach((s, idx) => {
+        let shown = 0;
+        const paint = () => {
+          $(`#spAns${idx}`).innerHTML = s.blocks.slice(0, shown).map((b, n) => `<div class="step-block"><div class="step-num">步驟 ${n + 1}</div><div class="rich">${b}</div></div>`).join('');
+          const nb = $(`#spNext${idx}`);
+          nb.textContent = shown >= s.blocks.length ? '已全部顯示 ✔' : `下一步 ▶（${shown} / ${s.blocks.length}）`;
+          nb.disabled = shown >= s.blocks.length;
+          if (shown >= s.blocks.length) $(`#spMark${idx}`).style.display = 'block';
+        };
+        $(`#spNext${idx}`).addEventListener('click', () => { shown = Math.min(s.blocks.length, shown + 1); paint(); });
+        $(`#spAll${idx}`).addEventListener('click', () => { shown = s.blocks.length; paint(); });
+      });
+    }
+    $('#spNewShort').addEventListener('click', renderInlineShort);
+    renderInlineShort();
   }
   let INDEX = null;
   function buildIndex() {
