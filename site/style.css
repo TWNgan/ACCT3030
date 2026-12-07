@@ -296,7 +296,11 @@ iframe.pdf { width: 100%; height: 82vh; border: 1px solid var(--line); border-ra
   .rate .btn { font-size: 13px; padding: 8px 2px; }
   .mock-grid { grid-template-columns: 1fr; }
   .timer-inline { display: inline; }
-  iframe.pdf { display: none; }
+  iframe.pdf, #csToggle { display: none; }
   .pdf-mobile-note { display: block; }
+  .note code, .rich code { overflow-wrap: anywhere; }
+  .note pre code, .rich pre code { font-size: 12.5px; }
+  .note table, .rich table { font-size: 13.5px; }
+  .opt { padding: 12px; }
 }
 @media print { .topbar, .notes-toolbar, .toc, .sec-mark, .recall-cover { display: none !important; } .recall .sec > .sec-body { display: block !important; } }
