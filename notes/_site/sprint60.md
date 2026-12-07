@@ -150,6 +150,64 @@
 
 ---
 
-## 🏁 最後 6 分鐘（54–60 分鐘）：Cheat Sheet 實戰測速
+## 🧪 6 條「必看即懂」迷你例題（唔睇例題真係會唔識代數！）
 
-讀完上面 6 個 Block 之後，**唔好再讀筆記**！即刻拎住你張 Cheat Sheet 撳下面個掣做 **⚡ 12 題高頻保底速測**——強迫自己喺 6 分鐘內用 Cheat Sheet 查出每一題答案。只要呢 12 題拎到 ≥ 9 題，你聽日入場已經穩坐 60%+！
+> [!TRAP] 誠實提醒：淨係「睇字」唔睇數字例題，入場見到 Section B 計算題好易卡住！
+> 下面 6 條例題每條只需 **1–2 分鐘**，睇完你就知道點樣將考題數字塞入 Cheat Sheet 嘅公式同分錄。
+
+### 例題 1（Topic 1 `[1E]`）：折價應收票據 PV + 第 1 年有效利息
+**題目**：1 Jan 借出 3 年期票據，Face Value `$100,000`，Stated rate `6%`（每年底收息 `$6,000`），Market rate `8%`。求初始 PV 同第 1 年分錄。
+**做法**（查 `[7E]` 8%, n=3：`PVIF = 0.7938`, `PVIFA = 2.5771`）：
+1. `PV = 100,000 × 0.7938 + 6,000 × 2.5771 = 79,380 + 15,463 = $94,843`
+2. 發行分錄（Net Method）：`Dr Notes Receivable 94,843 / Cr Cash 94,843`
+3. 第 1 年底：`Interest Revenue = 94,843 × 8% = $7,587`；`Cash = $6,000`；`Amortization = 7,587 − 6,000 = $1,587`
+4. 第 1 年底分錄：`Dr Cash 6,000; Dr Notes Receivable 1,587 / Cr Interest Revenue 7,587`（新 CA = `94,843 + 1,587 = $96,430`）
+
+### 例題 2（Topic 2 `[2F]`）：Conventional Retail Inventory Method（LCNRV）
+**題目**：Beg Inv (Cost `$20k`, Retail `$30k`)；Purchases (Cost `$80k`, Retail `$120k`)；Net Markups `$10k`；Net Markdowns `$8k`；Net Sales `$112k`。求期末存貨成本。
+**做法**（記住：Conventional 計 Ratio **計 Markups、唔減 Markdowns**！）：
+1. `GAS Cost = 20k + 80k = $100k`
+2. `Conv. Retail Denom = 30k + 120k + 10k = $160k` → `Cost-to-Retail Ratio = 100k ÷ 160k = 62.5%`
+3. `Ending Inv at Retail = 160k − 8k (Markdowns) − 112k (Sales) = $40k`
+4. `Ending Inv at Cost (LCNRV) = $40k × 62.5% = $25,000`
+
+### 例題 3（Topic 3 `[3B]`）：IAS 23 混合借貸資本化（Specific + General）
+**題目**：全年建廠支出：1 Jan `$100k`、1 Jul `$200k`。Specific loan `$100k` @ `10%`（暫時投資賺息 `$1k`）；General loans 平均利率 `8%`（實際利息 `$30k`）。求資本化利息。
+**做法**（先用晒 Specific，剩低先入 General WAAE！）：
+1. **Specific**：1 Jan `$100k` 用晒 Specific loan → 資本化 = `100k × 10% − 1k (temp income) = $9,000`
+2. **General WAAE**：剩低支出係 1 Jul `$200k`（佔 6/12 年）→ `WAAE = 200k × 6/12 = $100k` → 資本化 = `100k × 8% = $8,000`（≤ `$30k` 實際利息，OK！）
+3. **總資本化利息** = `9,000 + 8,000 = $17,000`；剩低 General 利息 `30,000 − 8,000 = $22,000` 入 `Interest Expense`。
+
+### 例題 4（Topic 4 `[4C]`）：IFRS 3 Goodwill + 香港 16.5% DTL
+**題目**：現金 `$72M` 收購公司。被收購方 Net Assets 帳面值 `$54M`，另外識別出未入賬 Customer Relationships（FV `$12M`，不可抵稅，稅率 `16.5%`）。求 Goodwill。
+**做法**：
+1. `DTL = (FV $12M − Tax base $0) × 16.5% = $1.98M`
+2. `FV Identifiable Net Assets = 54M + 12M − 1.98M = $64.02M`
+3. `Goodwill = $72M − $64.02M = $7.98M`（⚠ 如果收購價係 `$60M < $64.02M` → Goodwill = `$0`，確認 `Gain on Acquisition = $4.02M` 入 P&L！）
+
+### 例題 5（Topic 5 `[5C]`）：Environmental Liability (ARO) PV + 第 1 年兩條分錄
+**題目**：1 Jan 建油井成本 `$500k`，5 年後法定復原費 `$100k`，折現率 `10%`（查 `[7E]` `PVIF(5, 10%) = 0.6209`）。求初始分錄及第 1 年底分錄。
+**做法**：
+1. `PV = $100,000 × 0.6209 = $62,090` → 初始：`Dr Oil Platform 62,090 / Cr Environmental Liability 62,090`（總資產成本 = `$562,090`）
+2. 第 1 年底**折舊**（單計 ARO 部分）：`Dr Depreciation Expense 12,418 (62,090 ÷ 5) / Cr Accum. Dep 12,418`
+3. 第 1 年底**利息滾存 (Unwinding)**：`Dr Interest Expense 6,209 (62,090 × 10%) / Cr Environmental Liability 6,209`（第 1 年底負債 = `$68,299`，第 2 年利息乘 `$68,299 × 10%`！）
+
+### 例題 6（Topic 6 `[6B]` + `[7C]`）：Treasury Shares 低價再賣 + 討論題英文萬用句
+**題目**：以 `$10` 買回 `1,000` 股（成本 `$10,000`）；之後以 `$12` 賣出 `400` 股；再以 `$7` 賣出 `600` 股。
+**做法**（⚠ 永遠唔入 P&L！）：
+1. 買回：`Dr Treasury Shares 10,000 / Cr Cash 10,000`
+2. 以 `$12` 賣 `400` 股：`Dr Cash 4,800 / Cr Treasury Shares 4,000; Cr Share Premium—Treasury 800`
+3. 以 `$7` 賣 `600` 股（蝕 `$1,800`）：先扣晒 `$800` `SP—Treasury`，唔夠嗰 `$1,000` 扣 `RE`！
+   `Dr Cash 4,200; Dr Share Premium—Treasury 800; Dr Retained Earnings 1,000 / Cr Treasury Shares 6,000`
+
+> [!EXAM] Section B 英文討論題萬用高分句（直接抄落卷！）
+> - **BrightLife R&D (`[4D]`)**: *Under IAS 38, research costs must be expensed as incurred, while development costs can only be capitalized when all six criteria are met. Reclassifying research as development artificially inflates current profit without changing total cash flows, which is an earnings management red flag.*
+> - **DragonTech ROE (`[7C]`)**: *A higher ROE does not necessarily indicate superior operating performance. Here, ROE increased primarily due to higher financial leverage and share repurchases shrinking the equity base, which increases financial risk.*
+> - **Pearl BVPS (`[7C]`)**: *I disagree with the Chairman. BVPS rose mechanically due to share buybacks even though market price fell. BVPS is limited by historical cost accounting, unrecognized intangible assets, buyback distortion, and its failure to reflect future cash flows.*
+
+---
+
+## 🏁 最後 20 分鐘（唔好淨係睇！一定要做題先穩 60%+！）
+
+1. **做 12 題 Cheat Sheet 速測（10 分鐘）**：拎住雙面 Cheat Sheet 撳下面個掣做 **⚡ 12 題高頻保底速測**，逼自己 60 秒內查表答一題。
+2. **掃 2 條 Section B 步驟題（10 分鐘）**：去 `Section B` 揀 2 題（建議 `PPE` 或 `Liabilities` 或 `Equities`），每步先估再揭開，確保真考識落筆！
